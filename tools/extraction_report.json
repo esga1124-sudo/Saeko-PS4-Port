@@ -1,0 +1,4532 @@
+{
+  "exe": "C:\\Saekops4\\Original\\saeko.exe",
+  "sha256": "a2233cbd6590cfcb3adc07802db861d7ddc6f0a8ec7d090017b5228a14ea430f",
+  "size": 70351872,
+  "pe": {
+    "image_base": 4194304,
+    "size_of_image": 70717440,
+    "entry_point": 492416,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 4807310,
+        "raw_off": 1536,
+        "raw_size": 4807680
+      },
+      {
+        "name": ".rdata",
+        "rva": 4812800,
+        "vsize": 59453760,
+        "raw_off": 4809216,
+        "raw_size": 59453952
+      },
+      {
+        "name": ".data",
+        "rva": 64270336,
+        "vsize": 1287072,
+        "raw_off": 64263168,
+        "raw_size": 956928
+      },
+      {
+        "name": ".pdata",
+        "rva": 65560576,
+        "vsize": 121872,
+        "raw_off": 65220096,
+        "raw_size": 122368
+      },
+      {
+        "name": ".xdata",
+        "rva": 65683456,
+        "vsize": 180,
+        "raw_off": 65342464,
+        "raw_size": 512
+      },
+      {
+        "name": ".zdebug_abbrev",
+        "rva": 65687552,
+        "vsize": 332,
+        "raw_off": 65342976,
+        "raw_size": 512
+      },
+      {
+        "name": ".zdebug_line",
+        "rva": 65691648,
+        "vsize": 835313,
+        "raw_off": 65343488,
+        "raw_size": 835584
+      },
+      {
+        "name": ".zdebug_frame",
+        "rva": 66527232,
+        "vsize": 192277,
+        "raw_off": 66179072,
+        "raw_size": 192512
+      },
+      {
+        "name": ".debug_gdb_scripts",
+        "rva": 66719744,
+        "vsize": 42,
+        "raw_off": 66371584,
+        "raw_size": 512
+      },
+      {
+        "name": ".zdebug_info",
+        "rva": 66723840,
+        "vsize": 1549917,
+        "raw_off": 66372096,
+        "raw_size": 1550336
+      },
+      {
+        "name": ".zdebug_loc",
+        "rva": 68276224,
+        "vsize": 979436,
+        "raw_off": 67922432,
+        "raw_size": 979456
+      },
+      {
+        "name": ".zdebug_ranges",
+        "rva": 69259264,
+        "vsize": 303098,
+        "raw_off": 68901888,
+        "raw_size": 303104
+      },
+      {
+        "name": ".idata",
+        "rva": 69562368,
+        "vsize": 1342,
+        "raw_off": 69204992,
+        "raw_size": 1536
+      },
+      {
+        "name": ".reloc",
+        "rva": 69566464,
+        "vsize": 124604,
+        "raw_off": 69206528,
+        "raw_size": 124928
+      },
+      {
+        "name": ".symtab",
+        "rva": 69693440,
+        "vsize": 983866,
+        "raw_off": 69331456,
+        "raw_size": 984064
+      },
+      {
+        "name": ".rsrc",
+        "rva": 70680576,
+        "vsize": 36280,
+        "raw_off": 70315520,
+        "raw_size": 36352
+      }
+    ]
+  },
+  "go": {
+    "go_version": "go1.23.2",
+    "path": "github.com/kypkyp/saego",
+    "main": {
+      "path": "github.com/kypkyp/saego",
+      "version": "(devel)",
+      "sum": ""
+    },
+    "deps": [
+      {
+        "path": "github.com/buildkite/interpolate",
+        "version": "v0.1.5",
+        "sum": "h1:v2Ji3voik69UZlbfoqzx+qfcsOKLA61nHdU79VV+tPU="
+      },
+      {
+        "path": "github.com/ebitengine/hideconsole",
+        "version": "v1.0.0",
+        "sum": "h1:5J4U0kXF+pv/DhiXt5/lTz0eO5ogJ1iXb8Yj1yReDqE="
+      },
+      {
+        "path": "github.com/ebitengine/oto/v3",
+        "version": "v3.3.2",
+        "sum": "h1:VTWBsKX9eb+dXzaF4jEwQbs4yWIdXukJ0K40KgkpYlg="
+      },
+      {
+        "path": "github.com/ebitengine/purego",
+        "version": "v0.8.2",
+        "sum": "h1:jPPGWs2sZ1UgOSgD2bClL0MJIqu58nOmIcBuXr62z1I="
+      },
+      {
+        "path": "github.com/eihigh/tick",
+        "version": "v0.0.1",
+        "sum": "h1:YGKuGTXjwWAGW30CdScnnfi8v59jFrX7J/JZnLeCXkM="
+      },
+      {
+        "path": "github.com/fsnotify/fsnotify",
+        "version": "v1.8.0",
+        "sum": "h1:dAwr6QBTBZIkG8roQaJjGof0pp0EeF+tNV7YBP3F/8M="
+      },
+      {
+        "path": "github.com/go-text/typesetting",
+        "version": "v0.2.1",
+        "sum": "h1:x0jMOGyO3d1qFAPI0j4GSsh7M0Q3Ypjzr4+CEVg82V8="
+      },
+      {
+        "path": "github.com/hajimehoshi/bitmapfont/v4",
+        "version": "v4.0.0",
+        "sum": "h1:faekbO0nmay1NZJTeckpvf6hKuqIY7HOTmQFbNM0/M0="
+      },
+      {
+        "path": "github.com/hajimehoshi/ebiten/v2",
+        "version": "v2.8.6",
+        "sum": "h1:Dkd/sYI0TYyZRCE7GVxV59XC+WCi2BbGAbIBjXeVC1U="
+      },
+      {
+        "path": "github.com/hajimehoshi/go-steamworks",
+        "version": "v0.0.0-20241112125913-96b2a6baef69",
+        "sum": "h1:R5DmT3Ffuccaf3U7DiLYpro2avyBz7D112v9eqm8NvE="
+      },
+      {
+        "path": "github.com/jfreymuth/oggvorbis",
+        "version": "v1.0.5",
+        "sum": "h1:u+Ck+R0eLSRhgq8WTmffYnrVtSztJcYrl588DM4e3kQ="
+      },
+      {
+        "path": "github.com/jfreymuth/vorbis",
+        "version": "v1.0.2",
+        "sum": "h1:m1xH6+ZI4thH927pgKD8JOH4eaGRm18rEE9/0WKjvNE="
+      },
+      {
+        "path": "github.com/joho/godotenv",
+        "version": "v1.5.1",
+        "sum": "h1:7eLL/+HRGLY0ldzfGMeQkb7vMd0as4CfYvUVzLqw0N0="
+      },
+      {
+        "path": "github.com/mattn/go-runewidth",
+        "version": "v0.0.16",
+        "sum": "h1:E5ScNMtiwvlvB5paMFdw9p4kSQzbXFikJ5SQO6TULQc="
+      },
+      {
+        "path": "github.com/mitchellh/go-wordwrap",
+        "version": "v1.0.1",
+        "sum": "h1:TLuKupo69TCn6TQSyGxwI1EblZZEsQ0vMlAFQflz0v0="
+      },
+      {
+        "path": "github.com/natefinch/atomic",
+        "version": "v1.0.1",
+        "sum": "h1:ZPYKxkqQOx3KZ+RsbnP/YsgvxWQPGxjC0oBt2AhwV0A="
+      },
+      {
+        "path": "github.com/ncruces/zenity",
+        "version": "v0.10.14",
+        "sum": "h1:OBFl7qfXcvsdo1NUEGxTlZvAakgWMqz9nG38TuiaGLI="
+      },
+      {
+        "path": "github.com/pierrec/lz4/v4",
+        "version": "v4.1.22",
+        "sum": "h1:cKFw6uJDK+/gfw5BcDL0JL5aBsAFdsIT18eRtLj7VIU="
+      },
+      {
+        "path": "github.com/rivo/uniseg",
+        "version": "v0.4.7",
+        "sum": "h1:WUdvkW8uEhrYfLC4ZzdpI2ztxP1I582+49Oc5Mq64VQ="
+      },
+      {
+        "path": "github.com/silbinarywolf/preferdiscretegpu",
+        "version": "v1.0.0",
+        "sum": "h1:tuvXLRCnoFMFyk74/8PFvO0B5rjDmXm0JgNTaOYAHT0="
+      },
+      {
+        "path": "github.com/solarlune/resolv",
+        "version": "v0.8.1",
+        "sum": "h1:QkjnTJYB59EJmw+0+f52UbfE149ERU4FTCRICJTYz9k="
+      },
+      {
+        "path": "golang.org/x/exp",
+        "version": "v0.0.0-20250215185904-eff6e970281f",
+        "sum": "h1:oFMYAjX0867ZD2jcNiLBrI9BdpmEkvPyi5YrBGXbamg="
+      },
+      {
+        "path": "golang.org/x/image",
+        "version": "v0.27.0",
+        "sum": "h1:C8gA4oWU/tKkdCfYT6T2u4faJu3MeNS5O8UPWlPF61w="
+      },
+      {
+        "path": "golang.org/x/sync",
+        "version": "v0.14.0",
+        "sum": "h1:woo0S4Yywslg6hp4eUFjTVOyKt0RookbpAHG4c1HmhQ="
+      },
+      {
+        "path": "golang.org/x/sys",
+        "version": "v0.30.0",
+        "sum": "h1:QjkSwP/36a20jFYWkSue1YwXzLmsV5Gfq7Eiy72C1uc="
+      },
+      {
+        "path": "golang.org/x/text",
+        "version": "v0.25.0",
+        "sum": "h1:qVyWApTSYLk/drJRO5mDlNYskwQznZmkpV2c8q9zls4="
+      }
+    ],
+    "build_settings": {
+      "-buildmode": "exe",
+      "-compiler": "gc",
+      "-ldflags": "\"-X=runtime.godebugDefault=asyncpreemptoff=1 -H=windowsgui\"",
+      "-tags": "release,platform_steam",
+      "CGO_ENABLED": "0",
+      "GOARCH": "amd64",
+      "GOOS": "windows",
+      "GOAMD64": "v1",
+      "vcs": "git",
+      "vcs.revision": "096780de72765ef3c63294624b4c526143d4e464",
+      "vcs.time": "2025-05-27T09:43:03Z",
+      "vcs.modified": "true"
+    }
+  },
+  "embed": {
+    "names": {
+      "occurrences": 5534,
+      "unique_virtual_addresses": 5534,
+      "clusters": [
+        {
+          "start": 5942889,
+          "end": 5942889,
+          "occurrences": 1
+        },
+        {
+          "start": 5949626,
+          "end": 5949626,
+          "occurrences": 1
+        },
+        {
+          "start": 5954746,
+          "end": 5954746,
+          "occurrences": 1
+        },
+        {
+          "start": 5959717,
+          "end": 5962540,
+          "occurrences": 3
+        },
+        {
+          "start": 5967691,
+          "end": 6022560,
+          "occurrences": 251
+        },
+        {
+          "start": 6026729,
+          "end": 6377716,
+          "occurrences": 5277
+        }
+      ]
+    },
+    "records": {
+      "records": 4597,
+      "duplicate_records": 0,
+      "candidate_name_pointers": 5534
+    }
+  },
+  "extraction": {
+    "files_written": 4597,
+    "bytes_written": 54725087,
+    "rejected": [],
+    "by_extension": [
+      {
+        "ext": ".png",
+        "count": 3825,
+        "bytes": 17052572
+      },
+      {
+        "ext": ".json",
+        "count": 349,
+        "bytes": 326066
+      },
+      {
+        "ext": ".csv",
+        "count": 343,
+        "bytes": 2037129
+      },
+      {
+        "ext": ".ogg",
+        "count": 74,
+        "bytes": 35308148
+      },
+      {
+        "ext": ".rb",
+        "count": 4,
+        "bytes": 743
+      },
+      {
+        "ext": ".sh",
+        "count": 2,
+        "bytes": 429
+      }
+    ],
+    "duplicate_content_groups": [
+      {
+        "sha256": "87d4b64dacde8395e15a81491ea1340277f785ae17b6c53a11d4e2408f80f0f6",
+        "names": [
+          "full_cmp/fx/sukebo_collide.ogg",
+          "full_cmp/fx/sukebo_launch.ogg"
+        ]
+      },
+      {
+        "sha256": "61948f8be695c2668c304d5e72795afe39d5d8c3416b0a82d03f4306b9b503f1",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/drink-down/down_0000.png",
+          "full_cmp/images/cakes/desk-down/body/drink-up/up_0027.png"
+        ]
+      },
+      {
+        "sha256": "f432b14209fbd74b4b2ca729617c9b786cccdefe87793b8aaaffc1769ac6b896",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/drink-down/down_0002.png",
+          "full_cmp/images/cakes/desk-down/body/drink-up/up_0025.png"
+        ]
+      },
+      {
+        "sha256": "a0c9344cdfcbfb2a961b2d5d115482872e0e562eaa565b3320bfcb852058d673",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/drink-down/down_0004.png",
+          "full_cmp/images/cakes/desk-down/body/drink-up/up_0023.png"
+        ]
+      },
+      {
+        "sha256": "5ddf744d3c087fa964269bab4199af751a538807fd9fd245f16c14f3c8e1ac82",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0000.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0000.png"
+        ]
+      },
+      {
+        "sha256": "3205dd4191a4ffd59c210013f5e2e7670b44d7bc68772b2e89101055d662b3e1",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0012.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0016.png"
+        ]
+      },
+      {
+        "sha256": "1b8f5e496079b19619fc9217971ff385bebd813d82a06c1d67d12c41ae0f9521",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0016.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0029.png"
+        ]
+      },
+      {
+        "sha256": "921d4b943144dfbf039625d5e06edcade34a27ef8df5d4b2924dbcc5ba31e00c",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0024.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0040.png"
+        ]
+      },
+      {
+        "sha256": "b08bf8d435d70aba9e97236848f0c44e05b9e8856d5edc28b07afbff3d6cdbdf",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0032.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0065.png"
+        ]
+      },
+      {
+        "sha256": "8beaa7b4f79074701a2866ea597053b52d37c83ab04687b1ba6a16140ef5e464",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0048.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0069.png"
+        ]
+      },
+      {
+        "sha256": "6398765983187a5798ffd42075deb1121ca389a7815164a6551526386fbce8cb",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0052.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0080.png"
+        ]
+      },
+      {
+        "sha256": "4099f1eaa7c0497bb09d453bce887e60e954f6e902066e730402cc11ea68b951",
+        "names": [
+          "full_cmp/images/cakes/desk-down/body/idle/body_0056.png",
+          "full_cmp/images/cakes/desk-down/body/study/study_0084.png"
+        ]
+      },
+      {
+        "sha256": "6b76f23993bbf173bf0dcdfc30ac460a4e3437743dde776ac9d6d1a739c98bb8",
+        "names": [
+          "full_cmp/images/cakes/desk-down/lefthand/idle/lefthand_0000.png",
+          "full_cmp/images/cakes/desk-down/lefthand/patapata/patapata_0000.png"
+        ]
+      },
+      {
+        "sha256": "c7e9ed3c0dad663cb04be8eae108c0f7ff11cfd9929f1b222fb0aaddf5a9d274",
+        "names": [
+          "full_cmp/images/cakes/desk-up/bg/normal/note.json",
+          "full_cmp/images/cakes/prologue/bg/normal/note.json",
+          "full_cmp/images/cakes/shop-down/bg/normal/note.json",
+          "full_cmp/images/cakes/shop-up/bg/normal/note.json",
+          "full_cmp/images/cakes/shore-down/bg/normal/note.json",
+          "full_cmp/images/cakes/shore-up/bg/normal/note.json"
+        ]
+      },
+      {
+        "sha256": "c6e1dc11cd3e89c8cc833fa13f23b7fd3c0a82ebd1314997d14fd960ebe01bb8",
+        "names": [
+          "full_cmp/images/cakes/desk-up/eyes/closed/closed_0000.png",
+          "full_cmp/images/cakes/desk-up/eyes/normal/normal_0009.png"
+        ]
+      },
+      {
+        "sha256": "24155703f082bf729177ce7aa0dcfdcb456a7cd3e1a299180673e1f321bb9a93",
+        "names": [
+          "full_cmp/images/cakes/desk-up/eyes/side/lookaway_0009.png",
+          "full_cmp/images/cakes/desk-up/eyes/smile/smile_0009.png"
+        ]
+      },
+      {
+        "sha256": "02891a2919c1458b6c9a6d5987e93554bdd913650abbe5387f0855d82c9b1798",
+        "names": [
+          "full_cmp/images/cakes/desk-up/eyes/smile/smile_0000.png",
+          "full_cmp/images/cakes/desk-up/eyes/wink/wink_0000.png"
+        ]
+      },
+      {
+        "sha256": "285c01d4049540c34d999042b25ea384d8038808524c5a17ec3e61009bb0a2ad",
+        "names": [
+          "full_cmp/images/cakes/desk-up/gameover/gameover/note.json",
+          "full_cmp/images/cakes/shop-up/gameover/gameover/note.json"
+        ]
+      },
+      {
+        "sha256": "d3fe141b9067a4d71ba798cb8fcd32145b4835d54b87f2c0225f917b44129bfd",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/akire/akire_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/akire_shut/akireshut_0000.png"
+        ]
+      },
+      {
+        "sha256": "354031214116cc5b78b3fd51c4bcea43279618607f9f6d386bf66aa6e7d1bd9a",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/angry/angry_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/angry_shut/angryshut_0000.png"
+        ]
+      },
+      {
+        "sha256": "d4844debd6409a1d4f9f57ed93196d31b931f1a58a30781885b02ab86688241b",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/normal/normal_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/normal_shut/normalshut_0000.png"
+        ]
+      },
+      {
+        "sha256": "5cb0e4d49d389b933f3a50b9f50f0a678d181eb720a968a1460f41495db80eae",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/serious/serious_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/serious_shut/seriousshut_0000.png"
+        ]
+      },
+      {
+        "sha256": "fff5c8522162cc9b8ee5017cb6da339d69d2ae4ee86d8208fab5426d43ad877c",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/smile/smile_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/smile_shut/smile_0000.png"
+        ]
+      },
+      {
+        "sha256": "cd16efd8da2f9dff63b2650656bd26111480ce51c29495b92fca2c445bbd1ac0",
+        "names": [
+          "full_cmp/images/cakes/desk-up/mouth/tilted/tilt_0002.png",
+          "full_cmp/images/cakes/desk-up/mouth/tilted_shut/tilt_0000.png"
+        ]
+      },
+      {
+        "sha256": "f21a144831612efa6a54a65fdde1c82b0369245a1e710a697e063282cd3f9920",
+        "names": [
+          "full_cmp/images/cakes/ending/meta-mouth/shut/shut_0000.png",
+          "full_cmp/images/cakes/ending/meta-mouth/vocal/normal_0002.png"
+        ]
+      },
+      {
+        "sha256": "54a1b1f5db1e3289d418659330734d3a07cc990f38da95bb24385820f3f6fda8",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/1_drawer-chio/note.json",
+          "full_cmp/images/cakes/ending/meta/1_drawer-none/note.json"
+        ]
+      },
+      {
+        "sha256": "8838bf449d7876220942618fb4745623e860155e375b2dd101c1bd27512a9351",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g3.5_saeko/note.json",
+          "full_cmp/images/cakes/ending/meta/p5_saeko/note.json"
+        ]
+      },
+      {
+        "sha256": "929763b2ade776780b7fff8dcadc0ed913591313e42f153c3d8d7edace1508b4",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g31_desk-chio/c_0000.png",
+          "full_cmp/images/cakes/ending/meta/g3_desk-chio/c_0000.png"
+        ]
+      },
+      {
+        "sha256": "d74c40572374249f4c088dd354e561bd78b848e4d4fcf1e7e57faf6641e1e333",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g31_desk-chio/note.json",
+          "full_cmp/images/cakes/ending/meta/g31_desk-kazu/note.json",
+          "full_cmp/images/cakes/ending/meta/g31_desk-none/note.json",
+          "full_cmp/images/cakes/ending/meta/p31_desk-kazu/note.json"
+        ]
+      },
+      {
+        "sha256": "14ab7a357fe9c082757d0111955910a620f1447f03e453d21259629219dc2855",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g31_desk-kazu/c_0000.png",
+          "full_cmp/images/cakes/ending/meta/g3_desk-kazu/hand_0000.png"
+        ]
+      },
+      {
+        "sha256": "ba921450c2556bbe5de30409d5798bca61cb33c58204c052f3fd282fe761dba8",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g31_desk-none/c_0000.png",
+          "full_cmp/images/cakes/ending/meta/g3_desk-none/c_0000.png"
+        ]
+      },
+      {
+        "sha256": "04906a31a82945aa8b83e2f50a360d87eb21ffccc987361782ab0993bb1e29f2",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g3_desk-chio/note.json",
+          "full_cmp/images/cakes/ending/meta/g3_desk-none/note.json"
+        ]
+      },
+      {
+        "sha256": "30c326901338b7b03511833d963ef6c32a02c7fabdec6f50a80687819be19499",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g3_desk-kazu/note.json",
+          "full_cmp/images/cakes/ending/meta/p3_desk-kazu/note.json",
+          "full_cmp/images/cakes/prologue/meta/hand/note.json"
+        ]
+      },
+      {
+        "sha256": "3699affe33f145966416b7655165d8bdbfffb8488f0c72ead0f4e0f37fa6339c",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/g4_desk-chio/note.json",
+          "full_cmp/images/cakes/ending/meta/g4_desk-kazu/note.json",
+          "full_cmp/images/cakes/ending/meta/g4_desk-none/note.json"
+        ]
+      },
+      {
+        "sha256": "96f5d9717aacd8a890a72be5756785922fadabc9fd593d37fdadc9511067f222",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p3.5_out-kazu/note.json",
+          "full_cmp/images/cakes/ending/meta/p3.5_out-none/note.json"
+        ]
+      },
+      {
+        "sha256": "24a1b4ad85ed18dd632d4af16821432209bca2da6835a87603cc6e8bdf0b41f3",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p3.5_out-kazu/out_0000.png",
+          "full_cmp/images/cakes/ending/meta/p3.6_out-kazu/out_0000.png"
+        ]
+      },
+      {
+        "sha256": "6fc1bc9b69f380f598b882cb3d93168097f45da9f2b1106c07d1333e769a6dfa",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p3.5_out-none/out_0000.png",
+          "full_cmp/images/cakes/ending/meta/p3.6_out-none/out_0000.png"
+        ]
+      },
+      {
+        "sha256": "0efef6145c668adb13ec2cfcf17d69a3a51ee27169cac44c4653becbb85cf1b9",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p3.6_out-kazu/note.json",
+          "full_cmp/images/cakes/ending/meta/p3.6_out-none/note.json"
+        ]
+      },
+      {
+        "sha256": "8e42557ca2b8070c925220093ef1f7e32a24d92d27b8f20c77427fa669796cc2",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p3.6_out-kazu/out_0005.png",
+          "full_cmp/images/cakes/ending/meta/p3.6_out-none/out_0005.png"
+        ]
+      },
+      {
+        "sha256": "540d9369d3138ecc673484a52204d1e7f02c6929e9f09ad3eed4461de4624429",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p31_desk-kazu/c_0000.png",
+          "full_cmp/images/cakes/ending/meta/p3_desk-kazu/hand_0000.png"
+        ]
+      },
+      {
+        "sha256": "916f0bd356cf08e6282408dd36eb487af6aeba8072a6ec63fb478f68799c9237",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p31_desk-kazu/c_0001.png",
+          "full_cmp/images/cakes/ending/meta/p31_desk-none/n_0001.png"
+        ]
+      },
+      {
+        "sha256": "aa01fb9475cc424334ba96f30489f71bf34635d83ae88e175ff9a403e266d2b3",
+        "names": [
+          "full_cmp/images/cakes/ending/meta/p31_desk-none/n_0000.png",
+          "full_cmp/images/cakes/ending/meta/p3_desk-none/n_0000.png"
+        ]
+      },
+      {
+        "sha256": "ed49381cbf2368f4503688ea00675e326a4ef936937acebc51f232878f25708d",
+        "names": [
+          "full_cmp/images/cakes/open/bg/normal/note.json",
+          "full_cmp/images/cakes/shop-around/bg/normal/note.json",
+          "full_cmp/images/cakes/title-g/bg/normal/note.json",
+          "full_cmp/images/cakes/title-p_atonement/bg/normal/note.json",
+          "full_cmp/images/cakes/title-p_suicide/bg/normal/note.json",
+          "full_cmp/images/cakes/title/bg/normal/note.json"
+        ]
+      },
+      {
+        "sha256": "baedf12151d5e3b33d6228fd8552e6aab1e23359cd16a7365252cc8ef9156145",
+        "names": [
+          "full_cmp/images/cakes/open/body/lefthand/cry/note.json",
+          "full_cmp/images/cakes/open/lefthand/cry/note.json"
+        ]
+      },
+      {
+        "sha256": "25295f76b2157e270953ed5b7f64720b2fa1ce6b2864906feee50776fe0e7410",
+        "names": [
+          "full_cmp/images/cakes/open/body/lefthand/normal/note.json",
+          "full_cmp/images/cakes/open/lefthand/normal/note.json"
+        ]
+      },
+      {
+        "sha256": "0a762dad5d7dcd1758f0e3eddc2bd5c6680bbb8d5f6b99da73541566397c8dfa",
+        "names": [
+          "full_cmp/images/cakes/open/body/righthand/covermouth/note.json",
+          "full_cmp/images/cakes/open/righthand/covermouth/note.json"
+        ]
+      },
+      {
+        "sha256": "98f473c412686cc628316fbc21174a6bfc45634ce412ec11d409af176191fb33",
+        "names": [
+          "full_cmp/images/cakes/open/body/righthand/cry-down/note.json",
+          "full_cmp/images/cakes/open/righthand/cry-down/note.json"
+        ]
+      },
+      {
+        "sha256": "ae8589b5537551727285e3cd2093cbc5c528ee55918739626230dc970046cabd",
+        "names": [
+          "full_cmp/images/cakes/open/body/righthand/cry-up/note.json",
+          "full_cmp/images/cakes/open/righthand/cry-up/note.json"
+        ]
+      },
+      {
+        "sha256": "b3e1530e383258490401b402ce4d82f7d4e6e878149d2c1ff537108cd433d1f4",
+        "names": [
+          "full_cmp/images/cakes/open/body/righthand/pick/note.json",
+          "full_cmp/images/cakes/open/righthand/pick/note.json"
+        ]
+      },
+      {
+        "sha256": "a5a27f008772dd743273e97e5e97ee8f798acbbf9cc95afa17eb5b3a7ec60a8e",
+        "names": [
+          "full_cmp/images/cakes/open/body/righthand/pinch/note.json",
+          "full_cmp/images/cakes/open/body/righthand/pinch-down/note.json",
+          "full_cmp/images/cakes/open/righthand/pinch/note.json",
+          "full_cmp/images/cakes/open/righthand/pinch-down/note.json"
+        ]
+      }
+    ],
+    "duplicate_content_count": 470
+  },
+  "images": {
+    "unique_resolutions": 620,
+    "resolutions_top": [
+      {
+        "width": 400,
+        "height": 360,
+        "count": 1107
+      },
+      {
+        "width": 320,
+        "height": 180,
+        "count": 405
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "count": 296
+      },
+      {
+        "width": 260,
+        "height": 260,
+        "count": 233
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "count": 60
+      },
+      {
+        "width": 84,
+        "height": 44,
+        "count": 48
+      },
+      {
+        "width": 960,
+        "height": 540,
+        "count": 46
+      },
+      {
+        "width": 319,
+        "height": 115,
+        "count": 34
+      },
+      {
+        "width": 1029,
+        "height": 600,
+        "count": 33
+      },
+      {
+        "width": 142,
+        "height": 140,
+        "count": 32
+      },
+      {
+        "width": 268,
+        "height": 100,
+        "count": 30
+      },
+      {
+        "width": 21,
+        "height": 21,
+        "count": 30
+      },
+      {
+        "width": 16,
+        "height": 23,
+        "count": 27
+      },
+      {
+        "width": 3,
+        "height": 2,
+        "count": 26
+      },
+      {
+        "width": 155,
+        "height": 144,
+        "count": 24
+      },
+      {
+        "width": 840,
+        "height": 160,
+        "count": 24
+      },
+      {
+        "width": 960,
+        "height": 400,
+        "count": 21
+      },
+      {
+        "width": 191,
+        "height": 72,
+        "count": 20
+      },
+      {
+        "width": 14,
+        "height": 24,
+        "count": 19
+      },
+      {
+        "width": 360,
+        "height": 480,
+        "count": 19
+      },
+      {
+        "width": 13,
+        "height": 13,
+        "count": 18
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "count": 18
+      },
+      {
+        "width": 400,
+        "height": 240,
+        "count": 18
+      },
+      {
+        "width": 16,
+        "height": 24,
+        "count": 17
+      },
+      {
+        "width": 34,
+        "height": 29,
+        "count": 17
+      },
+      {
+        "width": 480,
+        "height": 180,
+        "count": 15
+      },
+      {
+        "width": 15,
+        "height": 15,
+        "count": 14
+      },
+      {
+        "width": 38,
+        "height": 38,
+        "count": 14
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "count": 13
+      },
+      {
+        "width": 14,
+        "height": 13,
+        "count": 12
+      },
+      {
+        "width": 4,
+        "height": 10,
+        "count": 12
+      },
+      {
+        "width": 134,
+        "height": 125,
+        "count": 11
+      },
+      {
+        "width": 202,
+        "height": 151,
+        "count": 10
+      },
+      {
+        "width": 80,
+        "height": 157,
+        "count": 10
+      },
+      {
+        "width": 4,
+        "height": 2,
+        "count": 10
+      },
+      {
+        "width": 9,
+        "height": 15,
+        "count": 10
+      },
+      {
+        "width": 199,
+        "height": 334,
+        "count": 10
+      },
+      {
+        "width": 6,
+        "height": 2,
+        "count": 9
+      },
+      {
+        "width": 11,
+        "height": 5,
+        "count": 9
+      },
+      {
+        "width": 320,
+        "height": 20,
+        "count": 9
+      }
+    ],
+    "largest": {
+      "width": 1029,
+      "height": 600,
+      "count": 33
+    }
+  },
+  "audio": {
+    "tracks": 74,
+    "total_duration_s": 4438.1
+  },
+  "text": {
+    "csv_files": [
+      {
+        "name": "full_cmp/data/musics.csv",
+        "lines": 30,
+        "chars": 1300,
+        "rows": 30,
+        "columns": 5,
+        "header": [
+          "scene",
+          "id",
+          "name",
+          "loop_begins_at",
+          "loop_ends_at"
+        ],
+        "sample_rows": [
+          [
+            "preface",
+            "noise",
+            "Can I include this song to the soundtrack?",
+            "0",
+            "30.000"
+          ],
+          [
+            "title",
+            "title",
+            "Under Your Glance (Title Mix)",
+            "0",
+            "116.8"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/images/characters/akari/disgusted/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "6",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/akari/jitome/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "6",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/akari/normal/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "6",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/akari/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "6",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/crazy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/cry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/crysmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/disgusted/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/normal/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/serious/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/shadow/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "1",
+          "1"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/smug/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/tense/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/chio/weaksmug/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/angry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "8",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/determined/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/disgusted/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/relieved/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/clara/weaksmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/crazy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/cry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/cryangry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/fearangry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/normal/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/serious/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/shadow/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "1",
+          "1"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kazu/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/angry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/disgusted/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/insane/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/laugh/counts.csv",
+        "lines": 1,
+        "chars": 7,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "10",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/rolleyes/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/serious/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/smirk/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/kina/smug/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/ashamed/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/crazy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/cry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "6",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/insanefeared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/shy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/sweatfeared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/sweatsurprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru-clothed/weaksmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/ashamed/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/crazy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/shy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/maru/weaksmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/angry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "5",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/glassflash/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "9",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/smug/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/thinking/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/worried/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/moko/worrysweat/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/bored/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/boredsmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/confident/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/confusedsmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/cry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "6",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/disgusted/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/insane/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/normal/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/smug/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/shimon/surprisedsweat/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/ashamed/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "4",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/determined/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/feared/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/grin/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/shadow/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "1",
+          "1"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/taki/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/aroused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/confused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/crazy/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/crazysmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/cry/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "4",
+          "3",
+          "9"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/insane/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/kirakira/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "3",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/ripped/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/sad/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/serious/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/smile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/surprised/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/weakaroused/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/images/characters/yui/weaksmile/counts.csv",
+        "lines": 1,
+        "chars": 6,
+        "rows": 1,
+        "columns": 3,
+        "header": [
+          "0",
+          "3",
+          "2"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/candidates.csv",
+        "lines": 111,
+        "chars": 2475,
+        "rows": 111,
+        "columns": 2,
+        "header": [
+          "id",
+          "name"
+        ],
+        "sample_rows": [
+          [
+            "silent",
+            "..."
+          ],
+          [
+            "yes",
+            "Yeah."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_1.csv",
+        "lines": 1135,
+        "chars": 26773,
+        "rows": 1078,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play"
+          ],
+          [
+            "bg",
+            "black"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_2.csv",
+        "lines": 1336,
+        "chars": 34275,
+        "rows": 1333,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "maru"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_3.csv",
+        "lines": 1243,
+        "chars": 33295,
+        "rows": 1242,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "yui"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_4.csv",
+        "lines": 1669,
+        "chars": 47110,
+        "rows": 1667,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "shimon"
+          ],
+          [
+            "survivor",
+            "add",
+            "akari"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_5.csv",
+        "lines": 1656,
+        "chars": 44610,
+        "rows": 1655,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "clara"
+          ],
+          [
+            "item",
+            "add",
+            "cherry"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_6.csv",
+        "lines": 1049,
+        "chars": 29165,
+        "rows": 1049,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "item",
+            "add",
+            "takuan"
+          ],
+          [
+            "bg",
+            "room",
+            "quake",
+            "heavy"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_7g.csv",
+        "lines": 600,
+        "chars": 15870,
+        "rows": 600,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "kazu"
+          ],
+          [
+            "item",
+            "add",
+            "cake"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/day_7p.csv",
+        "lines": 677,
+        "chars": 18628,
+        "rows": 677,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "kazu"
+          ],
+          [
+            "item",
+            "add",
+            "cake"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/faces.csv",
+        "lines": 12,
+        "chars": 438,
+        "rows": 12,
+        "columns": 9,
+        "header": [
+          "ID",
+          "Name",
+          "R",
+          "G",
+          "B",
+          "Left",
+          "Top",
+          "Right",
+          "Bottom"
+        ],
+        "sample_rows": [
+          [
+            "rin",
+            "Rin",
+            "251",
+            "255",
+            "196",
+            "-1",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "chio",
+            "Chio",
+            "60",
+            "200",
+            "0",
+            "29",
+            "212",
+            "101",
+            "289"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/incoming_calls.csv",
+        "lines": 7,
+        "chars": 299,
+        "rows": 7,
+        "columns": 5,
+        "header": [
+          "from",
+          "emoji",
+          "received_at",
+          "address",
+          "length"
+        ],
+        "sample_rows": [
+          [
+            "7",
+            "📞",
+            "2008/10/07 01:03",
+            "Private number",
+            "Missed"
+          ],
+          [
+            "7",
+            "📞",
+            "2008/09/21 22:35",
+            "Private number",
+            "Missed"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/items.csv",
+        "lines": 47,
+        "chars": 6460,
+        "rows": 47,
+        "columns": 13,
+        "header": [
+          "id",
+          "name",
+          "left",
+          "top",
+          "right",
+          "bottom",
+          "has_shift_animation",
+          "description",
+          "speaker_1",
+          "statement_1",
+          "speaker_2",
+          "statement_2",
+          "appeal"
+        ],
+        "sample_rows": [
+          [
+            "ipod",
+            "iPod",
+            "802",
+            "42",
+            "999",
+            "374",
+            "",
+            "An older model of a music player. At this size, the earphones double as speakers.",
+            "moko",
+            "No block-breaker games? I'm pretty good at those.",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ipod",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "shimon",
+            "This model is from a few years ago, but it's not scuffed up or dirty at all...",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/news.csv",
+        "lines": 139,
+        "chars": 10125,
+        "rows": 22,
+        "columns": 4,
+        "header": [
+          "id",
+          "date",
+          "title",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "1",
+            "1",
+            "● Unending Vanishing Incidents! Police Say to Avoid Going Out Late at Night",
+            "◆ Society\n● Unending Vanishing Incidents! Police Say to Avoid Going Out Late at Night\n\nThe Vanishing Incidents continue to increase, with six reported cases of people disappearing in the last seven days.\n\nThe police department is telling people to avoid going out alone late at night, as the victims are usually out late at night, on their own, and young."
+          ],
+          [
+            "2",
+            "1",
+            "● Experts Warn That 34% of Youth Addicted to Cell Phones",
+            "◆ Science & Culture\n◆ Lifestyle\n● Experts Warn That 34% of Youth Addicted to Cell Phones\n\nA survey by the Ministry of Education has found that 34% of all cell phone owners under 30 are addicted to their cell phones.\n\nExperts warn that the increase in cell phone functions like internet browsing and rich-text deco-mails has had a negative impact on the daily lives of young people, and that cell phone companies should work with the government to take countermeasures."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_1.csv",
+        "lines": 152,
+        "chars": 2684,
+        "rows": 148,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "coffee"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_2.csv",
+        "lines": 220,
+        "chars": 3942,
+        "rows": 220,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "coffee"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_3.csv",
+        "lines": 291,
+        "chars": 5307,
+        "rows": 291,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "shop"
+          ],
+          [
+            "cake",
+            "shop-around"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_6.csv",
+        "lines": 341,
+        "chars": 6839,
+        "rows": 341,
+        "columns": 2,
+        "header": [
+          "# 6日目、Pルート(チオ",
+          "クララ死亡)"
+        ],
+        "sample_rows": [
+          [
+            "skit",
+            "1"
+          ],
+          [
+            "play"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_7g.csv",
+        "lines": 217,
+        "chars": 4782,
+        "rows": 217,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "undead"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_7p.csv",
+        "lines": 295,
+        "chars": 5759,
+        "rows": 295,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "undead"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_kina.csv",
+        "lines": 240,
+        "chars": 4186,
+        "rows": 240,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_shimon.csv",
+        "lines": 233,
+        "chars": 4491,
+        "rows": 233,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/night_yui.csv",
+        "lines": 176,
+        "chars": 3383,
+        "rows": 176,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/nightmisc.csv",
+        "lines": 63,
+        "chars": 1368,
+        "rows": 59,
+        "columns": 3,
+        "header": [
+          "misc",
+          "desk-scold",
+          "wrong_answer"
+        ],
+        "sample_rows": [
+          [
+            "    cake",
+            "desk-up"
+          ],
+          [
+            "    wait",
+            "angry",
+            "1"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/novelpages.csv",
+        "lines": 948,
+        "chars": 18005,
+        "rows": 24,
+        "columns": 3,
+        "header": [
+          "section",
+          "from",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "prologue",
+            "1",
+            " ｡●CoLa FloaT●｡\n\nFalling in love\n    with someone...\n\n...doesn't feel\n    clear like soda.\n\n\nWanting to be\n  next to someone\n    feels cloudy,\n      dark, and just\n        a bit bitter.\n\n\nBut I know--\n\n\nIf my wish\n    comes true...\n\n\nSweet and white\n    bliss upon bliss\n        awaits me.\n\n\nFalling in love\n    feels like a...\n\n      CoLa FloaT"
+          ],
+          [
+            "1",
+            "1",
+            "\"Oh NO! I have to hurry or I'm gonna be late!!!\"\n\n\nIt was a normal sunny morning. Ayaka pushed open the door and went out in her school uniform.\n\n\nAyaka didn't take school that seriously compared to other people in her class. Her hair was dyed brown and she wore light makeup too.\n\n\nSo, she didn't really care about being late.\n\n\n(But like, being late is still kind of embarrassing, right?!)\n\n\nBut! Just as she started running--\n\n\nBAM!!!!!!!!!\n\n\nAyaka ran right into somebody..."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/objects.csv",
+        "lines": 15,
+        "chars": 2718,
+        "rows": 15,
+        "columns": 7,
+        "header": [
+          "id",
+          "variant",
+          "order",
+          "name",
+          "condition",
+          "description",
+          "quote"
+        ],
+        "sample_rows": [
+          [
+            "omamori",
+            "",
+            "1",
+            "Charm",
+            "Finish the prologue.",
+            "A felt charm. The uneven stitches are cute.",
+            "Even if it doesn't look that well-made, it really works."
+          ],
+          [
+            "cookie",
+            "",
+            "1",
+            "Cookie",
+            "Ask what food Saeko likes during a conversation on the first night.",
+            "A gingerbread cookie in the shape of a human. The sugary smile makes you hungry.",
+            "The real thing is warmer."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/received_box.csv",
+        "lines": 84,
+        "chars": 3715,
+        "rows": 8,
+        "columns": 6,
+        "header": [
+          "id",
+          "from",
+          "sent_at",
+          "address",
+          "sub",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "7",
+            "7",
+            "2008/10/11 15:52",
+            "Yasuda",
+            "Abt yesterday",
+            "Hey, abt yesterday--the place Moeka said she wanted to go to is a popular cafe, so just reply to let me know if ur gonna come or not!\n\nI know ur busy, but if ur my friend u should at least reply😅"
+          ],
+          [
+            "6",
+            "6",
+            "2008/10/10 13:32",
+            "Yasuda",
+            "Girls day 😁",
+            "Evening～✨\nSry I know ur busy💦\n\n4 the girls day🎨 we talked abt earlier, Moeka says she wants to do it on the 18th❗️\n\nMe & Sayaka will be there too...\nWanna come with, Saeko??\n\nWe'll eat 🍰 & share questions from old exams📘\nShould be really fun😁\n\nWaitin 4 a reply😄"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/scolds.csv",
+        "lines": 9,
+        "chars": 286,
+        "rows": 5,
+        "columns": 2,
+        "header": [
+          "reason",
+          "quote"
+        ],
+        "sample_rows": [
+          [
+            "wrong_answer",
+            "All these wrong answers.\nIt's no fun talking to you now."
+          ],
+          [
+            "silent",
+            "If you won't say anything,\nI don't need you anymore."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/speakers.csv",
+        "lines": 17,
+        "chars": 372,
+        "rows": 17,
+        "columns": 5,
+        "header": [
+          "id",
+          "name",
+          "red",
+          "green",
+          "blue"
+        ],
+        "sample_rows": [
+          [
+            "m",
+            "",
+            "255",
+            "255",
+            "255"
+          ],
+          [
+            "center",
+            "",
+            "255",
+            "255",
+            "255"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/staffs-stove.csv",
+        "lines": 27,
+        "chars": 501,
+        "rows": 27,
+        "columns": 2,
+        "header": [
+          "Developer",
+          "SAFE HAVN STUDIO"
+        ],
+        "sample_rows": [
+          [
+            "",
+            ""
+          ],
+          [
+            "Story",
+            "kyp"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/staffs.csv",
+        "lines": 25,
+        "chars": 439,
+        "rows": 25,
+        "columns": 2,
+        "header": [
+          "Developer",
+          "SAFE HAVN STUDIO"
+        ],
+        "sample_rows": [
+          [
+            "",
+            ""
+          ],
+          [
+            "Story",
+            "kyp"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/ui.csv",
+        "lines": 198,
+        "chars": 5805,
+        "rows": 184,
+        "columns": 3,
+        "header": [
+          "preface",
+          "msg",
+          "This game includes descriptions of cruelty and sexual language.\r\nPlease play at your own discretion and rest as necessary."
+        ],
+        "sample_rows": [
+          [],
+          [
+            "confirm",
+            "head",
+            "Really give the ${item} to ${face}?"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/chapter1.csv",
+        "lines": 7,
+        "chars": 102,
+        "rows": 6,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_1"
+          ],
+          [
+            "object",
+            "add",
+            "omamori"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/chapter2.csv",
+        "lines": 6,
+        "chars": 69,
+        "rows": 5,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "2"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_2"
+          ],
+          [
+            "center",
+            "CHAPTER 2\nEcifircas"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/chapter3.csv",
+        "lines": 10,
+        "chars": 140,
+        "rows": 9,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "3"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_3"
+          ],
+          [
+            "center",
+            "CHAPTER 3\nNice Ways to Die"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/ending_g.csv",
+        "lines": 94,
+        "chars": 1737,
+        "rows": 94,
+        "columns": 2,
+        "header": [
+          "intro",
+          "October 12, 2008"
+        ],
+        "sample_rows": [
+          [
+            "open"
+          ],
+          [
+            "play",
+            "ending",
+            "common"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/ending_g2.csv",
+        "lines": 34,
+        "chars": 599,
+        "rows": 33,
+        "columns": 1,
+        "header": [
+          "open"
+        ],
+        "sample_rows": [
+          [
+            "cake",
+            "ending"
+          ],
+          [
+            "layout",
+            "ribbon"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/ending_p.csv",
+        "lines": 102,
+        "chars": 1825,
+        "rows": 102,
+        "columns": 2,
+        "header": [
+          "intro",
+          "October 12, 2008"
+        ],
+        "sample_rows": [
+          [
+            "open"
+          ],
+          [
+            "play",
+            "ending",
+            "common"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/postend_atonement.csv",
+        "lines": 123,
+        "chars": 4093,
+        "rows": 120,
+        "columns": 1,
+        "header": [
+          "# 自殺エンド"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "postend",
+            "piano"
+          ],
+          [
+            "cake",
+            "postend"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/postend_suicide.csv",
+        "lines": 82,
+        "chars": 1741,
+        "rows": 80,
+        "columns": 1,
+        "header": [
+          "# 自殺エンド"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "postend",
+            "nopiano"
+          ],
+          [
+            "cake",
+            "postend"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/en/basic/prologue.csv",
+        "lines": 134,
+        "chars": 3001,
+        "rows": 123,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "cake",
+            "prologue"
+          ],
+          [
+            "action",
+            "wake-up"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/candidates.csv",
+        "lines": 110,
+        "chars": 1688,
+        "rows": 110,
+        "columns": 2,
+        "header": [
+          "id",
+          "name"
+        ],
+        "sample_rows": [
+          [
+            "silent",
+            "..."
+          ],
+          [
+            "yes",
+            "うん。"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_1.csv",
+        "lines": 1202,
+        "chars": 17570,
+        "rows": 1075,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play"
+          ],
+          [
+            "bg",
+            "black"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_2.csv",
+        "lines": 1497,
+        "chars": 22063,
+        "rows": 1334,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "maru"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_3.csv",
+        "lines": 1405,
+        "chars": 22140,
+        "rows": 1253,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "yui"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_4.csv",
+        "lines": 1857,
+        "chars": 30943,
+        "rows": 1667,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "shimon"
+          ],
+          [
+            "survivor",
+            "add",
+            "akari"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_5.csv",
+        "lines": 1840,
+        "chars": 27161,
+        "rows": 1659,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "clara"
+          ],
+          [
+            "item",
+            "add",
+            "cherry"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_6.csv",
+        "lines": 1167,
+        "chars": 17385,
+        "rows": 1051,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "item",
+            "add",
+            "takuan"
+          ],
+          [
+            "bg",
+            "room",
+            "quake",
+            "heavy"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_7g.csv",
+        "lines": 659,
+        "chars": 9336,
+        "rows": 599,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "kazu"
+          ],
+          [
+            "item",
+            "add",
+            "cake"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/day_7p.csv",
+        "lines": 752,
+        "chars": 11780,
+        "rows": 677,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "kazu"
+          ],
+          [
+            "item",
+            "add",
+            "cake"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/faces.csv",
+        "lines": 12,
+        "chars": 417,
+        "rows": 12,
+        "columns": 9,
+        "header": [
+          "ID",
+          "Name",
+          "R",
+          "G",
+          "B",
+          "Left",
+          "Top",
+          "Right",
+          "Bottom"
+        ],
+        "sample_rows": [
+          [
+            "rin",
+            "リン",
+            "251",
+            "255",
+            "196",
+            "-1",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "chio",
+            "チオ",
+            "60",
+            "200",
+            "0",
+            "29",
+            "212",
+            "101",
+            "289"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/incoming_calls.csv",
+        "lines": 7,
+        "chars": 224,
+        "rows": 7,
+        "columns": 5,
+        "header": [
+          "from",
+          "emoji",
+          "received_at",
+          "address",
+          "length"
+        ],
+        "sample_rows": [
+          [
+            "7",
+            "📞",
+            "2008/10/07 01:03",
+            "非通知設定",
+            "不在"
+          ],
+          [
+            "7",
+            "📞",
+            "2008/09/21 22:35",
+            "非通知設定",
+            "不在"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/items.csv",
+        "lines": 72,
+        "chars": 3659,
+        "rows": 47,
+        "columns": 13,
+        "header": [
+          "id",
+          "name",
+          "left",
+          "top",
+          "right",
+          "bottom",
+          "has_shift_animation",
+          "description",
+          "speaker_1",
+          "statement_1",
+          "speaker_2",
+          "statement_2",
+          "appeal"
+        ],
+        "sample_rows": [
+          [
+            "ipod",
+            "iPod",
+            "802",
+            "42",
+            "999",
+            "374",
+            "",
+            "旧型の音楽プレイヤー。\nこの大きさのイヤホンはスピーカーになる。",
+            "moko",
+            "ブロック崩しはないの？私、けっこう得意なんだよね。",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ipod",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "shimon",
+            "これ、数年前の機種だよな。\nそれにしちゃ、傷も汚れも少ねえが...",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/news.csv",
+        "lines": 139,
+        "chars": 3734,
+        "rows": 22,
+        "columns": 4,
+        "header": [
+          "id",
+          "date",
+          "title",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "1",
+            "1",
+            "●止まらぬ雲隠れ　警察「深夜の外出控えて」",
+            "◆社会\n●止まらぬ雲隠れ　警察「深夜の外出控えて」\n\n通行人などが姿を消す「雲隠れ」現象について、関連視されている事象は直近の7日で6件報告されており、問題は深刻化しています。\n\n警視庁によりますと、被害者は◆深夜帯 ◆一人の移動中 ◆若年層の男女 が多いとのことで、深夜の一人歩きを避けるよう呼びかけています。"
+          ],
+          [
+            "2",
+            "1",
+            "●若年層「ケータイ依存」34%　専門家警鐘",
+            "◆科学・文化\n◆暮らし\n●若年層「ケータイ依存」34%　専門家警鐘\n 　\n文部科学省の調査によりますと、20代以下の携帯電話所有者のうち、全体の34%が「ケータイ依存」に該当するようです。\n\n専門家は「ネット閲覧やデコメールなど、近年の携帯は多機能化が進み、若者の日常に悪影響を与えている。携帯会社は行政と連携し対策すべき」と訴えます。"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_1.csv",
+        "lines": 155,
+        "chars": 2069,
+        "rows": 148,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "coffee"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_2.csv",
+        "lines": 233,
+        "chars": 3476,
+        "rows": 220,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "coffee"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_3.csv",
+        "lines": 301,
+        "chars": 4146,
+        "rows": 290,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "shop"
+          ],
+          [
+            "cake",
+            "shop-around"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_6.csv",
+        "lines": 359,
+        "chars": 5419,
+        "rows": 339,
+        "columns": 2,
+        "header": [
+          "# 6日目、Pルート(チオ",
+          "クララ死亡)"
+        ],
+        "sample_rows": [
+          [
+            "skit",
+            "1"
+          ],
+          [
+            "play"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_7g.csv",
+        "lines": 229,
+        "chars": 3422,
+        "rows": 217,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "undead"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_7p.csv",
+        "lines": 309,
+        "chars": 4373,
+        "rows": 294,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "undead"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_kina.csv",
+        "lines": 253,
+        "chars": 3639,
+        "rows": 240,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_shimon.csv",
+        "lines": 245,
+        "chars": 3764,
+        "rows": 233,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/night_yui.csv",
+        "lines": 183,
+        "chars": 2732,
+        "rows": 176,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "night",
+            "casual"
+          ],
+          [
+            "cake",
+            "desk-down"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/nightmisc.csv",
+        "lines": 66,
+        "chars": 1209,
+        "rows": 60,
+        "columns": 3,
+        "header": [
+          "misc",
+          "desk-scold",
+          "wrong_answer"
+        ],
+        "sample_rows": [
+          [
+            "    cake",
+            "desk-up"
+          ],
+          [
+            "    wait",
+            "angry",
+            "1"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/novelpages.csv",
+        "lines": 1141,
+        "chars": 8569,
+        "rows": 24,
+        "columns": 3,
+        "header": [
+          "section",
+          "from",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "prologue",
+            "1",
+            " ｡●コーﾗ・フﾛーﾄ●｡\n\n誰かを\n\n　好きになる気持ちは\n\n　　ｿｰダみたいに透明じゃない\n\n\n誰かの\n\n　隣にいたい気持ちは\n\n　　濁って、黒くて、\n\n　　　ほんのり苦いの\n\n\nでも、きっと\n\n\nこの気持ちが叶えば\n\n\n甘くて、白い\n\n　たくさんの幸せが待ってるよ\n\n\n恋する気持ちは……\n\n　　コーﾗ・フﾛーﾄ"
+          ],
+          [
+            "1",
+            "1",
+            "「やばいっ！！\n急がないと、遅れちゃうよっ！！」\n\n\nよく晴れた、いつもの朝。\n彩花はドアをバタンと開けて\n制服姿で外に出た。\n\n\n彩花はクラスの中でも\nそんなにマジメな性格じゃない。\nショートの髪は茶色く染めてるし、\n薄めのメイクもつけている。\n\n\nだから、遅刻ぐらいじゃ何とも思わない。\n\n\nでもさ\nなんとなく\n遅刻って恥ずかしいじゃん！？\n\n\nでも\n急いで走り出した瞬間、\n\n\nｺﾞｯﾂｰｰｰｰｰｰﾝ!!!!\n\n\n彩花、誰かにぶつかっちゃった‥。"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/objects.csv",
+        "lines": 15,
+        "chars": 1185,
+        "rows": 15,
+        "columns": 7,
+        "header": [
+          "id",
+          "variant",
+          "order",
+          "name",
+          "condition",
+          "description",
+          "quote"
+        ],
+        "sample_rows": [
+          [
+            "omamori",
+            "",
+            "1",
+            "おまもり",
+            "プロローグを完了する。",
+            "フェルト製のおまもり。不揃いな縫い目がかわいらしい。",
+            "見た目は下手でも、ちゃんと効くから"
+          ],
+          [
+            "cookie",
+            "",
+            "1",
+            "クッキー",
+            "1日目夜の会話で、冴子に食の好みを尋ねる。",
+            "人型のジンジャークッキー。砂糖の笑顔が食欲を誘う。",
+            "本物は、もっと温かいけどね"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/received_box.csv",
+        "lines": 100,
+        "chars": 1975,
+        "rows": 8,
+        "columns": 6,
+        "header": [
+          "id",
+          "from",
+          "sent_at",
+          "address",
+          "sub",
+          "body"
+        ],
+        "sample_rows": [
+          [
+            "7",
+            "7",
+            "2008/10/11 15:52",
+            "安田さん",
+            "昨日の件だけど",
+            "昨日話した件なんだけどどうかな？\n\n萌香ちゃんが行きたいって言ってた場所、人気のカフェみたいだから、\n出席するかどうかだけでも返信してくれると助かる！\n\n忙しいのは分かるけど、友達ならこれぐらいは本当お願いね😅"
+          ],
+          [
+            "6",
+            "6",
+            "2008/10/10 13:32",
+            "安田さん",
+            "女子会の件😁",
+            "こんばんわ✨\n忙しそうなのにｺﾞﾒﾝ💦\n\n前に話した女子会🎨のことなんだｹﾄﾞ、\n萌香ちゃんが18日にやりたいって❗️\n\n他のメンバーは私とサヤカちゃんなんだけど、\n良かったら…冴子ちゃんも一緒にどうｶﾅ??\n\nごはん🍰食べたり期末の過去問📘共有したり、\nすっごく楽しいと思う😁\n\nそれでゎ、返信待ってﾏｽ😄"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/scolds.csv",
+        "lines": 9,
+        "chars": 184,
+        "rows": 5,
+        "columns": 2,
+        "header": [
+          "reason",
+          "quote"
+        ],
+        "sample_rows": [
+          [
+            "wrong_answer",
+            "見当違いな返事ばっかり。\nあなたはもう、話しても楽しくないわ。"
+          ],
+          [
+            "silent",
+            "質問してもずっと黙ってるなら、\nもうあなたは必要ないわ。"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/sent_box.csv",
+        "lines": 1,
+        "chars": 25,
+        "rows": 1,
+        "columns": 4,
+        "header": [
+          "sent_at",
+          "address",
+          "sub",
+          "body"
+        ],
+        "sample_rows": []
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/speakers.csv",
+        "lines": 17,
+        "chars": 334,
+        "rows": 17,
+        "columns": 5,
+        "header": [
+          "id",
+          "name",
+          "red",
+          "green",
+          "blue"
+        ],
+        "sample_rows": [
+          [
+            "m",
+            "",
+            "255",
+            "255",
+            "255"
+          ],
+          [
+            "center",
+            "",
+            "255",
+            "255",
+            "255"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/staffs-stove.csv",
+        "lines": 27,
+        "chars": 314,
+        "rows": 27,
+        "columns": 2,
+        "header": [
+          "開発",
+          "SAVE HAVN STUDIO"
+        ],
+        "sample_rows": [
+          [
+            "",
+            ""
+          ],
+          [
+            "シナリオ",
+            "kyp"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/staffs.csv",
+        "lines": 25,
+        "chars": 277,
+        "rows": 25,
+        "columns": 2,
+        "header": [
+          "開発",
+          "SAVE HAVN STUDIO"
+        ],
+        "sample_rows": [
+          [
+            "",
+            ""
+          ],
+          [
+            "シナリオ",
+            "kyp"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/ui.csv",
+        "lines": 196,
+        "chars": 4636,
+        "rows": 183,
+        "columns": 3,
+        "header": [
+          "preface",
+          "msg",
+          "このゲームには、間接的な残酷描写・性表現が含まれています。\nプレイする際には十分注意し、こまめに休憩を取ってください。"
+        ],
+        "sample_rows": [
+          [],
+          [
+            "confirm",
+            "head",
+            "本当に${item}を${face}に渡しますか？"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/chapter1.csv",
+        "lines": 7,
+        "chars": 102,
+        "rows": 6,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_1"
+          ],
+          [
+            "object",
+            "add",
+            "omamori"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/chapter2.csv",
+        "lines": 6,
+        "chars": 69,
+        "rows": 5,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "2"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_2"
+          ],
+          [
+            "center",
+            "CHAPTER 2\nEcifircas"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/chapter3.csv",
+        "lines": 10,
+        "chars": 140,
+        "rows": 9,
+        "columns": 2,
+        "header": [
+          "chapter",
+          "3"
+        ],
+        "sample_rows": [
+          [
+            "achieve",
+            "CHAPTER_3"
+          ],
+          [
+            "center",
+            "CHAPTER 3\nNice Ways to Die"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/ending_g.csv",
+        "lines": 95,
+        "chars": 1515,
+        "rows": 95,
+        "columns": 2,
+        "header": [
+          "intro",
+          "2008年10月12日"
+        ],
+        "sample_rows": [
+          [
+            "open"
+          ],
+          [
+            "play",
+            "ending",
+            "common"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/ending_g2.csv",
+        "lines": 34,
+        "chars": 383,
+        "rows": 33,
+        "columns": 1,
+        "header": [
+          "open"
+        ],
+        "sample_rows": [
+          [
+            "cake",
+            "ending"
+          ],
+          [
+            "layout",
+            "ribbon"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/ending_p.csv",
+        "lines": 104,
+        "chars": 1400,
+        "rows": 104,
+        "columns": 2,
+        "header": [
+          "intro",
+          "2008年10月12日"
+        ],
+        "sample_rows": [
+          [
+            "open"
+          ],
+          [
+            "play",
+            "ending",
+            "common"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/postend_atonement.csv",
+        "lines": 131,
+        "chars": 2322,
+        "rows": 120,
+        "columns": 1,
+        "header": [
+          "# 自殺エンド"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "postend",
+            "piano"
+          ],
+          [
+            "cake",
+            "postend"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/postend_suicide.csv",
+        "lines": 84,
+        "chars": 1096,
+        "rows": 79,
+        "columns": 1,
+        "header": [
+          "# 自殺エンド"
+        ],
+        "sample_rows": [
+          [
+            "play",
+            "postend",
+            "nopiano"
+          ],
+          [
+            "cake",
+            "postend"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ja/basic/prologue.csv",
+        "lines": 141,
+        "chars": 1801,
+        "rows": 124,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "cake",
+            "prologue"
+          ],
+          [
+            "action",
+            "wake-up"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/candidates.csv",
+        "lines": 110,
+        "chars": 1820,
+        "rows": 110,
+        "columns": 2,
+        "header": [
+          "id",
+          "name"
+        ],
+        "sample_rows": [
+          [
+            "silent",
+            "..."
+          ],
+          [
+            "yes",
+            "응."
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_1.csv",
+        "lines": 798,
+        "chars": 16308,
+        "rows": 672,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "play"
+          ],
+          [
+            "bg",
+            "black"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_2.csv",
+        "lines": 980,
+        "chars": 21192,
+        "rows": 818,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "maru"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_3.csv",
+        "lines": 924,
+        "chars": 20297,
+        "rows": 773,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "bg",
+            "black"
+          ],
+          [
+            "survivor",
+            "add",
+            "yui"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_4.csv",
+        "lines": 1197,
+        "chars": 27961,
+        "rows": 1010,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "shimon"
+          ],
+          [
+            "survivor",
+            "add",
+            "akari"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_5.csv",
+        "lines": 1179,
+        "chars": 26945,
+        "rows": 1008,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "clara"
+          ],
+          [
+            "item",
+            "add",
+            "cherry"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_6.csv",
+        "lines": 750,
+        "chars": 17600,
+        "rows": 642,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "item",
+            "add",
+            "takuan"
+          ],
+          [
+            "bg",
+            "room",
+            "quake",
+            "heavy"
+          ]
+        ]
+      },
+      {
+        "name": "full_cmp/scripts/prod/ko/day_7g.csv",
+        "lines": 420,
+        "chars": 9740,
+        "rows": 366,
+        "columns": 2,
+        "header": [
+          "skit",
+          "1"
+        ],
+        "sample_rows": [
+          [
+            "survivor",
+            "add",
+            "kazu"
+          ],
+          [
+            "item",
+            "add",
+            "cake"
+          ]
+        ]
+      }
+    ],
+    "json_files_count": 349
+  },
+  "carved": {
+    "count": 2
+  }
+}

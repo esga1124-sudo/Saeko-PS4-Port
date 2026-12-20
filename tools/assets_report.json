@@ -1,0 +1,480 @@
+{
+  "source": "C:\\Saekops4\\extracted_assets\\full_cmp",
+  "destination": "C:\\Saekops4\\assets\\full_cmp",
+  "files": 4560,
+  "bytes": 54593106,
+  "excluded_files": 37,
+  "excluded_sample": [
+    "images/resize.sh",
+    "musics/toogg.sh",
+    "scripts/prototype/en/day1.csv",
+    "scripts/prototype/en/faces.csv",
+    "scripts/prototype/en/items.csv",
+    "scripts/prototype/en/len.rb",
+    "scripts/prototype/en/menu.csv",
+    "scripts/prototype/en/night1.csv",
+    "scripts/prototype/en/speakers.csv",
+    "scripts/prototype/en/ui.csv",
+    "scripts/prototype/ja/day1.csv",
+    "scripts/prototype/ja/day2.csv",
+    "scripts/prototype/ja/day3.csv",
+    "scripts/prototype/ja/end1.csv",
+    "scripts/prototype/ja/faces.csv",
+    "scripts/prototype/ja/items.csv",
+    "scripts/prototype/ja/len.rb",
+    "scripts/prototype/ja/night1.csv",
+    "scripts/prototype/ja/night2.csv",
+    "scripts/prototype/ja/speakers.csv",
+    "scripts/prototype/ja/ui.csv",
+    "scripts/prototype/zh_cn/day1.csv",
+    "scripts/prototype/zh_cn/faces.csv",
+    "scripts/prototype/zh_cn/items.csv",
+    "scripts/prototype/zh_cn/len.rb",
+    "scripts/prototype/zh_cn/menu.csv",
+    "scripts/prototype/zh_cn/night1.csv",
+    "scripts/prototype/zh_cn/speakers.csv",
+    "scripts/prototype/zh_cn/ui.csv",
+    "scripts/prototype/zh_tw/day1.csv",
+    "scripts/prototype/zh_tw/faces.csv",
+    "scripts/prototype/zh_tw/items.csv",
+    "scripts/prototype/zh_tw/len.rb",
+    "scripts/prototype/zh_tw/menu.csv",
+    "scripts/prototype/zh_tw/night1.csv",
+    "scripts/prototype/zh_tw/speakers.csv",
+    "scripts/prototype/zh_tw/ui.csv"
+  ],
+  "by_branch": [
+    {
+      "branch": "images/cakes",
+      "files": 1697,
+      "bytes": 2830982
+    },
+    {
+      "branch": "images/characters",
+      "files": 1217,
+      "bytes": 6983282
+    },
+    {
+      "branch": "images/room",
+      "files": 378,
+      "bytes": 2065166
+    },
+    {
+      "branch": "images/midnight",
+      "files": 276,
+      "bytes": 613059
+    },
+    {
+      "branch": "images/cutins",
+      "files": 233,
+      "bytes": 980560
+    },
+    {
+      "branch": "scripts/prod",
+      "files": 201,
+      "bytes": 1904359
+    },
+    {
+      "branch": "images/night",
+      "files": 155,
+      "bytes": 1956412
+    },
+    {
+      "branch": "images/ui",
+      "files": 92,
+      "bytes": 278643
+    },
+    {
+      "branch": "images/faces",
+      "files": 48,
+      "bytes": 50182
+    },
+    {
+      "branch": "images/title",
+      "files": 44,
+      "bytes": 183878
+    },
+    {
+      "branch": "images/effects",
+      "files": 30,
+      "bytes": 359679
+    },
+    {
+      "branch": "images/ending",
+      "files": 26,
+      "bytes": 322767
+    },
+    {
+      "branch": "images/endroll",
+      "files": 26,
+      "bytes": 78789
+    },
+    {
+      "branch": "images/intro",
+      "files": 24,
+      "bytes": 162024
+    },
+    {
+      "branch": "musics/day",
+      "files": 13,
+      "bytes": 15612915
+    },
+    {
+      "branch": "images/demomenu",
+      "files": 10,
+      "bytes": 292879
+    },
+    {
+      "branch": "fx/swallow",
+      "files": 7,
+      "bytes": 151473
+    },
+    {
+      "branch": "musics/night",
+      "files": 6,
+      "bytes": 6584308
+    },
+    {
+      "branch": "images/icons",
+      "files": 5,
+      "bytes": 11700
+    },
+    {
+      "branch": "images/exhibitionend",
+      "files": 4,
+      "bytes": 80401
+    },
+    {
+      "branch": "musics/ending",
+      "files": 3,
+      "bytes": 2160363
+    },
+    {
+      "branch": "musics/midnight",
+      "files": 3,
+      "bytes": 2261431
+    },
+    {
+      "branch": "data/sukebo",
+      "files": 2,
+      "bytes": 53011
+    },
+    {
+      "branch": "images/postend",
+      "files": 2,
+      "bytes": 4627
+    },
+    {
+      "branch": "musics/postend",
+      "files": 2,
+      "bytes": 1498980
+    },
+    {
+      "branch": "data/day2.json",
+      "files": 1,
+      "bytes": 2912
+    },
+    {
+      "branch": "data/day3.json",
+      "files": 1,
+      "bytes": 4184
+    },
+    {
+      "branch": "data/day4_kina.json",
+      "files": 1,
+      "bytes": 4922
+    },
+    {
+      "branch": "data/day4_yui.json",
+      "files": 1,
+      "bytes": 2792
+    },
+    {
+      "branch": "data/day5_kina.json",
+      "files": 1,
+      "bytes": 4856
+    },
+    {
+      "branch": "data/day5_shimon.json",
+      "files": 1,
+      "bytes": 4860
+    },
+    {
+      "branch": "data/day5_yui.json",
+      "files": 1,
+      "bytes": 5131
+    },
+    {
+      "branch": "data/day6.json",
+      "files": 1,
+      "bytes": 5362
+    },
+    {
+      "branch": "data/day7_g.json",
+      "files": 1,
+      "bytes": 5133
+    },
+    {
+      "branch": "data/day7_p.json",
+      "files": 1,
+      "bytes": 5349
+    },
+    {
+      "branch": "data/initial.json",
+      "files": 1,
+      "bytes": 1852
+    },
+    {
+      "branch": "data/midnight1.json",
+      "files": 1,
+      "bytes": 3146
+    },
+    {
+      "branch": "data/musics.csv",
+      "files": 1,
+      "bytes": 1300
+    },
+    {
+      "branch": "data/night6.json",
+      "files": 1,
+      "bytes": 5115
+    },
+    {
+      "branch": "data/nights.json",
+      "files": 1,
+      "bytes": 2165
+    },
+    {
+      "branch": "fx/call_end.ogg",
+      "files": 1,
+      "bytes": 9442
+    },
+    {
+      "branch": "fx/call_receive.ogg",
+      "files": 1,
+      "bytes": 4585
+    },
+    {
+      "branch": "fx/call_vibe.ogg",
+      "files": 1,
+      "bytes": 17200
+    },
+    {
+      "branch": "fx/cellphone_back.ogg",
+      "files": 1,
+      "bytes": 9546
+    },
+    {
+      "branch": "fx/cellphone_normal.ogg",
+      "files": 1,
+      "bytes": 9140
+    },
+    {
+      "branch": "fx/cellphone_scroll.ogg",
+      "files": 1,
+      "bytes": 9141
+    },
+    {
+      "branch": "fx/cellphone_submit.ogg",
+      "files": 1,
+      "bytes": 9083
+    },
+    {
+      "branch": "fx/endsqueeze_atonement.ogg",
+      "files": 1,
+      "bytes": 1050504
+    },
+    {
+      "branch": "fx/endsqueeze_suicide.ogg",
+      "files": 1,
+      "bytes": 1211450
+    },
+    {
+      "branch": "fx/g_end_tap.ogg",
+      "files": 1,
+      "bytes": 8855
+    },
+    {
+      "branch": "fx/kina_jumpscare.ogg",
+      "files": 1,
+      "bytes": 31883
+    },
+    {
+      "branch": "fx/logo_hyperreal.ogg",
+      "files": 1,
+      "bytes": 34417
+    },
+    {
+      "branch": "fx/logo_safehavnstudio.ogg",
+      "files": 1,
+      "bytes": 28721
+    },
+    {
+      "branch": "fx/midnight_stop.ogg",
+      "files": 1,
+      "bytes": 10373
+    },
+    {
+      "branch": "fx/night_dying.ogg",
+      "files": 1,
+      "bytes": 34316
+    },
+    {
+      "branch": "fx/postend_atonement.ogg",
+      "files": 1,
+      "bytes": 143440
+    },
+    {
+      "branch": "fx/postend_suicide.ogg",
+      "files": 1,
+      "bytes": 86890
+    },
+    {
+      "branch": "fx/saeko_voice.ogg",
+      "files": 1,
+      "bytes": 28571
+    },
+    {
+      "branch": "fx/squeeze.ogg",
+      "files": 1,
+      "bytes": 116481
+    },
+    {
+      "branch": "fx/squeeze_clara.ogg",
+      "files": 1,
+      "bytes": 116532
+    },
+    {
+      "branch": "fx/sukebo_boots.ogg",
+      "files": 1,
+      "bytes": 7392
+    },
+    {
+      "branch": "fx/sukebo_clear.ogg",
+      "files": 1,
+      "bytes": 20786
+    },
+    {
+      "branch": "fx/sukebo_collide.ogg",
+      "files": 1,
+      "bytes": 5659
+    },
+    {
+      "branch": "fx/sukebo_dead.ogg",
+      "files": 1,
+      "bytes": 11236
+    },
+    {
+      "branch": "fx/sukebo_finger.ogg",
+      "files": 1,
+      "bytes": 10055
+    },
+    {
+      "branch": "fx/sukebo_jump.ogg",
+      "files": 1,
+      "bytes": 4618
+    },
+    {
+      "branch": "fx/sukebo_launch.ogg",
+      "files": 1,
+      "bytes": 5659
+    },
+    {
+      "branch": "fx/sukebo_paper.ogg",
+      "files": 1,
+      "bytes": 21111
+    },
+    {
+      "branch": "fx/survivor_voice.ogg",
+      "files": 1,
+      "bytes": 6764
+    },
+    {
+      "branch": "fx/ui_cancel.ogg",
+      "files": 1,
+      "bytes": 13923
+    },
+    {
+      "branch": "fx/ui_change.ogg",
+      "files": 1,
+      "bytes": 13810
+    },
+    {
+      "branch": "fx/ui_hover.ogg",
+      "files": 1,
+      "bytes": 6626
+    },
+    {
+      "branch": "fx/ui_select.ogg",
+      "files": 1,
+      "bytes": 15314
+    },
+    {
+      "branch": "fx/ui_skip.ogg",
+      "files": 1,
+      "bytes": 13913
+    },
+    {
+      "branch": "fx/ui_submit.ogg",
+      "files": 1,
+      "bytes": 57301
+    },
+    {
+      "branch": "images/chapter1",
+      "files": 1,
+      "bytes": 13479
+    },
+    {
+      "branch": "musics/endroll",
+      "files": 1,
+      "bytes": 493719
+    },
+    {
+      "branch": "musics/intro",
+      "files": 1,
+      "bytes": 248407
+    },
+    {
+      "branch": "musics/preface",
+      "files": 1,
+      "bytes": 268476
+    },
+    {
+      "branch": "musics/prologue",
+      "files": 1,
+      "bytes": 1960576
+    },
+    {
+      "branch": "musics/title",
+      "files": 1,
+      "bytes": 882763
+    }
+  ],
+  "by_extension": [
+    {
+      "ext": ".png",
+      "files": 3825
+    },
+    {
+      "ext": ".json",
+      "files": 349
+    },
+    {
+      "ext": ".csv",
+      "files": 312
+    },
+    {
+      "ext": ".ogg",
+      "files": 74
+    }
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "missing_required": [],
+  "dry_run": false
+}

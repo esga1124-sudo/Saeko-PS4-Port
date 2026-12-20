@@ -1,0 +1,5638 @@
+{
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "ref_lang": "en",
+  "script_files_scanned": 136,
+  "tables_by_lang": {
+    "en": {
+      "candidates.csv": true,
+      "faces.csv": true,
+      "incoming_calls.csv": true,
+      "items.csv": true,
+      "news.csv": true,
+      "novelpages.csv": true,
+      "objects.csv": true,
+      "received_box.csv": true,
+      "scolds.csv": true,
+      "speakers.csv": true,
+      "staffs-stove.csv": true,
+      "staffs.csv": true,
+      "ui.csv": true
+    },
+    "ja": {
+      "candidates.csv": true,
+      "faces.csv": true,
+      "incoming_calls.csv": true,
+      "items.csv": true,
+      "news.csv": true,
+      "novelpages.csv": true,
+      "objects.csv": true,
+      "received_box.csv": true,
+      "scolds.csv": true,
+      "speakers.csv": true,
+      "staffs-stove.csv": true,
+      "staffs.csv": true,
+      "ui.csv": true
+    },
+    "ko": {
+      "candidates.csv": true,
+      "faces.csv": true,
+      "incoming_calls.csv": true,
+      "items.csv": true,
+      "news.csv": true,
+      "novelpages.csv": true,
+      "objects.csv": true,
+      "received_box.csv": true,
+      "scolds.csv": true,
+      "speakers.csv": true,
+      "staffs-stove.csv": true,
+      "staffs.csv": true,
+      "ui.csv": true
+    },
+    "zh-cn": {
+      "candidates.csv": true,
+      "faces.csv": true,
+      "incoming_calls.csv": true,
+      "items.csv": true,
+      "news.csv": true,
+      "novelpages.csv": true,
+      "objects.csv": true,
+      "received_box.csv": true,
+      "scolds.csv": true,
+      "speakers.csv": true,
+      "staffs-stove.csv": true,
+      "staffs.csv": true,
+      "ui.csv": true
+    },
+    "zh-tw": {
+      "candidates.csv": true,
+      "faces.csv": true,
+      "incoming_calls.csv": true,
+      "items.csv": true,
+      "news.csv": true,
+      "novelpages.csv": true,
+      "objects.csv": true,
+      "received_box.csv": true,
+      "scolds.csv": true,
+      "speakers.csv": true,
+      "staffs-stove.csv": true,
+      "staffs.csv": true,
+      "ui.csv": true
+    }
+  },
+  "known_counts": {
+    "speakers": 16,
+    "items": 18,
+    "objects": 10,
+    "faces": 11,
+    "characters_with_sprites": 11,
+    "cakes": 15,
+    "cutins": 252,
+    "fx_files": 42,
+    "musics_csv_pairs": 28
+  },
+  "commands": {
+    "<speaker>": {
+      "count": 16894,
+      "arities": {
+        "2": 16894
+      },
+      "columns": {
+        "col_0": {
+          "unique_count": 15,
+          "top_values": [
+            [
+              "rin",
+              4387
+            ],
+            [
+              "m",
+              3030
+            ],
+            [
+              "chio",
+              1515
+            ],
+            [
+              "kina",
+              1175
+            ],
+            [
+              "yui",
+              1164
+            ],
+            [
+              "saeko",
+              1163
+            ],
+            [
+              "akari",
+              900
+            ],
+            [
+              "shimon",
+              835
+            ],
+            [
+              "clara",
+              740
+            ],
+            [
+              "kazu",
+              560
+            ],
+            [
+              "moko",
+              490
+            ],
+            [
+              "maru",
+              480
+            ],
+            [
+              "taki",
+              370
+            ],
+            [
+              "center",
+              75
+            ],
+            [
+              "radio",
+              10
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:5: ['m', 'I wake up in darkness.']",
+        "en/day_1.csv:7: ['m', 'The space smells unfamiliar. It is large, cool, and more than anything else... Dark.']",
+        "en/day_1.csv:9: ['m', '...']",
+        "en/day_1.csv:14: ['m', 'Breathe in, breathe out.']",
+        "en/day_1.csv:16: ['m', \"As my eyes adjust, outlines come into focus. At the same time, I'm struck with an odd feeling in the back of my head.\"]"
+      ]
+    },
+    "show": {
+      "count": 5259,
+      "arities": {
+        "1": 530,
+        "3": 4509,
+        "5": 220
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 10,
+          "top_values": [
+            [
+              "chio",
+              930
+            ],
+            [
+              "yui",
+              705
+            ],
+            [
+              "kina",
+              625
+            ],
+            [
+              "shimon",
+              525
+            ],
+            [
+              "akari",
+              410
+            ],
+            [
+              "clara",
+              380
+            ],
+            [
+              "moko",
+              364
+            ],
+            [
+              "kazu",
+              345
+            ],
+            [
+              "maru",
+              300
+            ],
+            [
+              "taki",
+              145
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 46,
+          "top_values": [
+            [
+              "smile",
+              685
+            ],
+            [
+              "confused",
+              475
+            ],
+            [
+              "normal",
+              460
+            ],
+            [
+              "surprised",
+              304
+            ],
+            [
+              "disgusted",
+              300
+            ],
+            [
+              "serious",
+              285
+            ],
+            [
+              "smug",
+              180
+            ],
+            [
+              "weaksmile",
+              175
+            ],
+            [
+              "feared",
+              140
+            ],
+            [
+              "tense",
+              140
+            ],
+            [
+              "rolleyes",
+              130
+            ],
+            [
+              "determined",
+              120
+            ],
+            [
+              "crazy",
+              120
+            ],
+            [
+              "angry",
+              105
+            ],
+            [
+              "confusedsmile",
+              95
+            ],
+            [
+              "smirk",
+              85
+            ],
+            [
+              "weaksmug",
+              80
+            ],
+            [
+              "jitome",
+              80
+            ],
+            [
+              "crazysmile",
+              75
+            ],
+            [
+              "cry",
+              70
+            ],
+            [
+              "confident",
+              70
+            ],
+            [
+              "worried",
+              65
+            ],
+            [
+              "boredsmile",
+              50
+            ],
+            [
+              "ashamed",
+              35
+            ],
+            [
+              "sweatfeared",
+              35
+            ],
+            [
+              "relieved",
+              35
+            ],
+            [
+              "grin",
+              30
+            ],
+            [
+              "kirakira",
+              30
+            ],
+            [
+              "insane",
+              30
+            ],
+            [
+              "shy",
+              25
+            ],
+            [
+              "laugh",
+              25
+            ],
+            [
+              "thinking",
+              20
+            ],
+            [
+              "sad",
+              20
+            ],
+            [
+              "crysmile",
+              20
+            ],
+            [
+              "aroused",
+              20
+            ],
+            [
+              "fearangry",
+              20
+            ],
+            [
+              "ripped",
+              15
+            ],
+            [
+              "weakaroused",
+              15
+            ],
+            [
+              "worrysweat",
+              10
+            ],
+            [
+              "sweatsurprised",
+              10
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 6,
+          "top_values": [
+            [
+              "taki",
+              120
+            ],
+            [
+              "kina",
+              30
+            ],
+            [
+              "shimon",
+              30
+            ],
+            [
+              "chio",
+              20
+            ],
+            [
+              "clara",
+              15
+            ],
+            [
+              "akari",
+              5
+            ]
+          ]
+        },
+        "col_4": {
+          "unique_count": 13,
+          "top_values": [
+            [
+              "smile",
+              50
+            ],
+            [
+              "feared",
+              30
+            ],
+            [
+              "normal",
+              30
+            ],
+            [
+              "shadow",
+              20
+            ],
+            [
+              "grin",
+              15
+            ],
+            [
+              "determined",
+              15
+            ],
+            [
+              "confused",
+              15
+            ],
+            [
+              "serious",
+              10
+            ],
+            [
+              "disgusted",
+              10
+            ],
+            [
+              "angry",
+              10
+            ],
+            [
+              "surprised",
+              5
+            ],
+            [
+              "smug",
+              5
+            ],
+            [
+              "jitome",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:44: ['show', 'moko', 'surprised']",
+        "en/day_1.csv:51: ['show', 'moko', 'angry']",
+        "en/day_1.csv:56: ['show', 'moko', 'surprised']",
+        "en/day_1.csv:63: ['show', 'moko', 'worried']",
+        "en/day_1.csv:72: ['show', 'moko', 'smile']"
+      ]
+    },
+    "s": {
+      "count": 2215,
+      "arities": {
+        "3": 2215
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 29,
+          "top_values": [
+            [
+              "",
+              510
+            ],
+            [
+              "normal",
+              375
+            ],
+            [
+              "serious",
+              280
+            ],
+            [
+              "bored",
+              180
+            ],
+            [
+              "side_normal",
+              115
+            ],
+            [
+              "angry",
+              100
+            ],
+            [
+              "tilted",
+              85
+            ],
+            [
+              "front_angry",
+              65
+            ],
+            [
+              "front_normal",
+              65
+            ],
+            [
+              "lookaway",
+              60
+            ],
+            [
+              "smile",
+              50
+            ],
+            [
+              "closed",
+              45
+            ],
+            [
+              "front_smile",
+              35
+            ],
+            [
+              "side_smile",
+              30
+            ],
+            [
+              "side_asking",
+              25
+            ],
+            [
+              "front_shocked",
+              25
+            ],
+            [
+              "walk",
+              20
+            ],
+            [
+              "side_grin",
+              20
+            ],
+            [
+              "front_sad",
+              20
+            ],
+            [
+              "lookaway_smile",
+              20
+            ],
+            [
+              "front_smug",
+              15
+            ],
+            [
+              "side_closed",
+              15
+            ],
+            [
+              "side_sad",
+              15
+            ],
+            [
+              "stand",
+              10
+            ],
+            [
+              "side_serious",
+              10
+            ],
+            [
+              "front_closed",
+              10
+            ],
+            [
+              "smug",
+              5
+            ],
+            [
+              "front_embarassed",
+              5
+            ],
+            [
+              "closedsmile",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1018,
+          "top_values": [
+            [
+              "...",
+              130
+            ],
+            [
+              "哦...",
+              10
+            ],
+            [
+              "그래...",
+              9
+            ],
+            [
+              "そう...",
+              8
+            ],
+            [
+              "是吗...",
+              7
+            ],
+            [
+              "是嗎...",
+              7
+            ],
+            [
+              "Hey.",
+              6
+            ],
+            [
+              "...Hey.",
+              6
+            ],
+            [
+              "ふーん...",
+              6
+            ],
+            [
+              "흐음...",
+              6
+            ],
+            [
+              "你啊...",
+              6
+            ],
+            [
+              "...麟。",
+              6
+            ],
+            [
+              "...真的？",
+              6
+            ],
+            [
+              "...ねえ。",
+              5
+            ],
+            [
+              "...있잖아.",
+              5
+            ],
+            [
+              "Hmm...",
+              4
+            ],
+            [
+              "ねえ。",
+              4
+            ],
+            [
+              "있잖아.",
+              4
+            ],
+            [
+              "...唉...",
+              4
+            ],
+            [
+              "除此之外嘛...",
+              4
+            ],
+            [
+              "麟。",
+              4
+            ],
+            [
+              "哦...？",
+              4
+            ],
+            [
+              "...What?",
+              3
+            ],
+            [
+              "Hm...",
+              3
+            ],
+            [
+              "...Really?",
+              3
+            ],
+            [
+              "...？",
+              3
+            ],
+            [
+              "...はあ。",
+              3
+            ],
+            [
+              "...本当？",
+              3
+            ],
+            [
+              "...！",
+              3
+            ],
+            [
+              "뭐?",
+              3
+            ],
+            [
+              "...뭐?",
+              3
+            ],
+            [
+              "...휴.",
+              3
+            ],
+            [
+              "...정말?",
+              3
+            ],
+            [
+              "...是么。",
+              3
+            ],
+            [
+              "不过...",
+              3
+            ],
+            [
+              "...是嗎。",
+              3
+            ],
+            [
+              "不過...",
+              3
+            ],
+            [
+              "What?",
+              2
+            ],
+            [
+              "Okay...",
+              2
+            ],
+            [
+              "...?",
+              2
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:7: ['s', 'normal', 'So, how was your day?']",
+        "en/night_1.csv:9: ['s', 'normal', \"It was rough for a first day, wasn't it?\"]",
+        "en/night_1.csv:13: ['s', 'angry', 'Respond.']",
+        "en/night_1.csv:17: ['s', 'angry', 'Answer when I ask a question. If you screw up again...you got it?']",
+        "en/night_1.csv:23: ['s', 'normal', \"The last supervisor isn't around anymore.\"]"
+      ]
+    },
+    "label": {
+      "count": 1445,
+      "arities": {
+        "3": 1075,
+        "4": 370
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 63,
+          "top_values": [
+            [
+              "4",
+              135
+            ],
+            [
+              "5",
+              120
+            ],
+            [
+              "2",
+              115
+            ],
+            [
+              "3",
+              115
+            ],
+            [
+              "6",
+              105
+            ],
+            [
+              "9",
+              105
+            ],
+            [
+              "7",
+              90
+            ],
+            [
+              "8",
+              35
+            ],
+            [
+              "10",
+              35
+            ],
+            [
+              "12",
+              30
+            ],
+            [
+              "7a",
+              30
+            ],
+            [
+              "2b",
+              25
+            ],
+            [
+              "11",
+              25
+            ],
+            [
+              "4a",
+              25
+            ],
+            [
+              "8a",
+              25
+            ],
+            [
+              "9b",
+              25
+            ],
+            [
+              "2a",
+              20
+            ],
+            [
+              "9a",
+              20
+            ],
+            [
+              "4a2",
+              20
+            ],
+            [
+              "13",
+              20
+            ],
+            [
+              "1a",
+              20
+            ],
+            [
+              "3a",
+              15
+            ],
+            [
+              "4c",
+              15
+            ],
+            [
+              "5a",
+              15
+            ],
+            [
+              "4b",
+              10
+            ],
+            [
+              "6a",
+              10
+            ],
+            [
+              "7aa",
+              10
+            ],
+            [
+              "7bb",
+              10
+            ],
+            [
+              "7c1",
+              10
+            ],
+            [
+              "7d",
+              10
+            ],
+            [
+              "8cc",
+              10
+            ],
+            [
+              "8cd",
+              10
+            ],
+            [
+              "4a3",
+              10
+            ],
+            [
+              "5b",
+              10
+            ],
+            [
+              "8b1",
+              10
+            ],
+            [
+              "6a2",
+              10
+            ],
+            [
+              "6b",
+              10
+            ],
+            [
+              "4c2",
+              5
+            ],
+            [
+              "7b",
+              5
+            ],
+            [
+              "8c1",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 97,
+          "top_values": [
+            [
+              "yes",
+              160
+            ],
+            [
+              "nop",
+              105
+            ],
+            [
+              "other",
+              90
+            ],
+            [
+              "chio",
+              80
+            ],
+            [
+              "kina",
+              70
+            ],
+            [
+              "yui",
+              70
+            ],
+            [
+              "akari",
+              60
+            ],
+            [
+              "no",
+              60
+            ],
+            [
+              "clara",
+              55
+            ],
+            [
+              "kazu",
+              35
+            ],
+            [
+              "nothing",
+              35
+            ],
+            [
+              "maru",
+              30
+            ],
+            [
+              "why",
+              30
+            ],
+            [
+              "sorry",
+              30
+            ],
+            [
+              "shimon",
+              25
+            ],
+            [
+              "taki",
+              20
+            ],
+            [
+              "moko",
+              20
+            ],
+            [
+              "soudane",
+              15
+            ],
+            [
+              "hontou",
+              15
+            ],
+            [
+              "etto",
+              10
+            ],
+            [
+              "koreni",
+              10
+            ],
+            [
+              "wakatta",
+              10
+            ],
+            [
+              "q_sukinamono",
+              10
+            ],
+            [
+              "q_doushite",
+              10
+            ],
+            [
+              "q_seikaku",
+              10
+            ],
+            [
+              "over",
+              10
+            ],
+            [
+              "q_sukina",
+              10
+            ],
+            [
+              "sonna",
+              10
+            ],
+            [
+              "naruhodo",
+              10
+            ],
+            [
+              "why_you_eat",
+              5
+            ],
+            [
+              "good",
+              5
+            ],
+            [
+              "wakaranai",
+              5
+            ],
+            [
+              "aru",
+              5
+            ],
+            [
+              "nai",
+              5
+            ],
+            [
+              "donna",
+              5
+            ],
+            [
+              "wasuretai",
+              5
+            ],
+            [
+              "dakara_donna",
+              5
+            ],
+            [
+              "datte",
+              5
+            ],
+            [
+              "of_course",
+              5
+            ],
+            [
+              "kawaii",
+              5
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 17,
+          "top_values": [
+            [
+              "other",
+              160
+            ],
+            [
+              "cherry",
+              30
+            ],
+            [
+              "tamagoyaki",
+              25
+            ],
+            [
+              "cake",
+              25
+            ],
+            [
+              "peanuts",
+              15
+            ],
+            [
+              "ipod",
+              15
+            ],
+            [
+              "milk",
+              15
+            ],
+            [
+              "pineapple",
+              15
+            ],
+            [
+              "takuan",
+              15
+            ],
+            [
+              "koma",
+              10
+            ],
+            [
+              "tissue",
+              10
+            ],
+            [
+              "napkin",
+              10
+            ],
+            [
+              "cup",
+              5
+            ],
+            [
+              "rubberband",
+              5
+            ],
+            [
+              "cupphone",
+              5
+            ],
+            [
+              "stamp",
+              5
+            ],
+            [
+              "clip",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:178: ['label', '2', 'taki']",
+        "en/day_1.csv:298: ['label', '2', 'chio']",
+        "en/day_1.csv:526: ['label', '4', 'moko', 'other']",
+        "en/day_1.csv:534: ['label', '4', 'chio', 'other']",
+        "en/day_1.csv:544: ['label', '4', 'taki', 'other']"
+      ]
+    },
+    "skit": {
+      "count": 1140,
+      "arities": {
+        "2": 1140
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 79,
+          "top_values": [
+            [
+              "1",
+              90
+            ],
+            [
+              "2",
+              80
+            ],
+            [
+              "3",
+              80
+            ],
+            [
+              "4",
+              80
+            ],
+            [
+              "5",
+              80
+            ],
+            [
+              "6",
+              60
+            ],
+            [
+              "7",
+              60
+            ],
+            [
+              "9",
+              45
+            ],
+            [
+              "10",
+              40
+            ],
+            [
+              "8",
+              35
+            ],
+            [
+              "12",
+              25
+            ],
+            [
+              "7a",
+              20
+            ],
+            [
+              "11",
+              15
+            ],
+            [
+              "13",
+              15
+            ],
+            [
+              "8a",
+              15
+            ],
+            [
+              "1a",
+              15
+            ],
+            [
+              "2a",
+              10
+            ],
+            [
+              "2b",
+              10
+            ],
+            [
+              "6a",
+              10
+            ],
+            [
+              "4a",
+              10
+            ],
+            [
+              "7b",
+              10
+            ],
+            [
+              "3a",
+              10
+            ],
+            [
+              "9a",
+              10
+            ],
+            [
+              "9b",
+              10
+            ],
+            [
+              "4b",
+              10
+            ],
+            [
+              "7d",
+              10
+            ],
+            [
+              "4a2",
+              10
+            ],
+            [
+              "4a3",
+              10
+            ],
+            [
+              "5a",
+              10
+            ],
+            [
+              "6b",
+              10
+            ],
+            [
+              "2a-end",
+              5
+            ],
+            [
+              "6yui",
+              5
+            ],
+            [
+              "6kina",
+              5
+            ],
+            [
+              "6shimon",
+              5
+            ],
+            [
+              "3a2",
+              5
+            ],
+            [
+              "9c",
+              5
+            ],
+            [
+              "4c",
+              5
+            ],
+            [
+              "4c2",
+              5
+            ],
+            [
+              "7aa",
+              5
+            ],
+            [
+              "7bb",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:1: ['skit', '1']",
+        "en/day_1.csv:173: ['skit', '2']",
+        "en/day_1.csv:395: ['skit', '3']",
+        "en/day_1.csv:522: ['skit', '4']",
+        "en/day_1.csv:602: ['skit', '5']"
+      ]
+    },
+    "action": {
+      "count": 1135,
+      "arities": {
+        "1": 188,
+        "2": 947
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 81,
+          "top_values": [
+            [
+              "idle",
+              85
+            ],
+            [
+              "sway",
+              80
+            ],
+            [
+              "study",
+              60
+            ],
+            [
+              "think",
+              60
+            ],
+            [
+              "nearhand",
+              50
+            ],
+            [
+              "patapata",
+              45
+            ],
+            [
+              "",
+              42
+            ],
+            [
+              "tonton",
+              40
+            ],
+            [
+              "drink-down",
+              25
+            ],
+            [
+              "front|earring",
+              20
+            ],
+            [
+              "drink",
+              20
+            ],
+            [
+              "study|patapata",
+              15
+            ],
+            [
+              "earring",
+              15
+            ],
+            [
+              "nod",
+              15
+            ],
+            [
+              "question",
+              15
+            ],
+            [
+              "1_drawer-kazu",
+              10
+            ],
+            [
+              "1_drawer-none",
+              10
+            ],
+            [
+              "2_open-kazu",
+              10
+            ],
+            [
+              "2_open-none",
+              10
+            ],
+            [
+              "1_room-atonement",
+              10
+            ],
+            [
+              "1_room-suicide",
+              10
+            ],
+            [
+              "nearhand|study",
+              5
+            ],
+            [
+              "study|nearhand",
+              5
+            ],
+            [
+              "stand",
+              5
+            ],
+            [
+              "rin_appear",
+              5
+            ],
+            [
+              "walk|rin_on",
+              5
+            ],
+            [
+              "yes",
+              5
+            ],
+            [
+              "no",
+              5
+            ],
+            [
+              "fitting_a",
+              5
+            ],
+            [
+              "fitting_b",
+              5
+            ],
+            [
+              "rin_hide",
+              5
+            ],
+            [
+              "dark",
+              5
+            ],
+            [
+              "dark|wave_weak",
+              5
+            ],
+            [
+              "dark|wave_strong",
+              5
+            ],
+            [
+              "dark|wave_strong|wind",
+              5
+            ],
+            [
+              "wind",
+              5
+            ],
+            [
+              "dekopin",
+              5
+            ],
+            [
+              "patapata|study",
+              5
+            ],
+            [
+              "1_drawer-chio",
+              5
+            ],
+            [
+              "2_open-chio",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:4: ['action', 'study']",
+        "en/night_1.csv:25: ['action', '']",
+        "en/night_1.csv:30: ['action', 'study']",
+        "en/night_1.csv:33: ['action', 'idle']",
+        "en/night_1.csv:41: ['    action', 'tonton']"
+      ]
+    },
+    "pose": {
+      "count": 1015,
+      "arities": {
+        "2": 10,
+        "3": 770,
+        "4": 235
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 9,
+          "top_values": [
+            [
+              "smile",
+              545
+            ],
+            [
+              "serious",
+              240
+            ],
+            [
+              "",
+              190
+            ],
+            [
+              "tearful",
+              15
+            ],
+            [
+              "grumpy",
+              5
+            ],
+            [
+              "crysmile",
+              5
+            ],
+            [
+              "side",
+              5
+            ],
+            [
+              "study",
+              5
+            ],
+            [
+              "idle",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 9,
+          "top_values": [
+            [
+              "normal",
+              265
+            ],
+            [
+              "pinch",
+              235
+            ],
+            [
+              "black",
+              220
+            ],
+            [
+              "covermouth",
+              140
+            ],
+            [
+              "pick",
+              120
+            ],
+            [
+              "tearful",
+              10
+            ],
+            [
+              "wipehands",
+              5
+            ],
+            [
+              "wipehands_clara",
+              5
+            ],
+            [
+              "side",
+              5
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 27,
+          "top_values": [
+            [
+              "yui-1",
+              25
+            ],
+            [
+              "yui-2",
+              15
+            ],
+            [
+              "yui-3",
+              15
+            ],
+            [
+              "kina-1",
+              15
+            ],
+            [
+              "kina-2",
+              15
+            ],
+            [
+              "kina-3",
+              15
+            ],
+            [
+              "maru-1",
+              10
+            ],
+            [
+              "shimon-1",
+              10
+            ],
+            [
+              "shimon-2",
+              10
+            ],
+            [
+              "kazu-1",
+              10
+            ],
+            [
+              "kazu-2",
+              10
+            ],
+            [
+              "kazu-3",
+              10
+            ],
+            [
+              "moko-1",
+              5
+            ],
+            [
+              "moko-2",
+              5
+            ],
+            [
+              "maru-2",
+              5
+            ],
+            [
+              "maru-3",
+              5
+            ],
+            [
+              "chio-p1",
+              5
+            ],
+            [
+              "chio-p2",
+              5
+            ],
+            [
+              "chio-p3",
+              5
+            ],
+            [
+              "clara-p1",
+              5
+            ],
+            [
+              "clara-p2",
+              5
+            ],
+            [
+              "clara-p3",
+              5
+            ],
+            [
+              "clara-p4",
+              5
+            ],
+            [
+              "clara-g1",
+              5
+            ],
+            [
+              "clara-g2",
+              5
+            ],
+            [
+              "chio-g1",
+              5
+            ],
+            [
+              "chio-g2",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:972: ['pose', 'smile', 'normal']",
+        "en/day_1.csv:979: ['pose', '', 'black']",
+        "en/day_1.csv:982: ['pose', 'smile', 'normal']",
+        "en/day_1.csv:985: ['pose', 'smile', 'pick']",
+        "en/day_1.csv:994: ['pose', '', 'black']"
+      ]
+    },
+    "allow": {
+      "count": 970,
+      "arities": {
+        "2": 2,
+        "3": 968
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 43,
+          "top_values": [
+            [
+              "yes",
+              480
+            ],
+            [
+              "yes|naruhodo",
+              45
+            ],
+            [
+              "yes|no",
+              45
+            ],
+            [
+              "naruhodo",
+              45
+            ],
+            [
+              "yes|sorry",
+              40
+            ],
+            [
+              "yes|thanks",
+              30
+            ],
+            [
+              "hee",
+              25
+            ],
+            [
+              "sorry",
+              20
+            ],
+            [
+              "yes|hee",
+              20
+            ],
+            [
+              "yes|sou",
+              15
+            ],
+            [
+              "oyasumi",
+              15
+            ],
+            [
+              "silent",
+              10
+            ],
+            [
+              "naruhodo|sou",
+              10
+            ],
+            [
+              "sou|naruhodo",
+              10
+            ],
+            [
+              "sou|yes",
+              10
+            ],
+            [
+              "thanks|yes",
+              10
+            ],
+            [
+              "hee|naruhodo",
+              10
+            ],
+            [
+              "yes|wrong",
+              5
+            ],
+            [
+              "sou|silent",
+              5
+            ],
+            [
+              "yes|iranai",
+              5
+            ],
+            [
+              "yes|thanks|iranai",
+              5
+            ],
+            [
+              "yes|sou|naruhodo",
+              5
+            ],
+            [
+              "yes|no|sorry",
+              5
+            ],
+            [
+              "yes|no|naruhodo",
+              5
+            ],
+            [
+              "uun",
+              5
+            ],
+            [
+              "yes|naruhodo|uun",
+              5
+            ],
+            [
+              "yes_exclamation|thanks",
+              5
+            ],
+            [
+              "yes|wakatta",
+              5
+            ],
+            [
+              "sorry|shitenai",
+              5
+            ],
+            [
+              "no",
+              5
+            ],
+            [
+              "silent|yes",
+              5
+            ],
+            [
+              "sonna|silent",
+              5
+            ],
+            [
+              "sorry|yes",
+              5
+            ],
+            [
+              "yes|sugoi",
+              5
+            ],
+            [
+              "yes|naruhodo|hee",
+              5
+            ],
+            [
+              "hidoi|naruhodo",
+              5
+            ],
+            [
+              "yes|no|soudane",
+              5
+            ],
+            [
+              "sonna|sugoi",
+              5
+            ],
+            [
+              "thanks|oyasumi",
+              5
+            ],
+            [
+              "sorry|no",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 34,
+          "top_values": [
+            [
+              "yes",
+              530
+            ],
+            [
+              "naruhodo",
+              55
+            ],
+            [
+              "sorry",
+              50
+            ],
+            [
+              "yes|naruhodo",
+              50
+            ],
+            [
+              "yes|thanks",
+              30
+            ],
+            [
+              "hee",
+              30
+            ],
+            [
+              "yes|hee",
+              20
+            ],
+            [
+              "yes|sou",
+              15
+            ],
+            [
+              "yes|sorry",
+              15
+            ],
+            [
+              "oyasumi",
+              15
+            ],
+            [
+              "silent",
+              10
+            ],
+            [
+              "naruhodo|sou",
+              10
+            ],
+            [
+              "yes|no",
+              10
+            ],
+            [
+              "sou|naruhodo",
+              10
+            ],
+            [
+              "sou|yes",
+              10
+            ],
+            [
+              "thanks|yes",
+              10
+            ],
+            [
+              "hee|naruhodo",
+              10
+            ],
+            [
+              "yes|soudane",
+              10
+            ],
+            [
+              "sou",
+              5
+            ],
+            [
+              "yes|sou|naruhodo",
+              5
+            ],
+            [
+              "no|sorry",
+              5
+            ],
+            [
+              "thanks",
+              5
+            ],
+            [
+              "yes_exclamation|thanks",
+              5
+            ],
+            [
+              "yes|wakatta",
+              5
+            ],
+            [
+              "sorry|shitenai",
+              5
+            ],
+            [
+              "no",
+              5
+            ],
+            [
+              "silent|yes",
+              5
+            ],
+            [
+              "sonna|silent",
+              5
+            ],
+            [
+              "sorry|yes",
+              5
+            ],
+            [
+              "yes|sugoi",
+              5
+            ],
+            [
+              "yes|naruhodo|hee",
+              5
+            ],
+            [
+              "sonna|sugoi",
+              5
+            ],
+            [
+              "thanks|oyasumi",
+              5
+            ],
+            [
+              "",
+              3
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:22: ['allow', 'yes', 'yes']",
+        "en/night_1.csv:26: ['allow', 'yes', 'yes']",
+        "en/night_1.csv:34: ['allow', 'yes', 'yes']",
+        "en/night_1.csv:44: ['    allow', 'yes', 'yes']",
+        "en/night_1.csv:50: ['    allow', 'yes', 'yes']"
+      ]
+    },
+    "jump": {
+      "count": 945,
+      "arities": {
+        "2": 945
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 32,
+          "top_values": [
+            [
+              "next",
+              265
+            ],
+            [
+              "back",
+              255
+            ],
+            [
+              "4",
+              50
+            ],
+            [
+              "9",
+              40
+            ],
+            [
+              "origin",
+              40
+            ],
+            [
+              "7",
+              35
+            ],
+            [
+              "5",
+              30
+            ],
+            [
+              "3",
+              20
+            ],
+            [
+              "7a",
+              20
+            ],
+            [
+              "10",
+              20
+            ],
+            [
+              "7b",
+              15
+            ],
+            [
+              "99_suicide",
+              15
+            ],
+            [
+              "2",
+              10
+            ],
+            [
+              "6a",
+              10
+            ],
+            [
+              "8",
+              10
+            ],
+            [
+              "3a2",
+              10
+            ],
+            [
+              "9c",
+              10
+            ],
+            [
+              "1b",
+              10
+            ],
+            [
+              "4b",
+              10
+            ],
+            [
+              "10a",
+              10
+            ],
+            [
+              "2a",
+              5
+            ],
+            [
+              "2a-end",
+              5
+            ],
+            [
+              "6yui",
+              5
+            ],
+            [
+              "6kina",
+              5
+            ],
+            [
+              "6shimon",
+              5
+            ],
+            [
+              "7c",
+              5
+            ],
+            [
+              "8c1",
+              5
+            ],
+            [
+              "2c",
+              5
+            ],
+            [
+              "6b",
+              5
+            ],
+            [
+              "12",
+              5
+            ],
+            [
+              "6",
+              5
+            ],
+            [
+              "10b",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:293: ['jump', 'next']",
+        "en/day_1.csv:295: ['jump', 'back']",
+        "en/day_1.csv:390: ['jump', 'next']",
+        "en/day_1.csv:392: ['jump', 'back']",
+        "en/day_1.csv:532: ['jump', 'back']"
+      ]
+    },
+    "wait": {
+      "count": 774,
+      "arities": {
+        "2": 179,
+        "3": 595
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 28,
+          "top_values": [
+            [
+              "",
+              190
+            ],
+            [
+              "normal",
+              75
+            ],
+            [
+              "2",
+              74
+            ],
+            [
+              "angry",
+              60
+            ],
+            [
+              "serious",
+              60
+            ],
+            [
+              "bored",
+              35
+            ],
+            [
+              "closed",
+              30
+            ],
+            [
+              "front_angry",
+              25
+            ],
+            [
+              "tilted",
+              25
+            ],
+            [
+              "lookaway",
+              20
+            ],
+            [
+              "3",
+              20
+            ],
+            [
+              "1",
+              16
+            ],
+            [
+              "side_closed",
+              15
+            ],
+            [
+              "smile",
+              15
+            ],
+            [
+              "8",
+              15
+            ],
+            [
+              "6",
+              12
+            ],
+            [
+              "4",
+              12
+            ],
+            [
+              "walk",
+              10
+            ],
+            [
+              "stand",
+              10
+            ],
+            [
+              "front_normal",
+              10
+            ],
+            [
+              "13",
+              10
+            ],
+            [
+              "side_normal",
+              5
+            ],
+            [
+              "front_smile",
+              5
+            ],
+            [
+              "front_closed",
+              5
+            ],
+            [
+              "11",
+              5
+            ],
+            [
+              "12",
+              5
+            ],
+            [
+              "44",
+              5
+            ],
+            [
+              "49",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 4,
+          "top_values": [
+            [
+              "1",
+              270
+            ],
+            [
+              "2",
+              255
+            ],
+            [
+              "3",
+              65
+            ],
+            [
+              "4",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:5: ['wait', 'normal', '1']",
+        "en/night_1.csv:12: ['wait', 'angry', '1']",
+        "en/night_1.csv:31: ['wait', 'bored', '3']",
+        "en/night_1.csv:42: ['    wait', '', '2']",
+        "en/night_1.csv:86: ['wait', 'bored', '2']"
+      ]
+    },
+    "play": {
+      "count": 700,
+      "arities": {
+        "1": 280,
+        "3": 420
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 5,
+          "top_values": [
+            [
+              "day",
+              340
+            ],
+            [
+              "night",
+              40
+            ],
+            [
+              "ending",
+              25
+            ],
+            [
+              "postend",
+              10
+            ],
+            [
+              "prologue",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 22,
+          "top_values": [
+            [
+              "feed",
+              100
+            ],
+            [
+              "open",
+              40
+            ],
+            [
+              "groove",
+              30
+            ],
+            [
+              "sax",
+              25
+            ],
+            [
+              "emotion",
+              25
+            ],
+            [
+              "casual",
+              25
+            ],
+            [
+              "womb",
+              20
+            ],
+            [
+              "supervisor",
+              20
+            ],
+            [
+              "ration",
+              20
+            ],
+            [
+              "feelsright",
+              15
+            ],
+            [
+              "house",
+              15
+            ],
+            [
+              "kina_metal",
+              15
+            ],
+            [
+              "first",
+              10
+            ],
+            [
+              "coffee",
+              10
+            ],
+            [
+              "common",
+              10
+            ],
+            [
+              "p",
+              10
+            ],
+            [
+              "openslow",
+              5
+            ],
+            [
+              "shop",
+              5
+            ],
+            [
+              "g",
+              5
+            ],
+            [
+              "piano",
+              5
+            ],
+            [
+              "nopiano",
+              5
+            ],
+            [
+              "prologue",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:2: ['play']",
+        "en/day_1.csv:12: ['play', 'day', 'first']",
+        "en/day_1.csv:299: ['play']",
+        "en/day_1.csv:310: ['play', 'day', 'sax']",
+        "en/day_1.csv:703: ['play']"
+      ]
+    },
+    "flash": {
+      "count": 619,
+      "arities": {
+        "1": 619
+      },
+      "columns": {},
+      "samples": [
+        "en/day_1.csv:50: ['flash']",
+        "en/day_1.csv:77: ['flash']",
+        "en/day_1.csv:124: ['flash']",
+        "en/day_1.csv:155: ['flash']",
+        "en/day_1.csv:181: ['flash']"
+      ]
+    },
+    "cutin": {
+      "count": 600,
+      "arities": {
+        "1": 190,
+        "2": 410
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 51,
+          "top_values": [
+            [
+              "phonetalk_yui-vocal",
+              45
+            ],
+            [
+              "kina_karaoke_s",
+              45
+            ],
+            [
+              "phonetalk_rin-vocal",
+              35
+            ],
+            [
+              "kina_karaoke",
+              30
+            ],
+            [
+              "kina_karaoke-vocal",
+              15
+            ],
+            [
+              "akari_eating_cake",
+              10
+            ],
+            [
+              "kazu_eating_cake",
+              10
+            ],
+            [
+              "rin_sleeping_on_peanuts",
+              5
+            ],
+            [
+              "koma_go_go",
+              5
+            ],
+            [
+              "koma_collided_with_wall",
+              5
+            ],
+            [
+              "koma_dead",
+              5
+            ],
+            [
+              "moko_eating_peanuts",
+              5
+            ],
+            [
+              "maru_made_cape",
+              5
+            ],
+            [
+              "kina_climbing_ipod",
+              5
+            ],
+            [
+              "kina_summitted_ipod",
+              5
+            ],
+            [
+              "chio_drinking_milk",
+              5
+            ],
+            [
+              "maru_drinking_milk",
+              5
+            ],
+            [
+              "kina_drinking_milk",
+              5
+            ],
+            [
+              "yui_handling_koma_pre",
+              5
+            ],
+            [
+              "yui_handling_koma",
+              5
+            ],
+            [
+              "yui_stripped_string",
+              5
+            ],
+            [
+              "cupphone_up",
+              5
+            ],
+            [
+              "cupphone_tada",
+              5
+            ],
+            [
+              "cupphone_rin",
+              5
+            ],
+            [
+              "cupphone_rin_and_yui",
+              5
+            ],
+            [
+              "rin_pulling_cupphone",
+              5
+            ],
+            [
+              "rin_pulled_cupphone",
+              5
+            ],
+            [
+              "kina_eating_pineapple",
+              5
+            ],
+            [
+              "yui_eating_pineapple",
+              5
+            ],
+            [
+              "yui_eating_pineapple_2",
+              5
+            ],
+            [
+              "yui_eating_pineapple_3",
+              5
+            ],
+            [
+              "chio_eating_pineapple",
+              5
+            ],
+            [
+              "akari_raising_cup",
+              5
+            ],
+            [
+              "akari_bathing",
+              5
+            ],
+            [
+              "akari_eating_tamagoyaki",
+              5
+            ],
+            [
+              "shimon_eating_tamagoyaki",
+              5
+            ],
+            [
+              "kina_eating_tamagoyaki",
+              5
+            ],
+            [
+              "yui_eating_tamagoyaki",
+              5
+            ],
+            [
+              "chio_eating_tamagoyaki",
+              5
+            ],
+            [
+              "akari_eating_cherry",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:26: ['cutin', 'rin_sleeping_on_peanuts']",
+        "en/day_1.csv:38: ['cutin']",
+        "en/day_1.csv:577: ['cutin', 'koma_go_go']",
+        "en/day_1.csv:580: ['cutin', 'koma_collided_with_wall']",
+        "en/day_1.csv:583: ['cutin', 'koma_dead']"
+      ]
+    },
+    "q": {
+      "count": 565,
+      "arities": {
+        "3": 565
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 80,
+          "top_values": [
+            [
+              "yes|no",
+              55
+            ],
+            [
+              "sorry",
+              55
+            ],
+            [
+              "yes",
+              35
+            ],
+            [
+              "no|yes",
+              15
+            ],
+            [
+              "yes|why",
+              10
+            ],
+            [
+              "yes|wakatta",
+              10
+            ],
+            [
+              "q_sukinamono|q_doushite|q_seikaku",
+              10
+            ],
+            [
+              "q_sukina|nothing",
+              10
+            ],
+            [
+              "yes|sonna",
+              10
+            ],
+            [
+              "wrong|yes",
+              5
+            ],
+            [
+              "why|yes",
+              5
+            ],
+            [
+              "why_you_eat|nothing",
+              5
+            ],
+            [
+              "good|no_good",
+              5
+            ],
+            [
+              "yes|etto",
+              5
+            ],
+            [
+              "yes|wakaranai|no",
+              5
+            ],
+            [
+              "aru|nai",
+              5
+            ],
+            [
+              "donna|yes|no",
+              5
+            ],
+            [
+              "wasuretai|nothing",
+              5
+            ],
+            [
+              "dakara_donna|nothing",
+              5
+            ],
+            [
+              "datte|soudane",
+              5
+            ],
+            [
+              "nothing",
+              5
+            ],
+            [
+              "yes|no|of_course",
+              5
+            ],
+            [
+              "yes|no|sorry",
+              5
+            ],
+            [
+              "kawaii|uun",
+              5
+            ],
+            [
+              "koreni|betsunomo",
+              5
+            ],
+            [
+              "iketeru|uun",
+              5
+            ],
+            [
+              "koreni|etto",
+              5
+            ],
+            [
+              "yes|anosa",
+              5
+            ],
+            [
+              "nothing|nanimo",
+              5
+            ],
+            [
+              "akuse|sonomama",
+              5
+            ],
+            [
+              "hontou",
+              5
+            ],
+            [
+              "no_akuse",
+              5
+            ],
+            [
+              "kirei",
+              5
+            ],
+            [
+              "yapparimitai|yes",
+              5
+            ],
+            [
+              "hontou|uso",
+              5
+            ],
+            [
+              "tanoshikatta",
+              5
+            ],
+            [
+              "tanoshikatta|saiaku",
+              5
+            ],
+            [
+              "mainichi",
+              5
+            ],
+            [
+              "ikita",
+              5
+            ],
+            [
+              "sonnano",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 80,
+          "top_values": [
+            [
+              "yes",
+              60
+            ],
+            [
+              "yes|no",
+              45
+            ],
+            [
+              "sorry",
+              45
+            ],
+            [
+              "why|nop",
+              15
+            ],
+            [
+              "q_sukinamono|q_doushite|q_seikaku",
+              10
+            ],
+            [
+              "q_sukina|nothing",
+              10
+            ],
+            [
+              "yes|sonna",
+              10
+            ],
+            [
+              "sorry|nop",
+              10
+            ],
+            [
+              "why|yes|nop",
+              5
+            ],
+            [
+              "why_you_eat|nothing",
+              5
+            ],
+            [
+              "good",
+              5
+            ],
+            [
+              "etto|nop",
+              5
+            ],
+            [
+              "yes|wakaranai",
+              5
+            ],
+            [
+              "aru|nai",
+              5
+            ],
+            [
+              "donna|yes|no",
+              5
+            ],
+            [
+              "wasuretai|nothing",
+              5
+            ],
+            [
+              "dakara_donna|nothing|nop",
+              5
+            ],
+            [
+              "datte|soudane|nop",
+              5
+            ],
+            [
+              "nothing",
+              5
+            ],
+            [
+              "yes|of_course",
+              5
+            ],
+            [
+              "no|sorry",
+              5
+            ],
+            [
+              "kawaii",
+              5
+            ],
+            [
+              "koreni|betsunomo",
+              5
+            ],
+            [
+              "iketeru",
+              5
+            ],
+            [
+              "koreni|etto",
+              5
+            ],
+            [
+              "yes|anosa",
+              5
+            ],
+            [
+              "nothing|nanimo",
+              5
+            ],
+            [
+              "akuse|sonomama",
+              5
+            ],
+            [
+              "hontou",
+              5
+            ],
+            [
+              "no_akuse",
+              5
+            ],
+            [
+              "kirei",
+              5
+            ],
+            [
+              "yapparimitai|yes",
+              5
+            ],
+            [
+              "yes|wakatta",
+              5
+            ],
+            [
+              "yes|wakatta|nop",
+              5
+            ],
+            [
+              "hontou|uso",
+              5
+            ],
+            [
+              "tanoshikatta",
+              5
+            ],
+            [
+              "tanoshikatta|saiaku",
+              5
+            ],
+            [
+              "mainichi",
+              5
+            ],
+            [
+              "ikita",
+              5
+            ],
+            [
+              "sonnano",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:16: ['q', 'yes', 'yes']",
+        "en/night_1.csv:38: ['q', 'yes|no', 'yes|no']",
+        "en/night_1.csv:76: ['q', 'wrong|yes', 'yes']",
+        "en/night_1.csv:89: ['q', 'why|yes', 'why|yes|nop']",
+        "en/night_1.csv:102: ['q', 'why_you_eat|nothing', 'why_you_eat|nothing']"
+      ]
+    },
+    "interrupt": {
+      "count": 389,
+      "arities": {
+        "2": 389
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 20,
+          "top_values": [
+            [
+              "swallow",
+              80
+            ],
+            [
+              "eat",
+              76
+            ],
+            [
+              "shift",
+              40
+            ],
+            [
+              "open_sliding_in",
+              40
+            ],
+            [
+              "gameover",
+              35
+            ],
+            [
+              "lick",
+              30
+            ],
+            [
+              "kina-2",
+              15
+            ],
+            [
+              "kina-3",
+              15
+            ],
+            [
+              "squeeze",
+              5
+            ],
+            [
+              "fade",
+              5
+            ],
+            [
+              "maru-4",
+              5
+            ],
+            [
+              "clara-p2",
+              5
+            ],
+            [
+              "clara-p3",
+              5
+            ],
+            [
+              "clara-p4",
+              5
+            ],
+            [
+              "chio-g1",
+              5
+            ],
+            [
+              "chio-g2",
+              5
+            ],
+            [
+              "teardrop",
+              5
+            ],
+            [
+              "side_closed",
+              5
+            ],
+            [
+              "clara-p1",
+              4
+            ],
+            [
+              "eat_serious",
+              4
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:968: ['interrupt', 'shift']",
+        "en/day_1.csv:971: ['interrupt', 'open_sliding_in']",
+        "en/day_1.csv:983: ['interrupt', 'lick']",
+        "en/day_1.csv:1009: ['interrupt', 'eat']",
+        "en/day_1.csv:1014: ['interrupt', 'swallow']"
+      ]
+    },
+    "bg": {
+      "count": 385,
+      "arities": {
+        "2": 50,
+        "4": 335
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "room",
+              350
+            ],
+            [
+              "black",
+              35
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "quake",
+              305
+            ],
+            [
+              "fade",
+              30
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 5,
+          "top_values": [
+            [
+              "heavy",
+              175
+            ],
+            [
+              "light",
+              90
+            ],
+            [
+              "long",
+              40
+            ],
+            [
+              "in",
+              25
+            ],
+            [
+              "out",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:3: ['bg', 'black']",
+        "en/day_1.csv:11: ['bg', 'room', 'fade', 'in']",
+        "en/day_1.csv:39: ['bg', 'room', 'quake', 'light']",
+        "en/day_1.csv:47: ['bg', 'room', 'quake', 'light']",
+        "en/day_1.csv:407: ['bg', 'room', 'quake', 'light']"
+      ]
+    },
+    "cake": {
+      "count": 380,
+      "arities": {
+        "2": 380
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 10,
+          "top_values": [
+            [
+              "desk-up",
+              150
+            ],
+            [
+              "desk-down",
+              145
+            ],
+            [
+              "shop-up",
+              25
+            ],
+            [
+              "ending",
+              15
+            ],
+            [
+              "shore-down",
+              10
+            ],
+            [
+              "shore-up",
+              10
+            ],
+            [
+              "postend",
+              10
+            ],
+            [
+              "shop-around",
+              5
+            ],
+            [
+              "shop-down",
+              5
+            ],
+            [
+              "prologue",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:3: ['cake', 'desk-down']",
+        "en/night_1.csv:11: ['cake', 'desk-up']",
+        "en/night_1.csv:29: ['cake', 'desk-down']",
+        "en/night_1.csv:85: ['cake', 'desk-up']",
+        "en/night_1.csv:128: ['cake', 'desk-down']"
+      ]
+    },
+    "if": {
+      "count": 305,
+      "arities": {
+        "3": 10,
+        "4": 254,
+        "5": 41
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 51,
+          "top_values": [
+            [
+              "5",
+              15
+            ],
+            [
+              "1015",
+              10
+            ],
+            [
+              "1408",
+              10
+            ],
+            [
+              "1378",
+              10
+            ],
+            [
+              "1381",
+              10
+            ],
+            [
+              "28",
+              10
+            ],
+            [
+              "36",
+              10
+            ],
+            [
+              "47",
+              10
+            ],
+            [
+              "57",
+              10
+            ],
+            [
+              "187",
+              5
+            ],
+            [
+              "249",
+              5
+            ],
+            [
+              "288",
+              5
+            ],
+            [
+              "326",
+              5
+            ],
+            [
+              "321",
+              5
+            ],
+            [
+              "475",
+              5
+            ],
+            [
+              "663",
+              5
+            ],
+            [
+              "110",
+              5
+            ],
+            [
+              "309",
+              5
+            ],
+            [
+              "555",
+              5
+            ],
+            [
+              "1021",
+              5
+            ],
+            [
+              "508",
+              5
+            ],
+            [
+              "511",
+              5
+            ],
+            [
+              "836",
+              5
+            ],
+            [
+              "841",
+              5
+            ],
+            [
+              "1309",
+              5
+            ],
+            [
+              "1311",
+              5
+            ],
+            [
+              "405",
+              5
+            ],
+            [
+              "406",
+              5
+            ],
+            [
+              "458",
+              5
+            ],
+            [
+              "459",
+              5
+            ],
+            [
+              "491",
+              5
+            ],
+            [
+              "492",
+              5
+            ],
+            [
+              "15",
+              5
+            ],
+            [
+              "102",
+              5
+            ],
+            [
+              "182",
+              5
+            ],
+            [
+              "383",
+              5
+            ],
+            [
+              "50",
+              5
+            ],
+            [
+              "245",
+              5
+            ],
+            [
+              "246",
+              5
+            ],
+            [
+              "23",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 6,
+          "top_values": [
+            [
+              "survived",
+              175
+            ],
+            [
+              "talked_to",
+              60
+            ],
+            [
+              "flag",
+              30
+            ],
+            [
+              "killed",
+              20
+            ],
+            [
+              "first_time",
+              10
+            ],
+            [
+              "has_object",
+              10
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 14,
+          "top_values": [
+            [
+              "chio",
+              80
+            ],
+            [
+              "kazu",
+              65
+            ],
+            [
+              "kina",
+              45
+            ],
+            [
+              "yui",
+              30
+            ],
+            [
+              "taki",
+              10
+            ],
+            [
+              "6_fail",
+              10
+            ],
+            [
+              "6_fail_badend",
+              10
+            ],
+            [
+              "akari",
+              10
+            ],
+            [
+              "clara",
+              10
+            ],
+            [
+              "maru",
+              5
+            ],
+            [
+              "2_last_kina",
+              5
+            ],
+            [
+              "3_fail",
+              5
+            ],
+            [
+              "horagai",
+              5
+            ],
+            [
+              "handmirror",
+              5
+            ]
+          ]
+        },
+        "col_4": {
+          "unique_count": 4,
+          "top_values": [
+            [
+              "1",
+              30
+            ],
+            [
+              "g",
+              5
+            ],
+            [
+              "atonement",
+              5
+            ],
+            [
+              "",
+              1
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:229: ['if', '187', 'talked_to', 'chio']",
+        "en/day_1.csv:292: ['if', '249', 'talked_to', 'chio']",
+        "en/day_1.csv:317: ['if', '288', 'talked_to', 'taki']",
+        "en/day_1.csv:389: ['if', '326', 'talked_to', 'taki']",
+        "en/day_2.csv:395: ['if', '321', 'talked_to', 'kina']"
+      ]
+    },
+    "end": {
+      "count": 305,
+      "arities": {
+        "2": 305
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 51,
+          "top_values": [
+            [
+              "5",
+              15
+            ],
+            [
+              "1015",
+              10
+            ],
+            [
+              "1408",
+              10
+            ],
+            [
+              "1381",
+              10
+            ],
+            [
+              "1378",
+              10
+            ],
+            [
+              "28",
+              10
+            ],
+            [
+              "36",
+              10
+            ],
+            [
+              "57",
+              10
+            ],
+            [
+              "47",
+              10
+            ],
+            [
+              "187",
+              5
+            ],
+            [
+              "249",
+              5
+            ],
+            [
+              "288",
+              5
+            ],
+            [
+              "326",
+              5
+            ],
+            [
+              "321",
+              5
+            ],
+            [
+              "475",
+              5
+            ],
+            [
+              "663",
+              5
+            ],
+            [
+              "110",
+              5
+            ],
+            [
+              "309",
+              5
+            ],
+            [
+              "555",
+              5
+            ],
+            [
+              "1021",
+              5
+            ],
+            [
+              "511",
+              5
+            ],
+            [
+              "508",
+              5
+            ],
+            [
+              "841",
+              5
+            ],
+            [
+              "836",
+              5
+            ],
+            [
+              "1311",
+              5
+            ],
+            [
+              "1309",
+              5
+            ],
+            [
+              "406",
+              5
+            ],
+            [
+              "405",
+              5
+            ],
+            [
+              "459",
+              5
+            ],
+            [
+              "458",
+              5
+            ],
+            [
+              "492",
+              5
+            ],
+            [
+              "491",
+              5
+            ],
+            [
+              "15",
+              5
+            ],
+            [
+              "102",
+              5
+            ],
+            [
+              "182",
+              5
+            ],
+            [
+              "383",
+              5
+            ],
+            [
+              "50",
+              5
+            ],
+            [
+              "245",
+              5
+            ],
+            [
+              "246",
+              5
+            ],
+            [
+              "23",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:233: ['end', '187']",
+        "en/day_1.csv:296: ['end', '249']",
+        "en/day_1.csv:320: ['end', '288']",
+        "en/day_1.csv:393: ['end', '326']",
+        "en/day_2.csv:399: ['end', '321']"
+      ]
+    },
+    "else": {
+      "count": 295,
+      "arities": {
+        "2": 295
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 50,
+          "top_values": [
+            [
+              "5",
+              15
+            ],
+            [
+              "1015",
+              10
+            ],
+            [
+              "1378",
+              10
+            ],
+            [
+              "1381",
+              10
+            ],
+            [
+              "28",
+              10
+            ],
+            [
+              "36",
+              10
+            ],
+            [
+              "47",
+              10
+            ],
+            [
+              "57",
+              10
+            ],
+            [
+              "187",
+              5
+            ],
+            [
+              "249",
+              5
+            ],
+            [
+              "288",
+              5
+            ],
+            [
+              "326",
+              5
+            ],
+            [
+              "321",
+              5
+            ],
+            [
+              "475",
+              5
+            ],
+            [
+              "663",
+              5
+            ],
+            [
+              "110",
+              5
+            ],
+            [
+              "309",
+              5
+            ],
+            [
+              "555",
+              5
+            ],
+            [
+              "1021",
+              5
+            ],
+            [
+              "508",
+              5
+            ],
+            [
+              "511",
+              5
+            ],
+            [
+              "836",
+              5
+            ],
+            [
+              "841",
+              5
+            ],
+            [
+              "1309",
+              5
+            ],
+            [
+              "1311",
+              5
+            ],
+            [
+              "406",
+              5
+            ],
+            [
+              "405",
+              5
+            ],
+            [
+              "459",
+              5
+            ],
+            [
+              "458",
+              5
+            ],
+            [
+              "492",
+              5
+            ],
+            [
+              "491",
+              5
+            ],
+            [
+              "15",
+              5
+            ],
+            [
+              "102",
+              5
+            ],
+            [
+              "182",
+              5
+            ],
+            [
+              "383",
+              5
+            ],
+            [
+              "50",
+              5
+            ],
+            [
+              "245",
+              5
+            ],
+            [
+              "246",
+              5
+            ],
+            [
+              "23",
+              5
+            ],
+            [
+              "77",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:231: ['else', '187']",
+        "en/day_1.csv:294: ['else', '249']",
+        "en/day_1.csv:318: ['else', '288']",
+        "en/day_1.csv:391: ['else', '326']",
+        "en/day_2.csv:397: ['else', '321']"
+      ]
+    },
+    "item": {
+      "count": 220,
+      "arities": {
+        "3": 220
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "remove",
+              155
+            ],
+            [
+              "add",
+              65
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 13,
+          "top_values": [
+            [
+              "cake",
+              35
+            ],
+            [
+              "tamagoyaki",
+              30
+            ],
+            [
+              "cherry",
+              30
+            ],
+            [
+              "milk",
+              20
+            ],
+            [
+              "pineapple",
+              20
+            ],
+            [
+              "takuan",
+              20
+            ],
+            [
+              "cup",
+              15
+            ],
+            [
+              "koma",
+              10
+            ],
+            [
+              "komanostring",
+              10
+            ],
+            [
+              "cupphone",
+              10
+            ],
+            [
+              "clip",
+              10
+            ],
+            [
+              "peanuts",
+              5
+            ],
+            [
+              "clipspear",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:720: ['item', 'remove', 'peanuts']",
+        "en/day_2.csv:5: ['item', 'add', 'milk']",
+        "en/day_2.csv:860: ['item', 'remove', 'milk']",
+        "en/day_2.csv:962: ['item', 'remove', 'milk']",
+        "en/day_2.csv:1093: ['item', 'remove', 'milk']"
+      ]
+    },
+    "goto": {
+      "count": 185,
+      "arities": {
+        "2": 6,
+        "3": 124,
+        "4": 55
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 6,
+          "top_values": [
+            [
+              "night",
+              70
+            ],
+            [
+              "midnight",
+              60
+            ],
+            [
+              "day",
+              20
+            ],
+            [
+              "endroll",
+              15
+            ],
+            [
+              "basic",
+              10
+            ],
+            [
+              "preface",
+              10
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 13,
+          "top_values": [
+            [
+              "today",
+              45
+            ],
+            [
+              "7",
+              25
+            ],
+            [
+              "4",
+              20
+            ],
+            [
+              "5",
+              15
+            ],
+            [
+              "1",
+              15
+            ],
+            [
+              "2",
+              10
+            ],
+            [
+              "3",
+              10
+            ],
+            [
+              "6",
+              10
+            ],
+            [
+              "p",
+              10
+            ],
+            [
+              "chapter1",
+              5
+            ],
+            [
+              "ending_g2",
+              5
+            ],
+            [
+              "g",
+              5
+            ],
+            [
+              "",
+              4
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 5,
+          "top_values": [
+            [
+              "7p",
+              15
+            ],
+            [
+              "kina",
+              10
+            ],
+            [
+              "yui",
+              10
+            ],
+            [
+              "shimon",
+              10
+            ],
+            [
+              "7g",
+              10
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:1078: ['goto', 'basic', 'chapter1']",
+        "en/day_2.csv:1333: ['goto', 'night', '2']",
+        "en/day_3.csv:1242: ['goto', 'night', '3']",
+        "en/day_4.csv:1660: ['goto', 'night', '4', 'kina']",
+        "en/day_4.csv:1663: ['goto', 'night', '4', 'yui']"
+      ]
+    },
+    "slide": {
+      "count": 150,
+      "arities": {
+        "2": 20,
+        "3": 20,
+        "4": 110
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 11,
+          "top_values": [
+            [
+              "shimon",
+              40
+            ],
+            [
+              "taki",
+              25
+            ],
+            [
+              "reset",
+              20
+            ],
+            [
+              "chio",
+              15
+            ],
+            [
+              "moko",
+              10
+            ],
+            [
+              "kina",
+              10
+            ],
+            [
+              "right",
+              10
+            ],
+            [
+              "maru",
+              5
+            ],
+            [
+              "yui",
+              5
+            ],
+            [
+              "top",
+              5
+            ],
+            [
+              "bottom",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 5,
+          "top_values": [
+            [
+              "in",
+              55
+            ],
+            [
+              "out",
+              55
+            ],
+            [
+              "1060",
+              10
+            ],
+            [
+              "420",
+              5
+            ],
+            [
+              "540",
+              5
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "right",
+              85
+            ],
+            [
+              "left",
+              25
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:43: ['slide', 'moko', 'in', 'right']",
+        "en/day_1.csv:128: ['slide', 'taki', 'in', 'right']",
+        "en/day_1.csv:139: ['slide', 'taki', 'out', 'right']",
+        "en/day_1.csv:162: ['slide', 'moko', 'out', 'left']",
+        "en/day_1.csv:420: ['slide', 'taki', 'in', 'right']"
+      ]
+    },
+    "fx": {
+      "count": 135,
+      "arities": {
+        "2": 135
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 9,
+          "top_values": [
+            [
+              "swallow",
+              80
+            ],
+            [
+              "call_vibe",
+              10
+            ],
+            [
+              "call_receive",
+              10
+            ],
+            [
+              "call_end",
+              10
+            ],
+            [
+              "squeeze",
+              5
+            ],
+            [
+              "squeeze_clara",
+              5
+            ],
+            [
+              "kina_jumpscare",
+              5
+            ],
+            [
+              "postend_atonement",
+              5
+            ],
+            [
+              "postend_suicide",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:1012: ['fx', 'swallow']",
+        "en/day_1.csv:1062: ['fx', 'squeeze']",
+        "en/day_2.csv:1208: ['fx', 'swallow']",
+        "en/day_2.csv:1312: ['fx', 'swallow']",
+        "en/day_3.csv:1172: ['fx', 'swallow']"
+      ]
+    },
+    "survivor": {
+      "count": 130,
+      "arities": {
+        "3": 130
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "remove",
+              90
+            ],
+            [
+              "add",
+              40
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 10,
+          "top_values": [
+            [
+              "kina",
+              25
+            ],
+            [
+              "yui",
+              20
+            ],
+            [
+              "kazu",
+              20
+            ],
+            [
+              "shimon",
+              15
+            ],
+            [
+              "clara",
+              15
+            ],
+            [
+              "maru",
+              10
+            ],
+            [
+              "chio",
+              10
+            ],
+            [
+              "moko",
+              5
+            ],
+            [
+              "taki",
+              5
+            ],
+            [
+              "akari",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:1013: ['survivor', 'remove', 'moko']",
+        "en/day_1.csv:1065: ['survivor', 'remove', 'taki']",
+        "en/day_2.csv:3: ['survivor', 'add', 'maru']",
+        "en/day_2.csv:4: ['survivor', 'add', 'kina']",
+        "en/day_2.csv:1209: ['survivor', 'remove', 'kina']"
+      ]
+    },
+    "effect": {
+      "count": 125,
+      "arities": {
+        "1": 125
+      },
+      "columns": {},
+      "samples": [
+        "en/day_1.csv:719: ['effect']",
+        "en/day_2.csv:859: ['effect']",
+        "en/day_2.csv:961: ['effect']",
+        "en/day_2.csv:1092: ['effect']",
+        "en/day_3.csv:812: ['effect']"
+      ]
+    },
+    "pick": {
+      "count": 95,
+      "arities": {
+        "1": 80,
+        "2": 15
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "face-first",
+              15
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:523: ['pick']",
+        "en/day_1.csv:625: ['pick']",
+        "en/day_2.csv:293: ['pick']",
+        "en/day_2.csv:494: ['pick']",
+        "en/day_2.csv:832: ['pick']"
+      ]
+    },
+    "health": {
+      "count": 95,
+      "arities": {
+        "3": 95
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 7,
+          "top_values": [
+            [
+              "kina",
+              25
+            ],
+            [
+              "yui",
+              20
+            ],
+            [
+              "rin",
+              15
+            ],
+            [
+              "shimon",
+              15
+            ],
+            [
+              "maru",
+              10
+            ],
+            [
+              "chio",
+              5
+            ],
+            [
+              "clara",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 5,
+          "top_values": [
+            [
+              "-10",
+              60
+            ],
+            [
+              "-5",
+              20
+            ],
+            [
+              "-15",
+              5
+            ],
+            [
+              "+10",
+              5
+            ],
+            [
+              "-20",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_2.csv:76: ['health', 'rin', '-10']",
+        "en/day_2.csv:150: ['health', 'rin', '-15']",
+        "en/day_2.csv:191: ['health', 'rin', '+10']",
+        "en/day_2.csv:743: ['health', 'maru', '-10']",
+        "en/day_2.csv:1107: ['health', 'maru', '-20']"
+      ]
+    },
+    "select": {
+      "count": 75,
+      "arities": {
+        "1": 75
+      },
+      "columns": {},
+      "samples": [
+        "en/day_1.csv:175: ['select']",
+        "en/day_2.csv:209: ['select']",
+        "en/day_2.csv:619: ['select']",
+        "en/day_2.csv:692: ['select']",
+        "en/day_3.csv:94: ['select']"
+      ]
+    },
+    "achieve": {
+      "count": 75,
+      "arities": {
+        "2": 75
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 13,
+          "top_values": [
+            [
+              "BADEND_INSANE",
+              10
+            ],
+            [
+              "BADEND_PACIFIST",
+              10
+            ],
+            [
+              "ATTEMPT_SHIMON",
+              5
+            ],
+            [
+              "ATTEMPT_KINA",
+              5
+            ],
+            [
+              "ATTEMPT_YUI",
+              5
+            ],
+            [
+              "AKARI_EATS_CAKE",
+              5
+            ],
+            [
+              "CHANGE_OF_HEART",
+              5
+            ],
+            [
+              "CHAPTER_1",
+              5
+            ],
+            [
+              "CHAPTER_2",
+              5
+            ],
+            [
+              "CHAPTER_3",
+              5
+            ],
+            [
+              "ENDING_G",
+              5
+            ],
+            [
+              "ENDING_ATONEMENT",
+              5
+            ],
+            [
+              "ENDING_SUICIDE",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_2.csv:1237: ['achieve', 'BADEND_INSANE']",
+        "en/day_2.csv:1262: ['    achieve', 'BADEND_PACIFIST']",
+        "en/day_3.csv:1138: ['    achieve', 'BADEND_PACIFIST']",
+        "en/day_5.csv:1030: ['achieve', 'ATTEMPT_SHIMON']",
+        "en/day_5.csv:1139: ['achieve', 'ATTEMPT_KINA']"
+      ]
+    },
+    "object": {
+      "count": 75,
+      "arities": {
+        "3": 35,
+        "4": 40
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "add",
+              75
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 10,
+          "top_values": [
+            [
+              "handmirror",
+              20
+            ],
+            [
+              "jewelrybox",
+              10
+            ],
+            [
+              "horagai",
+              10
+            ],
+            [
+              "cookie",
+              5
+            ],
+            [
+              "camera",
+              5
+            ],
+            [
+              "beanie",
+              5
+            ],
+            [
+              "sunglasses",
+              5
+            ],
+            [
+              "kaiju",
+              5
+            ],
+            [
+              "concealer",
+              5
+            ],
+            [
+              "omamori",
+              5
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 6,
+          "top_values": [
+            [
+              "g",
+              15
+            ],
+            [
+              "a",
+              5
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "p",
+              5
+            ],
+            [
+              "suicide",
+              5
+            ],
+            [
+              "atonement",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_1.csv:124: ['    object', 'add', 'cookie']",
+        "en/night_2.csv:204: ['object', 'add', 'camera']",
+        "en/night_3.csv:143: ['object', 'add', 'jewelrybox', 'a']",
+        "en/night_3.csv:176: ['object', 'add', 'jewelrybox', 'b']",
+        "en/night_3.csv:241: ['object', 'add', 'beanie']"
+      ]
+    },
+    "know": {
+      "count": 70,
+      "arities": {
+        "2": 70
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 13,
+          "top_values": [
+            [
+              "kazu",
+              10
+            ],
+            [
+              "moko",
+              5
+            ],
+            [
+              "taki",
+              5
+            ],
+            [
+              "chio",
+              5
+            ],
+            [
+              "maru",
+              5
+            ],
+            [
+              "kina",
+              5
+            ],
+            [
+              "yui",
+              5
+            ],
+            [
+              "shimon",
+              5
+            ],
+            [
+              "akari",
+              5
+            ],
+            [
+              "clara",
+              5
+            ],
+            [
+              "radio",
+              5
+            ],
+            [
+              "rin",
+              5
+            ],
+            [
+              "saeko",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:105: ['know', 'moko']",
+        "en/day_1.csv:223: ['know', 'taki']",
+        "en/day_1.csv:369: ['know', 'chio']",
+        "en/day_2.csv:244: ['know', 'maru']",
+        "en/day_2.csv:449: ['know', 'kina']"
+      ]
+    },
+    "open": {
+      "count": 70,
+      "arities": {
+        "1": 70
+      },
+      "columns": {},
+      "samples": [
+        "en/day_1.csv:970: ['open']",
+        "en/day_2.csv:1164: ['open']",
+        "en/day_3.csv:1098: ['open']",
+        "en/day_4.csv:1460: ['open']",
+        "en/day_5.csv:1418: ['open']"
+      ]
+    },
+    "dead": {
+      "count": 50,
+      "arities": {
+        "1": 50
+      },
+      "columns": {},
+      "samples": [
+        "en/day_2.csv:1240: ['dead']",
+        "en/day_2.csv:1267: ['dead']",
+        "en/day_3.csv:1141: ['dead']",
+        "en/day_4.csv:1503: ['dead']",
+        "en/day_5.csv:1465: ['dead']"
+      ]
+    },
+    "letter": {
+      "count": 50,
+      "arities": {
+        "3": 50
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "karaoke",
+              30
+            ],
+            [
+              "phone",
+              20
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "start",
+              25
+            ],
+            [
+              "end",
+              25
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_3.csv:382: ['letter', 'phone', 'start']",
+        "en/day_3.csv:405: ['letter', 'phone', 'end']",
+        "en/day_3.csv:645: ['letter', 'phone', 'start']",
+        "en/day_3.csv:700: ['letter', 'phone', 'end']",
+        "en/day_3.csv:842: ['letter', 'karaoke', 'start']"
+      ]
+    },
+    "judge": {
+      "count": 40,
+      "arities": {
+        "1": 40
+      },
+      "columns": {},
+      "samples": [
+        "en/day_1.csv:992: ['judge']",
+        "en/day_2.csv:1188: ['judge']",
+        "en/day_3.csv:1118: ['judge']",
+        "en/day_4.csv:1481: ['judge']",
+        "en/day_5.csv:1443: ['judge']"
+      ]
+    },
+    "misc": {
+      "count": 40,
+      "arities": {
+        "3": 40
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "desk-scold",
+              20
+            ],
+            [
+              "shop-scold",
+              20
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 4,
+          "top_values": [
+            [
+              "wrong_answer",
+              10
+            ],
+            [
+              "silent",
+              10
+            ],
+            [
+              "early",
+              10
+            ],
+            [
+              "noisy",
+              10
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/nightmisc.csv:1: ['misc', 'desk-scold', 'wrong_answer']",
+        "en/nightmisc.csv:8: ['misc', 'desk-scold', 'silent']",
+        "en/nightmisc.csv:15: ['misc', 'desk-scold', 'early']",
+        "en/nightmisc.csv:22: ['misc', 'desk-scold', 'noisy']",
+        "en/nightmisc.csv:29: ['misc', 'shop-scold', 'wrong_answer']"
+      ]
+    },
+    "layout": {
+      "count": 40,
+      "arities": {
+        "2": 40
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "full",
+              25
+            ],
+            [
+              "ribbon",
+              15
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/basic/ending_g.csv:5: ['layout', 'full']",
+        "en/basic/ending_g2.csv:3: ['layout', 'ribbon']",
+        "en/basic/ending_p.csv:5: ['layout', 'full']",
+        "en/basic/ending_p.csv:47: ['layout', 'full']",
+        "en/basic/postend_atonement.csv:4: ['layout', 'ribbon']"
+      ]
+    },
+    "flag": {
+      "count": 30,
+      "arities": {
+        "2": 25,
+        "3": 5
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 4,
+          "top_values": [
+            [
+              "6_fail_badend",
+              10
+            ],
+            [
+              "6_fail",
+              10
+            ],
+            [
+              "2_last_kina",
+              5
+            ],
+            [
+              "3_fail",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "1",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_2.csv:573: ['flag', '2_last_kina']",
+        "en/day_2.csv:873: ['flag', '6_fail_badend']",
+        "en/day_2.csv:921: ['flag', '6_fail']",
+        "en/day_3.csv:725: ['flag', '6_fail_badend']",
+        "en/day_3.csv:765: ['flag', '6_fail']"
+      ]
+    },
+    "cue": {
+      "count": 30,
+      "arities": {
+        "1": 30
+      },
+      "columns": {},
+      "samples": [
+        "en/day_2.csv:831: ['cue']",
+        "en/day_3.csv:717: ['cue']",
+        "en/day_4.csv:829: ['cue']",
+        "en/day_5.csv:780: ['cue']",
+        "en/day_6.csv:604: ['cue']"
+      ]
+    },
+    "dsect": {
+      "count": 30,
+      "arities": {
+        "2": 30
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "tense",
+              15
+            ],
+            [
+              "break",
+              15
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_6.csv:68: ['dsect', 'tense']",
+        "en/night_6.csv:125: ['dsect', 'break']",
+        "en/night_6.csv:152: ['dsect', 'tense']",
+        "en/night_6.csv:194: ['dsect', 'break']",
+        "en/night_6.csv:259: ['dsect', 'tense']"
+      ]
+    },
+    "size": {
+      "count": 20,
+      "arities": {
+        "2": 20
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 4,
+          "top_values": [
+            [
+              "1",
+              5
+            ],
+            [
+              "2",
+              5
+            ],
+            [
+              "-1",
+              5
+            ],
+            [
+              "0",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_6.csv:92: ['size', '1']",
+        "en/night_6.csv:114: ['size', '2']",
+        "en/night_6.csv:131: ['size', '-1']",
+        "en/night_6.csv:137: ['size', '0']",
+        "ja/night_6.csv:92: ['    size', '1']"
+      ]
+    },
+    "undead": {
+      "count": 15,
+      "arities": {
+        "1": 15
+      },
+      "columns": {},
+      "samples": [
+        "en/night_6.csv:5: ['undead']",
+        "en/night_7g.csv:3: ['undead']",
+        "en/night_7p.csv:3: ['undead']",
+        "ja/night_6.csv:5: ['undead']",
+        "ja/night_7g.csv:3: ['undead']"
+      ]
+    },
+    "chapter": {
+      "count": 15,
+      "arities": {
+        "2": 15
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 3,
+          "top_values": [
+            [
+              "1",
+              5
+            ],
+            [
+              "2",
+              5
+            ],
+            [
+              "3",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/basic/chapter1.csv:1: ['chapter', '1']",
+        "en/basic/chapter2.csv:1: ['chapter', '2']",
+        "en/basic/chapter3.csv:1: ['chapter', '3']",
+        "ja/basic/chapter1.csv:1: ['chapter', '1']",
+        "ja/basic/chapter2.csv:1: ['chapter', '2']"
+      ]
+    },
+    "clear": {
+      "count": 15,
+      "arities": {
+        "2": 15
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 3,
+          "top_values": [
+            [
+              "g",
+              5
+            ],
+            [
+              "atonement",
+              5
+            ],
+            [
+              "suicide",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/basic/ending_g2.csv:30: ['clear', 'g']",
+        "en/basic/postend_atonement.csv:117: ['clear', 'atonement']",
+        "en/basic/postend_suicide.csv:77: ['clear', 'suicide']",
+        "ja/basic/ending_g2.csv:30: ['clear', 'g']",
+        "ja/basic/postend_atonement.csv:117: ['clear', 'atonement']"
+      ]
+    },
+    "hide": {
+      "count": 10,
+      "arities": {
+        "1": 5,
+        "2": 5
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "moko",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:174: ['hide', 'moko']",
+        "en/day_1.csv:521: ['hide']",
+        "ja/day_1.csv:167: ['hide', 'moko']",
+        "ja/day_1.csv:514: ['hide']",
+        "ko/day_1.csv:104: ['hide', 'moko']"
+      ]
+    },
+    "attempt": {
+      "count": 10,
+      "arities": {
+        "2": 10
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "maru",
+              10
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_2.csv:1236: ['attempt', 'maru']",
+        "en/day_2.csv:1264: ['attempt', 'maru']",
+        "ja/day_2.csv:1237: ['    attempt', 'maru']",
+        "ja/day_2.csv:1265: ['    attempt', 'maru']",
+        "ko/day_2.csv:761: ['attempt', 'maru']"
+      ]
+    },
+    "list": {
+      "count": 10,
+      "arities": {
+        "1": 10
+      },
+      "columns": {},
+      "samples": [
+        "en/night_7g.csv:32: ['list']",
+        "en/night_7p.csv:86: ['list']",
+        "ja/night_7g.csv:32: ['list']",
+        "ja/night_7p.csv:86: ['list']",
+        "ko/night_7g.csv:24: ['list']"
+      ]
+    },
+    "intro": {
+      "count": 10,
+      "arities": {
+        "2": 10
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 3,
+          "top_values": [
+            [
+              "2008年10月12日",
+              6
+            ],
+            [
+              "October 12, 2008",
+              2
+            ],
+            [
+              "2008년 10월 12일",
+              2
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/basic/ending_g.csv:1: ['intro', 'October 12, 2008']",
+        "en/basic/ending_p.csv:1: ['intro', 'October 12, 2008']",
+        "ja/basic/ending_g.csv:1: ['intro', '2008年10月12日']",
+        "ja/basic/ending_p.csv:1: ['intro', '2008年10月12日']",
+        "ko/basic/ending_g.csv:1: ['intro', '2008년 10월 12일']"
+      ]
+    },
+    "squeeze": {
+      "count": 10,
+      "arities": {
+        "2": 10
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 2,
+          "top_values": [
+            [
+              "atonement",
+              5
+            ],
+            [
+              "suicide",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/basic/ending_p.csv:94: ['    squeeze', 'atonement']",
+        "en/basic/ending_p.csv:99: ['    squeeze', 'suicide']",
+        "ja/basic/ending_p.csv:97: ['    squeeze', 'atonement']",
+        "ja/basic/ending_p.csv:101: ['    squeeze', 'suicide']",
+        "ko/basic/ending_p.csv:71: ['squeeze', 'atonement']"
+      ]
+    },
+    "postendbg": {
+      "count": 10,
+      "arities": {
+        "1": 10
+      },
+      "columns": {},
+      "samples": [
+        "en/basic/postend_atonement.csv:5: ['postendbg']",
+        "en/basic/postend_suicide.csv:6: ['postendbg']",
+        "ja/basic/postend_atonement.csv:5: ['postendbg']",
+        "ja/basic/postend_suicide.csv:6: ['postendbg']",
+        "ko/basic/postend_atonement.csv:4: ['postendbg']"
+      ]
+    },
+    "variant": {
+      "count": 5,
+      "arities": {
+        "3": 5
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "maru",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "clothed",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_2.csv:346: ['variant', 'maru', 'clothed']",
+        "ja/day_2.csv:346: ['variant', 'maru', 'clothed']",
+        "ko/day_2.csv:209: ['variant', 'maru', 'clothed']",
+        "zh-cn/day_2.csv:346: ['variant', 'maru', 'clothed']",
+        "zh-tw/day_2.csv:209: ['variant', 'maru', 'clothed']"
+      ]
+    },
+    "dplay": {
+      "count": 5,
+      "arities": {
+        "3": 5
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "night",
+              5
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "shore",
+              5
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/night_6.csv:4: ['dplay', 'night', 'shore']",
+        "ja/night_6.csv:4: ['dplay', 'night', 'shore']",
+        "ko/night_6.csv:3: ['dplay', 'night', 'shore']",
+        "zh-cn/night_6.csv:3: ['dplay', 'night', 'shore']",
+        "zh-tw/night_6.csv:3: ['dplay', 'night', 'shore']"
+      ]
+    },
+    "finger": {
+      "count": 5,
+      "arities": {
+        "1": 5
+      },
+      "columns": {},
+      "samples": [
+        "en/basic/ending_g.csv:92: ['finger']",
+        "ja/basic/ending_g.csv:93: ['finger']",
+        "ko/basic/ending_g.csv:73: ['finger']",
+        "zh-cn/basic/ending_g.csv:74: ['finger']",
+        "zh-tw/basic/ending_g.csv:74: ['finger']"
+      ]
+    },
+    "test_ignore": {
+      "count": 1,
+      "arities": {
+        "3": 1
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "2",
+              1
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "0",
+              1
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "en/day_1.csv:118: ['test_ignore', '2', '0']"
+      ]
+    },
+    "sent_at": {
+      "count": 1,
+      "arities": {
+        "4": 1
+      },
+      "columns": {
+        "col_1": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "address",
+              1
+            ]
+          ]
+        },
+        "col_2": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "sub",
+              1
+            ]
+          ]
+        },
+        "col_3": {
+          "unique_count": 1,
+          "top_values": [
+            [
+              "body",
+              1
+            ]
+          ]
+        }
+      },
+      "samples": [
+        "ja/sent_box.csv:1: ['sent_at', 'address', 'sub', 'body']"
+      ]
+    }
+  },
+  "edge_cases": {
+    "blank_rows_count": [
+      12506
+    ],
+    "comment_rows_count": [
+      406
+    ],
+    "multiline_cells_samples": [
+      "en/day_1.csv:153 (rin)",
+      "en/day_1.csv:217 (taki)",
+      "en/day_1.csv:219 (rin)",
+      "en/day_1.csv:225 (taki)",
+      "en/day_1.csv:230 (rin)",
+      "en/day_1.csv:242 (taki)",
+      "en/day_1.csv:265 (rin)",
+      "en/day_1.csv:267 (rin)",
+      "en/day_1.csv:277 (taki)",
+      "en/day_1.csv:337 (chio)",
+      "en/day_1.csv:371 (chio)",
+      "en/day_1.csv:385 (chio)",
+      "en/day_1.csv:416 (moko)",
+      "en/day_1.csv:418 (moko)",
+      "en/day_1.csv:437 (taki)"
+    ],
+    "empty_arg_samples": [
+      "en/day_1.csv:979 -> ['pose', '', 'black']",
+      "en/day_1.csv:994 -> ['pose', '', 'black']",
+      "en/day_1.csv:1058 -> ['pose', '', 'black']",
+      "en/day_1.csv:1066 -> ['pose', '', 'black']",
+      "en/day_2.csv:1175 -> ['pose', '', 'black']",
+      "en/day_2.csv:1192 -> ['pose', '', 'black']",
+      "en/day_2.csv:1243 -> ['pose', '', 'black']",
+      "en/day_2.csv:1272 -> ['pose', '', 'black']",
+      "en/day_2.csv:1322 -> ['pose', '', 'black']",
+      "en/day_3.csv:1120 -> ['pose', '', 'black']",
+      "en/day_3.csv:1145 -> ['pose', '', 'black']",
+      "en/day_3.csv:1167 -> ['pose', '', 'covermouth']",
+      "en/day_3.csv:1189 -> ['pose', '', 'black']",
+      "en/day_4.csv:1483 -> ['pose', '', 'black']",
+      "en/day_4.csv:1506 -> ['pose', '', 'black']",
+      "en/day_4.csv:1530 -> ['pose', '', 'covermouth']",
+      "en/day_4.csv:1553 -> ['pose', '', 'black']",
+      "en/day_4.csv:1597 -> ['pose', '', 'black']",
+      "en/day_5.csv:1445 -> ['pose', '', 'black']",
+      "en/day_5.csv:1468 -> ['pose', '', 'black']",
+      "en/day_5.csv:1493 -> ['pose', '', 'covermouth']",
+      "en/day_5.csv:1515 -> ['pose', '', 'black']",
+      "en/day_5.csv:1543 -> ['pose', '', 'covermouth']",
+      "en/day_5.csv:1562 -> ['pose', '', 'black']",
+      "en/day_5.csv:1590 -> ['pose', '', 'covermouth']"
+    ],
+    "indented_outside_if": [
+      "en/day_4.csv:1135 (indent=1) [' show', 'kina', 'smirk']",
+      "en/night_1.csv:41 (indent=4) ['    action', 'tonton']",
+      "en/night_1.csv:42 (indent=4) ['    wait', '', '2']",
+      "en/night_1.csv:44 (indent=4) ['    allow', 'yes', 'yes']",
+      "en/night_1.csv:45 (indent=4) ['    s', '', 'Hmm...']",
+      "en/night_1.csv:46 (indent=4) ['    action', 'nearhand']",
+      "en/night_1.csv:50 (indent=4) ['    allow', 'yes', 'yes']",
+      "en/night_1.csv:51 (indent=4) ['    action', 'idle']",
+      "en/night_1.csv:52 (indent=4) ['    s', '', '...Yeah.']",
+      "en/night_1.csv:115 (indent=4) ['    allow', 'sou|silent', 'sou']",
+      "en/night_1.csv:116 (indent=4) ['    s', 'normal', \"That's good then.\\r\\n    Little people are so yummy.\"]",
+      "en/night_1.csv:118 (indent=4) ['    allow', 'yes|iranai', 'yes']",
+      "en/night_1.csv:119 (indent=4) ['    s', 'normal', 'I wish I could let you have a taste too...']",
+      "en/night_1.csv:121 (indent=4) ['    allow', 'yes|thanks|iranai', 'yes|thanks']",
+      "en/night_1.csv:122 (indent=4) ['    s', 'bored', '...Well. Maybe another time.']",
+      "en/night_1.csv:124 (indent=4) ['    object', 'add', 'cookie']",
+      "en/nightmisc.csv:2 (indent=4) ['    cake', 'desk-up']",
+      "en/nightmisc.csv:3 (indent=4) ['    wait', 'angry', '1']",
+      "en/nightmisc.csv:4 (indent=4) ['    q', 'sorry', 'sorry']",
+      "en/nightmisc.csv:5 (indent=4) ['    s', 'angry', '...That so?']"
+    ],
+    "pipe_arg_samples": [
+      "en/night_1.csv:38 -> ['q', 'yes|no', 'yes|no']",
+      "en/night_1.csv:64 -> ['action', 'study|patapata']",
+      "en/night_1.csv:67 -> ['allow', 'yes|wrong', 'yes']",
+      "en/night_1.csv:68 -> ['action', 'study|patapata']",
+      "en/night_1.csv:76 -> ['q', 'wrong|yes', 'yes']",
+      "en/night_1.csv:82 -> ['action', 'nearhand|study']",
+      "en/night_1.csv:89 -> ['q', 'why|yes', 'why|yes|nop']",
+      "en/night_1.csv:102 -> ['q', 'why_you_eat|nothing', 'why_you_eat|nothing']",
+      "en/night_1.csv:111 -> ['q', 'good|no_good', 'good']",
+      "en/night_1.csv:115 -> ['    allow', 'sou|silent', 'sou']",
+      "en/night_1.csv:118 -> ['    allow', 'yes|iranai', 'yes']",
+      "en/night_1.csv:121 -> ['    allow', 'yes|thanks|iranai', 'yes|thanks']",
+      "en/night_1.csv:144 -> ['allow', 'yes|thanks', 'yes|thanks']",
+      "en/night_2.csv:16 -> ['q', 'yes|etto', 'etto|nop']",
+      "en/night_2.csv:20 -> ['allow', 'yes|sorry', 'sorry']",
+      "en/night_2.csv:26 -> ['allow', 'yes|sorry', 'sorry']",
+      "en/night_2.csv:32 -> ['action', 'study|nearhand']",
+      "en/night_2.csv:37 -> ['allow', 'yes|sou', 'yes|sou']",
+      "en/night_2.csv:40 -> ['allow', 'yes|sou|naruhodo', 'yes|sou|naruhodo']",
+      "en/night_2.csv:45 -> ['q', 'yes|wakaranai|no', 'yes|wakaranai']",
+      "en/night_2.csv:57 -> ['allow', 'yes|naruhodo', 'yes']",
+      "en/night_2.csv:71 -> ['q', 'aru|nai', 'aru|nai']",
+      "en/night_2.csv:78 -> ['allow', 'yes|sorry', 'sorry']",
+      "en/night_2.csv:81 -> ['allow', 'yes|sorry', 'yes|sorry']",
+      "en/night_2.csv:84 -> ['allow', 'yes|no|sorry', 'no|sorry']"
+    ]
+  },
+  "missing_refs": {
+    "cake_action": [
+      "desk-down:nearhand|study",
+      "desk-down:patapata|study",
+      "desk-down:study|patapata",
+      "desk-up:idle",
+      "desk-up:nearhand",
+      "desk-up:patapata",
+      "desk-up:study|nearhand",
+      "desk-up:tonton",
+      "ending:g3.5_saeko-normal|g3.5_saeko-vocal",
+      "ending:g3.5_saeko-serious|g3.5_saeko-vocal",
+      "postend:1_room-atonement|open",
+      "postend:1_room-atonement|phone",
+      "postend:1_room-atonement|pick",
+      "postend:1_room-atonement|ring",
+      "postend:1_room-suicide|open",
+      "postend:1_room-suicide|phone",
+      "postend:1_room-suicide|pick",
+      "postend:1_room-suicide|ring",
+      "prologue:normal",
+      "shop-around:walk|rin_on",
+      "shop-down:no",
+      "shop-down:yes",
+      "shore-down:dark|wave_strong",
+      "shore-down:dark|wave_strong|wind",
+      "shore-down:dark|wave_weak",
+      "shore-up:earring",
+      "shore-up:front|earring"
+    ],
+    "cutin": [
+      "akari_eating_cake",
+      "akari_eating_cherry",
+      "akari_eating_tamagoyaki",
+      "akari_raising_cup",
+      "chio_eating_cake",
+      "chio_eating_cherry",
+      "chio_eating_pineapple",
+      "chio_eating_takuan",
+      "chio_eating_tamagoyaki",
+      "clara_making_spear",
+      "cupphone_rin",
+      "cupphone_rin_and_yui",
+      "cupphone_tada",
+      "cupphone_up",
+      "kazu_eating_cake",
+      "kina_eating_cherry",
+      "kina_eating_pineapple",
+      "kina_eating_tamagoyaki",
+      "kina_karaoke-vocal",
+      "kina_karaoke_s",
+      "koma_collided_with_wall",
+      "phonetalk_rin-vocal",
+      "phonetalk_yui-vocal",
+      "rin_kissing_clara_1",
+      "rin_kissing_clara_2",
+      "rin_kissing_clara_3",
+      "rin_pulled_cupphone",
+      "rin_pulling_cupphone",
+      "shimon_eating_cherry",
+      "shimon_eating_tamagoyaki",
+      "yui_eating_cherry",
+      "yui_eating_pineapple",
+      "yui_eating_pineapple_2",
+      "yui_eating_pineapple_3",
+      "yui_eating_tamagoyaki",
+      "yui_handling_koma_pre",
+      "yui_stripped_string"
+    ],
+    "fx_ogg": [
+      "swallow"
+    ],
+    "goto_target": [
+      "day/1.csv",
+      "day/4.csv",
+      "day/7.csv",
+      "endroll/g.csv",
+      "endroll/p.csv",
+      "midnight/1.csv",
+      "midnight/2.csv",
+      "midnight/3.csv",
+      "midnight/today.csv",
+      "night/1.csv",
+      "night/2.csv",
+      "night/3.csv",
+      "night/4.csv",
+      "night/5.csv",
+      "night/6.csv",
+      "night/7.csv",
+      "preface/.csv"
+    ],
+    "music_pair": [
+      "day,kina_metal",
+      "day,openslow",
+      "ending,p",
+      "night,shore"
+    ],
+    "show_expression": [
+      "maru/cry",
+      "maru/feared",
+      "maru/insanefeared",
+      "maru/sweatfeared",
+      "maru/sweatsurprised"
+    ],
+    "slide_character": [
+      "bottom",
+      "reset",
+      "right",
+      "top"
+    ]
+  }
+}
