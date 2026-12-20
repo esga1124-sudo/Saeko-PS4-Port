@@ -1,0 +1,25 @@
+# Archivos del juego original y assets extraídos (copyright)
+original/
+extracted_assets/
+assets/
+*.exe
+*.ttc
+*.ttf
+
+# Artefactos de compilación y empaquetado
+build/
+*.o
+*.elf
+*.oelf
+*.bin
+*.pkg
+*.gp4
+*.sfo
+*.trp
+
+# Python y archivos del sistema / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
