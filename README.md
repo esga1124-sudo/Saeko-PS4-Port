@@ -44,3 +44,8 @@ Native PlayStation 4 homebrew port of **SAEKO: Giantess Dating Sim** (originally
 
 - **Original Game**: SAFE HAVN STUDIO / HYPER REAL.
 - **PS4 Port & Reverse Engineering**: Built with OpenOrbis PS4 Toolchain, SDL2, and `stb` libraries.
+
+- ## Testing & Compatibility
+- **shadPS4 Emulator**: Tested and working (all game modes, audio, and saves).
+- **Real PS4 Hardware**: **Untested** (I do not own a jailbroken PS4 console). If you build and test `SaekoPS4.pkg` on real hardware (e.g., FW 9.00 / 11.00), please open an **Issue** to report compatibility, trophy behavior, or any bugs!
+
