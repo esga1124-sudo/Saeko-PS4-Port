@@ -1,0 +1,46 @@
+# SAEKO: Giantess Dating Sim — Native PS4 Port (OpenOrbis + SDL2)
+
+Native PlayStation 4 homebrew port of **SAEKO: Giantess Dating Sim** (originally built in Go/Ebitengine), reconstructed in C++17 using the OpenOrbis PS4 Toolchain and SDL2.
+
+> **Legal Notice:** This repository contains **only** original C++ source code, asset extraction/analysis tools, and build scripts. No copyrighted game assets, binaries, or pre-built `.pkg` files are included. You must own a legal PC copy of the game (`saeko.exe`) to extract the assets and build your own package.
+
+---
+
+## Features
+
+- **Full Game Modes**: Visual Novel (`night_mode`), Drawer & Layered Scene Composer (`day_mode`), *Sukebo* 2D Platformer Minigame (`midnight_mode`), and In-Game Cellphone (`phone_mode`).
+- **Multi-Language Support**: Full UTF-8 support for English (`en`), Japanese (`ja`), Korean (`ko`), Simplified Chinese (`zh-cn`), and Traditional Chinese (`zh-tw`).
+- **Native PS4 Trophies**: All 20 original achievements + Platinum trophy mapped via `libSceNpTrophy`.
+- **DualShock 4 & Save System**: Native controller support (with Japanese `○`/`✕` confirm button swap option) and atomic save persistence in `/data/SaekoPS4/`.
+
+---
+
+## Requirements (Windows Build Environment)
+
+1. **A legal PC copy** of *SAEKO: Giantess Dating Sim* (place it as `original/saeko.exe`; if your copy is named `saeko_win64.exe`, rename it to `saeko.exe`).
+2. **OpenOrbis PS4 Toolchain** (`OO_PS4_TOOLCHAIN` environment variable configured, e.g., `C:\OpenOrbis\PS4Toolchain`).
+3. **Python 3.10+** in `PATH` (for asset extraction and `.sfo`/`.gp4` generation).
+4. **CJK/KR Fonts** *(optional, required only if playing in `ja`, `ko`, `zh-cn`, or `zh-tw`)*: place `cjk_font.ttc` and `kr_font.ttf` inside `assets/full_cmp/fonts/`.
+
+---
+
+## How to Build
+
+1. Copy your legal `saeko.exe` into the `original/` folder.
+2. Run the asset extraction and preparation scripts:
+   ```powershell
+   python tools/extract_assets.py
+   python tools/prepare_assets.py
+   ```
+3. Ensure `sce_sys/` metadata/trophy files are present (or generated via `tools/make_sfo.py` and `tools/make_icon.py` as required by your `build.ps1` setup), then compile and package `SaekoPS4.pkg`:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\build.ps1
+   ```
+4. The final installer will be generated at `build/SaekoPS4.pkg` (and staging files at `build/pkg_root/` for emulator testing).
+
+---
+
+## Credits
+
+- **Original Game**: SAFE HAVN STUDIO / HYPER REAL.
+- **PS4 Port & Reverse Engineering**: Built with OpenOrbis PS4 Toolchain, SDL2, and `stb` libraries.
