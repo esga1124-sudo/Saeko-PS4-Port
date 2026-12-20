@@ -2,7 +2,7 @@
 
 Native PlayStation 4 homebrew port of **SAEKO: Giantess Dating Sim** (originally built in Go/Ebitengine), reconstructed in C++17 using the OpenOrbis PS4 Toolchain and SDL2.
 
-> **Legal Notice:** This repository contains **only** original C++ source code, asset extraction/analysis tools, and build scripts. No copyrighted game assets, binaries, or pre-built `.pkg` files are included. You must own a legal PC copy of the game (`rename to saeko.exe`) to extract the assets and build your own package.
+> **Legal Notice:** This repository contains **only** original C++ source code, asset extraction/analysis tools, and build scripts. No copyrighted game assets, binaries, or pre-built `.pkg` files are included. You must own a legal PC copy of the game (`renamed to saeko.exe`) to extract the assets and build your own package.
 
 ---
 
