@@ -1,4 +1,4 @@
-﻿# build.ps1 - Compilacion, enlazado y empaquetado PKG de SAEKO para PS4.
+# build.ps1 - Compilacion, enlazado y empaquetado PKG de SAEKO para PS4.
 #
 # Requisitos (AGENTS.md seccion 2):
 #   - Windows + PowerShell.
