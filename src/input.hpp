@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 // input.hpp - Capa de entrada aislada para DualShock 4 (PS4) + teclado dev.
 //
