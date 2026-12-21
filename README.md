@@ -1,3 +1,6 @@
+<img width="1920" height="1020" alt="Captura de pantalla 2026-12-20 212228" src="https://github.com/user-attachments/assets/6fbaff26-0e43-4324-86e9-01174535040e" />
+<img width="1920" height="1020" alt="Captura de pantalla 2026-12-20 212106" src="https://github.com/user-attachments/assets/2ee66bda-1932-4e47-95b6-3603a9aaa440" />
+<img width="1920" height="1020" alt="Captura de pantalla 2026-12-20 212156" src="https://github.com/user-attachments/assets/b8129721-f601-4f8a-a52e-93a0d28b28a9" />
 # SAEKO: Giantess Dating Sim — Native PS4 Port (OpenOrbis + SDL2)
 
 Native PlayStation 4 homebrew port of **SAEKO: Giantess Dating Sim** (originally built in Go/Ebitengine), reconstructed in C++17 using the OpenOrbis PS4 Toolchain and SDL2.
