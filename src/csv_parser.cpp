@@ -1,4 +1,4 @@
-﻿#include "csv_parser.hpp"
+#include "csv_parser.hpp"
 
 #include <cstdio>
 #include <cstdlib>
