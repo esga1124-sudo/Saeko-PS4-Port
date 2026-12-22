@@ -1,4 +1,4 @@
-// main.cpp - Punto de entrada del port de SAEKO para PS4 (OpenOrbis + SDL2).
+﻿// main.cpp - Punto de entrada del port de SAEKO para PS4 (OpenOrbis + SDL2).
 
 #include <SDL2/SDL.h>
 
@@ -1121,11 +1121,38 @@ int main(int /*argc*/, char* /*argv*/[]) {
             if (telefono_activo) {
                 if (!phone_mode.update(clamped_dt, input)) {
                     telefono_activo = false;
-                    if (phone_mode.consume_sukebo_request()) {
-                        midnight_mode.init(&assets, "normal");
-                        modo_medianoche_activo = true;
-                        modo_dia_activo = false;
-                        auto_drawer_open = false;
+                    switch (phone_mode.consume_action()) {
+                        case saeko::PhoneMode::ExternalAction::StartSukebo:
+                            midnight_mode.init(&assets, "normal");
+                            modo_medianoche_activo = true;
+                            modo_dia_activo = false;
+                            auto_drawer_open = false;
+                            break;
+                        case saeko::PhoneMode::ExternalAction::OpenSave:
+                            refresh_slots();
+                            slot_cursor = 1;
+                            slot_saving_mode = true;
+                            return_to_playing = true;
+                            app_state = AppState::SaveSlots;
+                            break;
+                        case saeko::PhoneMode::ExternalAction::OpenLoad:
+                            refresh_slots();
+                            slot_cursor = 0;
+                            slot_saving_mode = false;
+                            return_to_playing = true;
+                            app_state = AppState::SaveSlots;
+                            break;
+                        case saeko::PhoneMode::ExternalAction::OpenSettings:
+                            settings_cursor = 0;
+                            return_to_playing = true;
+                            app_state = AppState::Settings;
+                            break;
+                        case saeko::PhoneMode::ExternalAction::ExitToTitle:
+                            persist_progress();
+                            app_state = AppState::Title;
+                            break;
+                        default:
+                            break;
                     }
                 }
             } else if (night_mode.pending_endroll_request()) {
@@ -1267,4 +1294,6 @@ int main(int /*argc*/, char* /*argv*/[]) {
     std::printf("[SAEKO] Fin.\n");
     return 0;
 }
+
+
 
