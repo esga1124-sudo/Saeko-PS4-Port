@@ -1,135 +1,228 @@
-#pragma once
+﻿#pragma once
 
-// phone_mode.hpp - Interfaz del telefono movil (360x480) de SAEKO (PS4).
-//
-// Carga desde /app0/assets/full_cmp/scripts/prod/<lang>/:
-//   - news.csv           (id,day,title,body)
-//   - received_box.csv   (id,day,sent_at,address,sub,body)
-//   - incoming_calls.csv (day,emoji,received_at,address,length)
-//   - objects.csv        (id,variant,order,name,condition,description,quote)
-// Soporta dos modos:
-//   - Consulta libre (boton Triangulo durante dia/noche).
-//   - Fase de medianoche (goto,midnight,...): permite revisar noticias, correo,
-//     llamadas y coleccion antes de lanzar el minijuego Sukebo para pasar de dia.
+// day_mode.hpp - Compositor por capas "cakes" (config.json + note.json) y
+// gestion del cajon (fase de dia) de SAEKO (PS4).
 
 #include <SDL2/SDL.h>
 
-#include <cstddef>
 #include <cstdint>
 #include <string>
 #include <unordered_map>
-#include <unordered_set>
+#include <utility>
 #include <vector>
 
 #include "assets.hpp"
+#include "csv_parser.hpp"
 #include "input.hpp"
 #include "script_engine.hpp"
 
 namespace saeko {
 
-struct NewsEntry {
+struct CakeLayerVariant {
     std::string id;
-    int day = 1;
-    std::string title;
-    std::string body;
-};
-
-struct MailEntry {
-    std::string id;
-    int day = 1;
-    std::string sent_at;
-    std::string address;
-    std::string subject;
-    std::string body;
-    bool read = false;
-};
-
-struct CallEntry {
-    int day = 1;
-    std::string emoji;
-    std::string received_at;
-    std::string address;
-    std::string length;
-};
-
-struct ObjectEntry {
-    std::string id;
-    std::string variant;
     int order = 0;
-    std::string name;
-    std::string condition;
-    std::string description;
-    std::string quote;
+    int speed = 0;
+    bool is_loop = false;
 };
 
-class PhoneMode {
+struct CakeLayerDef {
+    std::string id;
+    bool sub_timeline = false;
+    std::vector<CakeLayerVariant> variants;
+};
+
+struct CakeActionDef {
+    std::string id;
+    std::vector<std::pair<std::string, std::string>> variants;
+    std::vector<std::pair<std::string, std::string>> intro;
+    bool reset_timeline = false;
+    bool reset_sub_timeline = false;
+};
+
+struct CakeFrameOffset {
+    int x = 0;
+    int y = 0;
+};
+
+struct CakeNote {
+    std::vector<std::string> frames;
+    std::unordered_map<std::string, CakeFrameOffset> offsets;
+};
+
+struct CakeLayerState {
+    std::string layer_id;
+    std::string active_variant;
+    std::string pending_variant;
+    std::size_t frame_index = 0;
+    float anim_timer = 0.0f;
+    bool sub_timeline = false;
+};
+
+class CakeCompositor {
 public:
-    enum class App : std::uint8_t {
-        Home = 0,
-        News,
-        Mail,
-        Calls,
-        Objects
-    };
+    CakeCompositor() = default;
 
-    PhoneMode() = default;
+    bool load_scene(AssetManager* assets, const std::string& scene_id);
+    bool apply_action(const std::string& action_spec);
+    void reset();
 
-    bool init(AssetManager* assets, const std::string& language = "en");
-    void set_language(const std::string& language);
-    void sync_with_game_state(const GameState& state, int active_day = 0);
+    void update(float dt);
+    void render(SDL_Renderer* renderer, int offset_x = 0, int offset_y = 0) const;
 
-    // Abre el telefono en modo libre (midnight_phase = false) o fase de medianoche (true).
-    void open(bool midnight_phase = false);
-
-    // Devuelve true mientras el movil siga abierto; false cuando se cierra o lanza Sukebo.
-    bool update(float dt, const InputManager& input);
-    void render(SDL_Renderer* renderer) const;
-
-    bool is_midnight_phase() const { return midnight_phase_; }
-    bool consume_sukebo_request() {
-        const bool req = sukebo_requested_;
-        sukebo_requested_ = false;
-        return req;
-    }
-
-    App current_app() const { return app_; }
+    bool is_loaded() const { return loaded_; }
+    const std::string& scene_id() const { return scene_id_; }
+    const std::vector<std::string>& action_ids() const { return action_ids_; }
+    const std::string& last_action() const { return last_action_; }
+    std::size_t active_layer_count() const;
 
 private:
-    void load_all_tables();
-    std::vector<std::size_t> visible_news() const;
-    std::vector<std::size_t> visible_mails() const;
-    std::vector<std::size_t> visible_calls() const;
-    std::vector<std::size_t> visible_objects() const;
-    bool has_unread_mail() const;
-    int count_unlocked_objects(const std::vector<std::size_t>& vis_objs) const;
+    const CakeLayerDef* find_layer_def(const std::string& layer_id) const;
+    const CakeLayerVariant* find_variant_def(const std::string& layer_id,
+                                             const std::string& variant_id) const;
+    const CakeActionDef* find_action_def(const std::string& action_id) const;
+    const CakeNote* get_or_load_note(const std::string& layer_id,
+                                     const std::string& variant_id) const;
+    CakeLayerState* find_layer_state(const std::string& layer_id);
 
-    void render_home(SDL_Renderer* renderer, int sx, int sy) const;
-    void render_news(SDL_Renderer* renderer, int sx, int sy) const;
-    void render_mail(SDL_Renderer* renderer, int sx, int sy) const;
-    void render_calls(SDL_Renderer* renderer, int sx, int sy) const;
-    void render_objects(SDL_Renderer* renderer, int sx, int sy) const;
+    void apply_single_action(const std::string& action_id);
+    void set_layer_variant(CakeLayerState& state,
+                           const std::string& variant_id,
+                           const std::string& pending_variant,
+                           bool reset_frame);
+
+    AssetManager* assets_ = nullptr;
+    bool loaded_ = false;
+    std::string scene_id_;
+    std::string last_action_;
+    int loop_scroll_ = 0;
+    float pan_offset_x_ = 0.0f;
+
+    std::vector<CakeLayerDef> layers_;
+    std::vector<CakeActionDef> actions_;
+    std::vector<std::string> action_ids_;
+    std::vector<CakeLayerState> layer_states_;
+
+    mutable std::unordered_map<std::string, CakeNote> note_cache_;
+};
+
+struct ItemBanterLine {
+    std::string speaker_1;
+    std::string statement_1;
+    std::string speaker_2;
+    std::string statement_2;
+};
+
+struct DrawerItem {
+    std::string id;
+    std::string name;
+    int left = 0;
+    int top = 0;
+    int right = 0;
+    int bottom = 0;
+    bool has_shift_animation = false;
+    bool is_present = false;
+    int appeal = 0;
+    std::string description;
+    std::vector<ItemBanterLine> banter;
+};
+
+struct DrawerSurvivor {
+    FaceEntry face;
+    bool is_present = false;
+    int appeal = 0;
+    int health = 0;
+};
+
+struct DrawerSelectionResult {
+    bool ready = false;
+    std::string char_id;
+    std::string item_id;
+};
+
+class DayMode {
+public:
+    enum class View : std::uint8_t {
+        Cake = 0,
+        Drawer
+    };
+
+    enum class DrawerTab : std::uint8_t {
+        Items = 0,
+        Survivors
+    };
+
+    enum class InteractionMode : std::uint8_t {
+        FreeExplore = 0,
+        SelectCharacter,
+        PickItemAndCharacter,
+        JudgeCharacter
+    };
+
+    DayMode() = default;
+
+    bool init(AssetManager* assets, const std::string& language = "en");
+    bool load_cake(const std::string& scene_id);
+    bool apply_cake_action(const std::string& action_spec);
+    void set_maru_variant(const std::string& variant) { maru_variant_ = variant; }
+
+    void sync_with_game_state(const GameState& state);
+    void begin_interaction(InteractionMode mode, const GameState& state);
+    DrawerSelectionResult consume_selection_result();
+    InteractionMode interaction_mode() const { return interaction_mode_; }
+
+    void update(float dt, const InputManager& input);
+    void render(SDL_Renderer* renderer);
+
+    void set_view(View view) { view_ = view; }
+    View view() const { return view_; }
+
+    CakeCompositor& compositor() { return compositor_; }
+    const CakeCompositor& compositor() const { return compositor_; }
+
+private:
+    bool load_items_table();
+    bool load_initial_state();
+    void load_speakers_and_faces();
+    const SpeakerEntry* find_speaker(const std::string& id) const;
+    std::vector<std::size_t> visible_item_indices() const;
+    std::vector<std::size_t> visible_survivor_indices(bool exclude_rin = false) const;
+
+    void update_cake_view(float dt, const InputManager& input);
+    void update_drawer_view(float dt, const InputManager& input);
+
+    void render_cake_view(SDL_Renderer* renderer) const;
+    void render_drawer_view(SDL_Renderer* renderer) const;
 
     AssetManager* assets_ = nullptr;
     std::string language_ = "en";
 
-    bool midnight_phase_ = false;
-    bool sukebo_requested_ = false;
+    CakeCompositor compositor_;
+    std::vector<std::string> available_cakes_;
+    std::size_t cake_cursor_ = 0;
+    std::size_t action_cursor_ = 0;
 
-    App app_ = App::Home;
-    int home_cursor_ = 0;      // 0: News, 1: Mail, 2: Calls, 3: Objects, 4: Sukebo (medianoche)
-    std::size_t list_cursor_ = 0;
-    bool viewing_detail_ = false;
-    int scroll_y_ = 0;
-    float anim_timer_ = 0.0f;
+    View view_ = View::Cake;
+    DrawerTab drawer_tab_ = DrawerTab::Items;
+    InteractionMode interaction_mode_ = InteractionMode::FreeExplore;
+    std::string picked_item_id_;
+    DrawerSelectionResult pending_result_;
 
-    std::vector<NewsEntry> news_;
-    std::vector<MailEntry> mails_;
-    std::vector<CallEntry> calls_;
-    std::vector<ObjectEntry> objects_;
+    std::size_t item_cursor_ = 0;
+    std::size_t survivor_cursor_ = 0;
+    std::size_t banter_cursor_ = 0;
+    bool showing_banter_ = false;
+    std::string status_banner_;
+    float status_timer_ = 0.0f;
 
-    std::unordered_set<std::string> unlocked_objects_;
-    std::unordered_map<std::string, std::string> object_variants_;
-    int current_day_ = 1;
+    std::vector<DrawerItem> items_;
+    std::vector<DrawerSurvivor> survivors_;
+    std::vector<SpeakerEntry> speakers_;
+    std::string room_bg_path_;
+    std::string room_header_path_;
+    std::string maru_variant_;
 };
 
 }  // namespace saeko
+
+
+

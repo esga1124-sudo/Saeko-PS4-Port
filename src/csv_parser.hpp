@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 
 // csv_parser.hpp - Parser RFC 4180 para guiones y tablas CSV de SAEKO (PS4).
 //

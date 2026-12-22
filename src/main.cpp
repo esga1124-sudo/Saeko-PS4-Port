@@ -697,6 +697,7 @@ int main(int /*argc*/, char* /*argv*/[]) {
     int settings_cursor = 0;
     int slot_cursor = 0;
     bool slot_saving_mode = false;
+    bool return_to_playing = false;
     std::vector<saeko::SaveSlotInfo> cached_slots(saeko::SaveSystem::kSlotCount);
     AppState app_state = AppState::Launch;
     saeko::MidnightMode midnight_mode;
@@ -975,7 +976,7 @@ int main(int /*argc*/, char* /*argv*/[]) {
                 assets.play_fx("ui_hover");
             } else if (input.just_pressed(saeko::InputAction::Cancel)) {
                 assets.play_fx("ui_cancel");
-                app_state = slot_saving_mode ? AppState::Playing : AppState::Title;
+                app_state = (slot_saving_mode || return_to_playing) ? AppState::Playing : AppState::Title; return_to_playing = false;
             } else if (input.just_pressed(saeko::InputAction::Confirm)) {
                 if (slot_saving_mode) {
                     assets.play_fx("ui_submit");
@@ -1068,8 +1069,7 @@ int main(int /*argc*/, char* /*argv*/[]) {
                 saeko::SaveSystem::save_settings(game_settings);
                 night_mode.set_answer_speed(game_settings.answer_speed);
                 night_mode.set_dialogue_background(game_settings.dialogue_background);
-                app_state = AppState::Title;
-                std::printf("[SAEKO] Escena cambiada: title (lang=%s)\n", current_lang.c_str());
+                if (return_to_playing) { return_to_playing = false; app_state = AppState::Playing; } else { app_state = AppState::Title; std::printf("[SAEKO] Escena cambiada: title (lang=%s)\n", current_lang.c_str()); }
             } else if (input.just_pressed(saeko::InputAction::Confirm)) {
                 if (settings_cursor == 0) {
                     cycle_language(1);
@@ -1084,13 +1084,31 @@ int main(int /*argc*/, char* /*argv*/[]) {
                 }
             }
         } else {
-            if (!modo_medianoche_activo && !telefono_activo && !auto_drawer_open &&
-                input.just_pressed(saeko::InputAction::Cancel)) {
-                assets.play_fx("ui_submit");
-                refresh_slots();
-                slot_cursor = 1;
-                slot_saving_mode = true;
-                app_state = AppState::SaveSlots;
+            if (!modo_medianoche_activo && !telefono_activo && !auto_drawer_open) {
+                if (input.just_pressed(saeko::InputAction::Cancel)) {
+                    assets.play_fx("ui_submit");
+                    refresh_slots();
+                    slot_cursor = 1;
+                    slot_saving_mode = true;
+                    return_to_playing = true;
+                    app_state = AppState::SaveSlots;
+                } else if (input.just_pressed(saeko::InputAction::L1)) {
+                    assets.play_fx("ui_submit");
+                    refresh_slots();
+                    slot_cursor = 0;
+                    slot_saving_mode = false;
+                    return_to_playing = true;
+                    app_state = AppState::SaveSlots;
+                } else if (input.just_pressed(saeko::InputAction::R1)) {
+                    assets.play_fx("ui_submit");
+                    settings_cursor = 0;
+                    return_to_playing = true;
+                    app_state = AppState::Settings;
+                } else if (input.just_pressed(saeko::InputAction::Start)) {
+                    assets.play_fx("ui_cancel");
+                    persist_progress();
+                    app_state = AppState::Title;
+                }
             }
             if (!modo_medianoche_activo && !telefono_activo && !auto_drawer_open &&
                 input.just_pressed(saeko::InputAction::Menu)) {
@@ -1210,7 +1228,7 @@ int main(int /*argc*/, char* /*argv*/[]) {
             day_mode.compositor().render(renderer, 0, 0);
             render_title_overlay(renderer, assets, title_timer, current_lang, title_cursor, has_saved_game);
         } else if (app_state == AppState::Settings) {
-            day_mode.compositor().render(renderer, 0, 0);
+            if (return_to_playing) { if (modo_dia_activo) day_mode.render(renderer); else night_mode.render(renderer); } else { day_mode.compositor().render(renderer, 0, 0); }
             render_settings_overlay(renderer, assets, game_settings, settings_cursor);
         } else if (app_state == AppState::SaveSlots) {
             if (slot_saving_mode) {

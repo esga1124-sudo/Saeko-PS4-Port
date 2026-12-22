@@ -1,4 +1,4 @@
-﻿#include "night_mode.hpp"
+#include "night_mode.hpp"
 
 #include <cstdio>
 #include <cstdlib>
@@ -554,8 +554,8 @@ if (!slot.visible || !assets_) {
 return;
 }
 const int frame_num = slot.start_frame + slot.current_offset;
-const std::string frame_file = slot.expression + "" + pad4(frame_num) + ".png";
-const std::string mouth_file = slot.expression + "-mouth" + pad4(frame_num) + ".png";
+const std::string frame_file = slot.expression + "_" + pad4(frame_num) + ".png";
+const std::string mouth_file = slot.expression + "-mouth_" + pad4(frame_num) + ".png";
 std::string rel;
 int w = 0;
 int h = 0;
@@ -612,22 +612,100 @@ cake_compositor_.render(renderer, shake_x, shake_y);
 } else if (bg_name_ == "black" || !assets_) {
 SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
 SDL_RenderClear(renderer);
+} else if (bg_name_ == "room") {
+    SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
+    SDL_RenderClear(renderer);
+
+    // Fondo de la habitacion entre el header (y=80) y el cuadro de dialogo (y=548)
+    if (!bg_path_.empty()) {
+        int bg_w = 0, bg_h = 0;
+        SDL_Texture* bg_tex = assets_->load_texture(bg_path_, &bg_w, &bg_h);
+        if (bg_tex) {
+            SDL_Rect dst{shake_x, 80 + shake_y, kLogicalW, 468};
+            SDL_RenderCopy(renderer, bg_tex, nullptr, &dst);
+        }
+    }
+
+    // Header superior escalado a 1280x80 (proporcion exacta de 960x60)
+    int hdr_w = 0, hdr_h = 0;
+    if (SDL_Texture* hdr_tex = assets_->load_texture("images/room/header.png", &hdr_w, &hdr_h)) {
+        SDL_Rect hdst{0, 0, kLogicalW, 80};
+        SDL_RenderCopy(renderer, hdr_tex, nullptr, &hdst);
+    }
+
+    // Capitulo / Dia a la izquierda
+    const std::string chap_label = (state_.chapter <= 1 && current_script().find("day_1") != std::string::npos)
+        ? "PROLOGUE"
+        : ("DAY " + std::to_string(std::max(1, state_.chapter)));
+    TextRenderer::draw_text(renderer, chap_label, 48, 22, 1, SDL_Color{215, 215, 220, 255});
+
+    // Tarjetas de supervivientes presentes en el centro (iconos nativos 84x44)
+    const char* kOrder[] = {"rin", "moko", "chio", "taki", "maru", "kina", "yui", "shimon", "akari", "clara", "kazu"};
+    int slot_idx = 0;
+    for (const char* cid : kOrder) {
+        bool present = (std::string(cid) == "rin");
+        auto sit = state_.survivors.find(cid);
+        if (sit != state_.survivors.end()) present = sit->second;
+        if (!present) continue;
+
+        const int slot_x = 342 + slot_idx * 160;
+
+        // Algunos personajes usan <id>_icon_0000.png y otros <id>_0000.png
+        int iw = 0, ih = 0;
+        const std::string icon_a = std::string("images/faces/") + cid + "/" + cid + "_icon_0000.png";
+        const std::string icon_b = std::string("images/faces/") + cid + "/" + cid + "_0000.png";
+        SDL_Texture* itex = nullptr;
+        std::FILE* test_f = std::fopen(AssetManager::full_path(icon_a).c_str(), "rb");
+        if (test_f) {
+            std::fclose(test_f);
+            itex = assets_->load_texture(icon_a, &iw, &ih);
+        } else {
+            itex = assets_->load_texture(icon_b, &iw, &ih);
+        }
+        if (itex) {
+            SDL_Rect idst{slot_x + 36, 16, 84, 44};
+            SDL_RenderCopy(renderer, itex, nullptr, &idst);
+        }
+
+        int hp = 30;
+        auto hit = state_.health.find(cid);
+        if (hit != state_.health.end()) hp = hit->second;
+
+        TextRenderer::draw_text(renderer, "10", slot_x + 132, 20, 1, SDL_Color{225, 225, 180, 255});
+        TextRenderer::draw_text(renderer, std::to_string(hp), slot_x + 132, 44, 1, SDL_Color{235, 150, 165, 255});
+
+        ++slot_idx;
+        if (slot_idx >= 4) break;
+    }
+
+    // Accesos rapidos a la derecha con indicador de boton DualShock 4
+    TextRenderer::draw_text(renderer, "[O]" + assets_->ui_text("menu", "save", "SAVE"), 1072, 20, 1, SDL_Color{200, 200, 205, 255});
+    TextRenderer::draw_text(renderer, "[L1]" + assets_->ui_text("menu", "load", "LOAD"), 1175, 20, 1, SDL_Color{200, 200, 205, 255});
+    TextRenderer::draw_text(renderer, "[R1]" + assets_->ui_text("menu", "settings", "CFG"), 1072, 46, 1, SDL_Color{200, 200, 205, 255});
+    TextRenderer::draw_text(renderer, "[OP]" + assets_->ui_text("menu", "exit", "EXIT"), 1175, 46, 1, SDL_Color{200, 200, 205, 255});
+
+    // Linea divisoria entre la habitacion y el cuadro de dialogo
+    SDL_SetRenderDrawColor(renderer, 140, 140, 150, 255);
+    SDL_RenderDrawLine(renderer, 0, 548, kLogicalW, 548);
 } else {
-SDL_SetRenderDrawColor(renderer, 12, 10, 18, 255);
-SDL_RenderClear(renderer);
-if (!bg_path_.empty()) {
-int bg_w = 0;
-int bg_h = 0;
-SDL_Texture* bg_tex = assets_->load_texture(bg_path_, &bg_w, &bg_h);
-if (bg_tex) {
-SDL_Rect dst{shake_x, shake_y, kLogicalW, kLogicalH};
-SDL_RenderCopy(renderer, bg_tex, nullptr, &dst);
+    SDL_SetRenderDrawColor(renderer, 12, 10, 18, 255);
+    SDL_RenderClear(renderer);
+    if (!bg_path_.empty()) {
+        int bg_w = 0;
+        int bg_h = 0;
+        SDL_Texture* bg_tex = assets_->load_texture(bg_path_, &bg_w, &bg_h);
+        if (bg_tex) {
+            SDL_Rect dst{shake_x, shake_y, kLogicalW, kLogicalH};
+            SDL_RenderCopy(renderer, bg_tex, nullptr, &dst);
+        }
+    }
 }
-}
-}
+const int char_bottom_y = (bg_name_ == "room") ? (548 + shake_y) : (kLogicalH + shake_y);
 if (slots_[0].visible && slots_[1].visible) {
-draw_character_slot(renderer, slots_[0], kLogicalW / 3 + shake_x, kLogicalH + shake_y);
-draw_character_slot(renderer, slots_[1], (kLogicalW * 2) / 3 + shake_x, kLogicalH + shake_y);
+    draw_character_slot(renderer, slots_[0], kLogicalW / 3 + shake_x, char_bottom_y);
+    draw_character_slot(renderer, slots_[1], (kLogicalW * 2) / 3 + shake_x, char_bottom_y);
+} else if (slots_[0].visible) {
+    draw_character_slot(renderer, slots_[0], kLogicalW / 2 + shake_x, char_bottom_y);
 } else if (slots_[0].visible) {
 draw_character_slot(renderer, slots_[0], kLogicalW / 2 + shake_x, kLogicalH + shake_y);
 }
@@ -656,54 +734,120 @@ SDL_Rect full{0, 0, kLogicalW, kLogicalH};
 SDL_RenderFillRect(renderer, &full);
 }
 if (mode_ == Mode::Dialogue) {
-const std::string visible_text = dlg_text_.substr(0, dlg_visible_chars_);
-const SpeakerEntry* sp = find_speaker(dlg_speaker_id_);
-SDL_Color sp_color{255, 255, 255, 255};
-if (sp) {
-sp_color = SDL_Color{sp->r, sp->g, sp->b, 255};
-}
+    const std::string visible_text = dlg_text_.substr(0, dlg_visible_chars_);
+    const SpeakerEntry* sp = find_speaker(dlg_speaker_id_);
+    SDL_Color sp_color{255, 255, 255, 255};
+    if (sp) {
+        sp_color = SDL_Color{sp->r, sp->g, sp->b, 255};
+    }
+
+    const bool is_closeup_cake = use_cake_bg_ &&
+    (cake_compositor_.scene_id() == "desk-up" ||
+     cake_compositor_.scene_id() == "shop-up" ||
+     cake_compositor_.scene_id() == "shore-up");
+
 if (dlg_speaker_id_ == "center") {
-TextRenderer::draw_text_shadow(
-renderer, visible_text, kLogicalW / 2, kLogicalH / 2 - 20, 2,
-sp_color, kLogicalW - 160, true);
+    TextRenderer::draw_text_shadow(
+        renderer, visible_text, kLogicalW / 2, kLogicalH / 2 - 20, 2,
+        sp_color, kLogicalW - 160, true);
+} else if (is_closeup_cake) {
+    // Plano cercano (desk-up, etc.): texto arriba a la izquierda sobre el fondo oscuro (como en PC)
+    const int top_x = 40;
+    const int top_y = 92;
+    const int top_max_w = 540;
+
+    if (high_readability_bg_) {
+        SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
+        SDL_SetRenderDrawColor(renderer, 0, 0, 0, 210);
+        SDL_Rect top_bg{top_x - 16, top_y - 14, top_max_w + 32, 170};
+        SDL_RenderFillRect(renderer, &top_bg);
+    }
+
+    TextRenderer::draw_text_shadow(
+        renderer, visible_text, top_x, top_y, 2,
+        SDL_Color{245, 245, 245, 255}, top_max_w, false);
+
+    if (dlg_complete_) {
+        SDL_SetRenderDrawColor(renderer, 220, 220, 220, 255);
+        const int tri_x = top_x + 12;
+        const int tri_y = top_y + 132;
+        for (int row = 0; row < 8; ++row) {
+            SDL_RenderDrawLine(renderer,
+                               tri_x + row, tri_y + row,
+                               tri_x + 15 - row, tri_y + row);
+        }
+    }
 } else {
-SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
-SDL_SetRenderDrawColor(renderer, high_readability_bg_ ? 0 : 8, high_readability_bg_ ? 0 : 8, high_readability_bg_ ? 0 : 14, high_readability_bg_ ? 252 : 215);
-SDL_Rect box{60, kLogicalH - 190, kLogicalW - 120, 160};
-SDL_RenderFillRect(renderer, &box);
-SDL_SetRenderDrawColor(renderer, high_readability_bg_ ? 235 : 180, high_readability_bg_ ? 235 : 180, high_readability_bg_ ? 245 : 200, 255);
-SDL_RenderDrawRect(renderer, &box);
-int text_y = box.y + 20;
-if (sp && !sp->name.empty()) {
-TextRenderer::draw_text_shadow(
-renderer, sp->name, box.x + 24, box.y + 16, 2, sp_color);
-text_y = box.y + 48;
+    const int box_y = 568;
+    const Uint8 bg_alpha = high_readability_bg_ ? 245 : 185;
+
+    SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
+    SDL_SetRenderDrawColor(renderer, 0, 0, 0, bg_alpha);
+    SDL_Rect full_bottom{0, box_y - 20, kLogicalW, kLogicalH - (box_y - 20)};
+    SDL_RenderFillRect(renderer, &full_bottom);
+
+    const int name_x = 225;
+    const int text_x = 340;
+    const int text_max_w = kLogicalW - text_x - 160;
+
+    if (sp && !sp->name.empty()) {
+        TextRenderer::draw_text_shadow(
+            renderer, sp->name, name_x, box_y, 2, sp_color);
+    }
+
+    TextRenderer::draw_text_shadow(
+        renderer, visible_text, text_x, box_y, 2,
+        SDL_Color{245, 245, 245, 255}, text_max_w, false);
+
+    if (dlg_complete_) {
+        SDL_SetRenderDrawColor(renderer, 220, 220, 220, 255);
+        const int tri_x = 1135;
+        const int tri_y = 656;
+        for (int row = 0; row < 8; ++row) {
+            SDL_RenderDrawLine(renderer,
+                               tri_x + row, tri_y + row,
+                               tri_x + 15 - row, tri_y + row);
+        }
+    }
 }
-TextRenderer::draw_text_shadow(
-renderer, visible_text, box.x + 24, text_y, 2,
-SDL_Color{245, 245, 245, 255}, box.w - 48, false);
+    }
+    if (mode_ == Mode::Choice && !choice_labels_.empty()) {
+        const bool is_closeup_choice = use_cake_bg_ &&
+            (cake_compositor_.scene_id() == "desk-up" ||
+             cake_compositor_.scene_id() == "shop-up" ||
+             cake_compositor_.scene_id() == "shore-up");
+
+        if (is_closeup_choice) {
+            const int cx = 315;
+            const int cy = 415;
+            const std::string opt_text = (choice_labels_.size() > 1)
+                ? ("< " + choice_labels_.at(choice_cursor_) + " >")
+                : choice_labels_.at(choice_cursor_);
+            TextRenderer::draw_text_shadow(
+                renderer, opt_text, cx, cy, 2,
+                SDL_Color{245, 245, 250, 255}, 0, true);
+        } else {
+            SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
+            const int item_h = 44;
+            const int total_h = static_cast<int>(choice_labels_.size()) * item_h + 24;
+            const int start_y = (kLogicalH - total_h) / 2;
+            for (std::size_t i = 0; i < choice_labels_.size(); ++i) {
+                const bool selected = (static_cast<int>(i) == choice_cursor_);
+                SDL_Rect item{kLogicalW / 2 - 260, start_y + static_cast<int>(i) * item_h, 520, 36};
+                SDL_SetRenderDrawColor(renderer, selected ? 70 : 18, selected ? 40 : 18,
+                                       selected ? 95 : 28, 230);
+                SDL_RenderFillRect(renderer, &item);
+                SDL_SetRenderDrawColor(renderer, selected ? 255 : 160,
+                                       selected ? 220 : 160, selected ? 120 : 180, 255);
+                SDL_RenderDrawRect(renderer, &item);
+                TextRenderer::draw_text_shadow(
+                    renderer, choice_labels_.at(i), item.x + item.w / 2, item.y + 10, 2,
+                    SDL_Color{255, 255, 255, 255}, item.w - 24, true);
+            }
+        }
+    }
 }
-}
-if (mode_ == Mode::Choice && !choice_labels_.empty()) {
-SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
-const int item_h = 44;
-const int total_h = static_cast<int>(choice_labels_.size()) * item_h + 24;
-const int start_y = (kLogicalH - total_h) / 2;
-for (std::size_t i = 0; i < choice_labels_.size(); ++i) {
-const bool selected = (static_cast<int>(i) == choice_cursor_);
-SDL_Rect item{kLogicalW / 2 - 260, start_y + static_cast<int>(i) * item_h, 520, 36};
-SDL_SetRenderDrawColor(renderer, selected ? 70 : 18, selected ? 40 : 18,
-selected ? 95 : 28, 230);
-SDL_RenderFillRect(renderer, &item);
-SDL_SetRenderDrawColor(renderer, selected ? 255 : 160,
-selected ? 220 : 160, selected ? 120 : 180, 255);
-SDL_RenderDrawRect(renderer, &item);
-TextRenderer::draw_text_shadow(
-renderer, choice_labels_.at(i), item.x + item.w / 2, item.y + 10, 2,
-SDL_Color{255, 255, 255, 255}, item.w - 24, true);
-}
-}
-}
+
 }  // namespace saeko
 
 

@@ -1152,7 +1152,7 @@ const DrawerItem& it = items_.at(vis_items.at(i));
 const bool is_sel = (drawer_tab_ == DrawerTab::Items && i == active_item_vis) ||
 (!picked_item_id_.empty() && it.id == picked_item_id_);
 const std::string sprite_rel =
-"images/room/items/" + it.id + (is_sel ? "selected.png" : "normal.png");
+"images/room/items/" + it.id + (is_sel ? "_selected.png" : "_normal.png");
 int sw = 0;
 int sh = 0;
 SDL_Texture* tex = assets_ ? assets_->load_texture(sprite_rel, &sw, &sh) : nullptr;
@@ -1187,7 +1187,7 @@ if (sd_id == "maru" && maru_variant_ == "clothed") {
 sd_id = "maru-clothed";
 }
 const std::string sprite_rel =
-"images/room/sd/" + sd_id + (is_sel ? "selected.png" : "normal.png");
+"images/room/sd/" + sd_id + (is_sel ? "_selected.png" : "_normal.png");
 int sw = 0;
 int sh = 0;
 SDL_Texture* tex = assets_ ? assets_->load_texture(sprite_rel, &sw, &sh) : nullptr;
