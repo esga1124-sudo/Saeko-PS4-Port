@@ -46,11 +46,11 @@ If you want to build and validate your personal `.pkg` on Windows without settin
    ```powershell
    python tools/extract_assets.py
    python tools/prepare_assets.py
-## Ensure sce_sys/ metadata/trophy files are present (or generated via tools/make_sfo.py and tools/make_icon.py as required by your build.ps1 setup), then compile and package SaekoPS4.pkg:powershell
-```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-
-3. The final installer will be generated at build/SaekoPS4.pkg (and staging files at build/pkg_root/ for emulator testing).
+## Ensure sce_sys/ metadata/trophy files are present (or generated via tools/make_sfo.py and tools/make_icon.py as required by your build.ps1 setup), then compile and package SaekoPS4.pkg:
+ 
+  powershell -ExecutionPolicy Bypass -File .\build.ps1
+   
+## The final installer will be generated at build/SaekoPS4.pkg (and staging files at build/pkg_root/ for emulator testing).
 
 Testing & Compatibility
 
